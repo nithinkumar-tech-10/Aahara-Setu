@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-main: #ffffff;
+  --bg-alt: #fafcfa;
+  --emerald-deep: #12352b;
+  --emerald-primary: #168568;
+  --emerald-hover: #28a879;
+  --mint-soft: #ddf3e9;
+  --charcoal: #252d29;
+  --secondary: #66736c;
+  --border-subtle: #e3e9e5;
+  --grey-light: #f1f4f2;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-main);
+  color: var(--charcoal);
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: "Manrope", system-ui, -apple-system, sans-serif;
+}
+
+*:focus-visible {
+  outline: 2px solid #168568;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
