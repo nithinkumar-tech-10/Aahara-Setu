@@ -1,4 +1,5 @@
 import { Manrope, Inter } from "next/font/google";
+import { Providers } from "@/components/auth/Providers";
 import "./globals.css";
 
 const manrope = Manrope({
@@ -23,7 +24,7 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en" className={`${manrope.variable} ${inter.variable}`}>
       <body className="font-body bg-bg-main text-charcoal antialiased selection:bg-mint-soft selection:text-emerald-deep">
-        {children}
+        <Providers>{children}</Providers>
       </body>
     </html>
   );
