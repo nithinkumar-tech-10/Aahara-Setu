@@ -1,29 +1,34 @@
-# AaharSetu Frontend
+# AaharSetu
 
-Food waste reduction and safe surplus redistribution platform — **Emerald Minimal SaaS** frontend built strictly with static HTML5 (`public/index.html`), Next.js 14 App Router (plain JavaScript), and Tailwind CSS 3.4.
+**AaharSetu** is a food-waste prevention and safe surplus-food rescue platform that helps kitchens (hotels, hostels, restaurants, caterers) predict daily food waste and dispatch safe surplus meals within a 2.5-hour window to nearby verified receivers (NGOs, Anathalayas / Orphanages, Old Age Homes).
 
-## How `/` Serves the HTML Page
-- `next.config.js` configures a rewrite from `/` to `/index.html`, so visiting `http://localhost:3000/` serves the zero-JS static HTML5 landing page (`public/index.html`).
-- Its stylesheet (`public/landing.css`) is built from `styles/landing.css` using the shared `tailwind.config.js` via `npm run build:landing` (run automatically by `predev` and `prebuild`).
-- Both forms on `public/index.html` use native HTML5 validation and submit via `GET` to the Next.js `/thanks` page.
+## Tech Stack
+- **Frontend:** Next.js 14 (App Router, React `.jsx`, Tailwind CSS)
+- **Backend:** FastAPI (Python), Firebase Auth, Cloud Firestore, Firebase Storage
+- **ML & AI:** scikit-learn waste prediction models (`backend/ml/`), Google Gemini REST API (server-side voice/text form-fill & tray photo inspection)
 
-## Mock Mode & Swapping to a Real Backend
-- All data access goes through `/lib/api/index.js` (`predictWaste`, `getGroceryList`, `createDonation`, `listDonations`, `acceptDonation`, `verifyHandover`, `getProfile`, `updateProfile`, `registerProvider`, `registerReceiver`, `login`, `logout`).
-- When `NEXT_PUBLIC_USE_MOCK=1` (default), `/lib/mock/adapter.js` handles persistence in `localStorage` and displays clearly labelled `"Sample data"` / `"Estimate"` chips.
-- To connect a real backend later, implement a REST adapter with the same JSDoc signatures and swap it inside `/lib/api/index.js` without modifying any page components.
+## Running Locally (Windows `cmd`)
 
-## Running Locally
+### 1. Environment Setup
+- Copy `frontend\.env.example` to `frontend\.env.local` and add your server-side `GEMINI_API_KEY` (and optional `GEMINI_MODEL`, e.g. `gemini-2.5-flash`) inside `frontend\.env.local`. Never prefix `GEMINI_API_KEY` with `NEXT_PUBLIC_`.
+- Copy `backend\.env.example` to `backend\.env` and configure your Firebase project or emulator settings.
 
-```bash
+### 2. Start the Backend
+```cmd
+cd /d C:\Users\NITHIN\Downloads\FOOD\backend
+pip install -r requirements.txt
+python -m uvicorn app.main:app --host 127.0.0.1 --port 8000
+```
+
+### 3. Start the Frontend
+```cmd
+cd /d C:\Users\NITHIN\Downloads\FOOD\frontend
 npm install
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) for the landing page, or [http://localhost:3000/login](http://localhost:3000/login) for the two-portal chooser.
+Open `http://localhost:3000`.
 
-## CSV to JSON Dishes Script
-Place `indian_food_ingredient_breakdown_100.csv` in `data/` and run:
-
-```bash
-node scripts/csv-to-json.mjs
-```
+## Important Disclaimers
+- **Waste Prediction Model:** The ML waste prediction model in `backend/ml/` is trained on simulated kitchen data and provides planning estimates only.
+- **Image Check:** The tray photo inspection (`/api/image-check`) is a visual estimate only—it cannot detect bacteria, toxins, or internal spoilage and is **not** a food-safety certification.

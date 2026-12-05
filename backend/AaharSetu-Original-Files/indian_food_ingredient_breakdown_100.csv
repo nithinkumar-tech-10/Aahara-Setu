@@ -1,0 +1,808 @@
+﻿Dish_ID,Dish_Name,Category,Cuisine_Region,Serving_Portion_Grams,Cooked_Yield_100_Diners_KG,Ingredient_Name,Ingredient_Category,Raw_Grams_Per_Person,Quantity_100_Diners_KG,Catering_Preparation_Notes,Benchmark_Source_Origin
+1,Chicken Biryani,Rice & Biryani,Mughlai / Hyderabadi,220,48.0,Bone-in Chicken,Poultry,125.0,12.5,Curry cut medium pieces,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+1,Chicken Biryani,Rice & Biryani,Mughlai / Hyderabadi,220,48.0,Aged Basmati Rice,Grain,110.0,11.0,Long grain aged raw rice,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+1,Chicken Biryani,Rice & Biryani,Mughlai / Hyderabadi,220,48.0,Sliced Red Onion,Vegetable,40.0,4.0,For birista golden fried onions,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+1,Chicken Biryani,Rice & Biryani,Mughlai / Hyderabadi,220,48.0,Fresh Tomato,Vegetable,30.0,3.0,Chopped ripe red tomatoes,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+1,Chicken Biryani,Rice & Biryani,Mughlai / Hyderabadi,220,48.0,Cooking Oil & Ghee,Fat,20.0,2.0,15g Refined oil + 5g Desi ghee,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+1,Chicken Biryani,Rice & Biryani,Mughlai / Hyderabadi,220,48.0,Fresh Curd / Dahi,Dairy,20.0,2.0,Plain whisked yogurt marinade,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+1,Chicken Biryani,Rice & Biryani,Mughlai / Hyderabadi,220,48.0,Ginger-Garlic Paste,Aromatics,12.0,1.2,Fresh 1:1 ground paste,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+1,Chicken Biryani,Rice & Biryani,Mughlai / Hyderabadi,220,48.0,Mint & Coriander Leaves,Herbs,6.0,0.6,Fresh chopped leaves,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+1,Chicken Biryani,Rice & Biryani,Mughlai / Hyderabadi,220,48.0,Green Chillies,Aromatics,3.0,0.3,Slit green chillies,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+1,Chicken Biryani,Rice & Biryani,Mughlai / Hyderabadi,220,48.0,Whole & Ground Biryani Spices,Spices,7.0,0.7,"Cardamom, clove, cinnamon, shahi jeera, red chilli",Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+1,Chicken Biryani,Rice & Biryani,Mughlai / Hyderabadi,220,48.0,Cooking Salt,Seasoning,4.0,0.4,Iodized table salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+2,Mutton Biryani,Rice & Biryani,Hyderabadi / Awadhi,230,49.0,Mutton (Bone-in Goat),Meat,125.0,12.5,Tender goat meat bone-in pieces,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+2,Mutton Biryani,Rice & Biryani,Hyderabadi / Awadhi,230,49.0,Aged Basmati Rice,Grain,110.0,11.0,Aged long-grain basmati,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+2,Mutton Biryani,Rice & Biryani,Hyderabadi / Awadhi,230,49.0,Sliced Red Onion,Vegetable,42.0,4.2,Fried golden onion birista,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+2,Mutton Biryani,Rice & Biryani,Hyderabadi / Awadhi,230,49.0,Fresh Tomato,Vegetable,28.0,2.8,Country ripe tomatoes,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+2,Mutton Biryani,Rice & Biryani,Hyderabadi / Awadhi,230,49.0,Pure Desi Ghee & Oil,Fat,22.0,2.2,12g Desi ghee + 10g Cooking oil,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+2,Mutton Biryani,Rice & Biryani,Hyderabadi / Awadhi,230,49.0,Fresh Curd / Dahi,Dairy,22.0,2.2,Thick plain dahi for tenderizing,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+2,Mutton Biryani,Rice & Biryani,Hyderabadi / Awadhi,230,49.0,Ginger-Garlic Paste,Aromatics,14.0,1.4,Freshly pounded paste,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+2,Mutton Biryani,Rice & Biryani,Hyderabadi / Awadhi,230,49.0,Fresh Mint & Coriander,Herbs,7.0,0.7,Aromatic herb garnish,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+2,Mutton Biryani,Rice & Biryani,Hyderabadi / Awadhi,230,49.0,Green Chillies,Aromatics,3.5,0.35,Spicy green chillies,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+2,Mutton Biryani,Rice & Biryani,Hyderabadi / Awadhi,230,49.0,Mughlai Potli Biryani Spices,Spices,8.0,0.8,"Mace, star anise, black cardamom, cinnamon, saffron",Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+2,Mutton Biryani,Rice & Biryani,Hyderabadi / Awadhi,230,49.0,Cooking Salt,Seasoning,4.5,0.45,Salt to taste,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+3,Vegetable Dum Biryani,Rice & Biryani,Hyderabadi,210,45.0,Aged Basmati Rice,Grain,110.0,11.0,Long grain aromatic rice,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+3,Vegetable Dum Biryani,Rice & Biryani,Hyderabadi,210,45.0,Mixed Vegetables (Carrot/Beans/Potato),Vegetable,80.0,8.0,Diced seasonal fresh vegetables,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+3,Vegetable Dum Biryani,Rice & Biryani,Hyderabadi,210,45.0,Fresh Green Peas (Matar),Vegetable,25.0,2.5,Sweet green peas,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+3,Vegetable Dum Biryani,Rice & Biryani,Hyderabadi,210,45.0,Sliced Onion,Vegetable,35.0,3.5,Golden fried birista,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+3,Vegetable Dum Biryani,Rice & Biryani,Hyderabadi,210,45.0,Fresh Tomato,Vegetable,25.0,2.5,Ripe chopped tomatoes,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+3,Vegetable Dum Biryani,Rice & Biryani,Hyderabadi,210,45.0,Desi Ghee & Cooking Oil,Fat,18.0,1.8,10g Oil + 8g Ghee,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+3,Vegetable Dum Biryani,Rice & Biryani,Hyderabadi,210,45.0,Whisked Curd / Dahi,Dairy,18.0,1.8,Creamy plain curd base,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+3,Vegetable Dum Biryani,Rice & Biryani,Hyderabadi,210,45.0,Ginger-Garlic Paste,Aromatics,10.0,1.0,Fresh ginger garlic paste,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+3,Vegetable Dum Biryani,Rice & Biryani,Hyderabadi,210,45.0,Mint & Coriander Leaves,Herbs,6.0,0.6,Fresh herbal bouquet,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+3,Vegetable Dum Biryani,Rice & Biryani,Hyderabadi,210,45.0,Biryani Masala & Spices,Spices,6.5,0.65,Whole and powdered spice blend,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+3,Vegetable Dum Biryani,Rice & Biryani,Hyderabadi,210,45.0,Cooking Salt,Seasoning,4.0,0.4,Standard table salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+4,Egg Biryani,Rice & Biryani,South Indian,215,46.0,Farm Fresh Eggs,Poultry,100.0,10.0,2 boiled eggs per diner (~100g),Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+4,Egg Biryani,Rice & Biryani,South Indian,215,46.0,Basmati Rice,Grain,105.0,10.5,Aged basmati rice,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+4,Egg Biryani,Rice & Biryani,South Indian,215,46.0,Sliced Onion,Vegetable,38.0,3.8,Finely sliced brown onions,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+4,Egg Biryani,Rice & Biryani,South Indian,215,46.0,Fresh Tomato,Vegetable,28.0,2.8,Chopped tomatoes,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+4,Egg Biryani,Rice & Biryani,South Indian,215,46.0,Cooking Oil,Fat,18.0,1.8,Refined sunflower oil,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+4,Egg Biryani,Rice & Biryani,South Indian,215,46.0,Whisked Curd,Dairy,15.0,1.5,Plain curd,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+4,Egg Biryani,Rice & Biryani,South Indian,215,46.0,Ginger-Garlic Paste,Aromatics,10.0,1.0,1:1 aromatic paste,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+4,Egg Biryani,Rice & Biryani,South Indian,215,46.0,Mint & Coriander,Herbs,5.0,0.5,Finely chopped,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+4,Egg Biryani,Rice & Biryani,South Indian,215,46.0,Spices & Biryani Masala,Spices,6.0,0.6,"Turmeric, chilli powder, whole spices",Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+4,Egg Biryani,Rice & Biryani,South Indian,215,46.0,Cooking Salt,Seasoning,4.0,0.4,Table salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+5,Prawn Biryani,Rice & Biryani,Coastal / Malabar,220,47.0,Fresh Prawns (Cleaned),Seafood,115.0,11.5,Medium shelled deveined prawns,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+5,Prawn Biryani,Rice & Biryani,Coastal / Malabar,220,47.0,Basmati / Jeerakasala Rice,Grain,105.0,10.5,Aromatic short or long grain rice,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+5,Prawn Biryani,Rice & Biryani,Coastal / Malabar,220,47.0,Sliced Onions,Vegetable,40.0,4.0,Sauteed until golden,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+5,Prawn Biryani,Rice & Biryani,Coastal / Malabar,220,47.0,Fresh Tomatoes,Vegetable,28.0,2.8,Chopped tomatoes,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+5,Prawn Biryani,Rice & Biryani,Coastal / Malabar,220,47.0,Coconut Oil & Ghee,Fat,18.0,1.8,Coastal cooking medium,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+5,Prawn Biryani,Rice & Biryani,Coastal / Malabar,220,47.0,Fresh Coconut Milk,Dairy / Plant,20.0,2.0,Extracted coconut milk,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+5,Prawn Biryani,Rice & Biryani,Coastal / Malabar,220,47.0,Ginger-Garlic-Chilli Paste,Aromatics,12.0,1.2,Freshly crushed,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+5,Prawn Biryani,Rice & Biryani,Coastal / Malabar,220,47.0,Curry Leaves & Coriander,Herbs,5.0,0.5,Fresh aromatic greens,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+5,Prawn Biryani,Rice & Biryani,Coastal / Malabar,220,47.0,Malabar Biryani Spices,Spices,7.0,0.7,"Fennel, pepper, cardamom, cinnamon",Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+5,Prawn Biryani,Rice & Biryani,Coastal / Malabar,220,47.0,Cooking Salt,Seasoning,4.0,0.4,Sea salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+6,Jeera Rice,Rice & Biryani,North Indian,190,42.0,Basmati Rice,Grain,100.0,10.0,Aged long grain rice,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+6,Jeera Rice,Rice & Biryani,North Indian,190,42.0,Cumin Seeds (Jeera),Spices,4.0,0.4,Whole fragrant cumin seeds,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+6,Jeera Rice,Rice & Biryani,North Indian,190,42.0,Pure Desi Ghee,Fat,12.0,1.2,For tempering and aroma,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+6,Jeera Rice,Rice & Biryani,North Indian,190,42.0,"Whole Spices (Bay leaf, Clove)",Spices,1.5,0.15,"Tej patta, laung, elaichi",Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+6,Jeera Rice,Rice & Biryani,North Indian,190,42.0,Fresh Coriander Leaves,Herbs,3.0,0.3,For green garnish,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+6,Jeera Rice,Rice & Biryani,North Indian,190,42.0,Cooking Salt,Seasoning,3.0,0.3,Iodized salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+7,Peas Pulao (Matar Pulao),Rice & Biryani,North Indian,200,44.0,Basmati Rice,Grain,95.0,9.5,Aged basmati rice,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+7,Peas Pulao (Matar Pulao),Rice & Biryani,North Indian,200,44.0,Green Peas (Fresh/Frozen),Vegetable,35.0,3.5,Sweet green peas,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+7,Peas Pulao (Matar Pulao),Rice & Biryani,North Indian,200,44.0,Sliced Red Onion,Vegetable,18.0,1.8,Lightly caramelized,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+7,Peas Pulao (Matar Pulao),Rice & Biryani,North Indian,200,44.0,Desi Ghee / Refined Oil,Fat,14.0,1.4,Tempering fat,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+7,Peas Pulao (Matar Pulao),Rice & Biryani,North Indian,200,44.0,Ginger-Green Chilli Paste,Aromatics,6.0,0.6,Mild seasoning,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+7,Peas Pulao (Matar Pulao),Rice & Biryani,North Indian,200,44.0,Whole Pulao Spices,Spices,3.0,0.3,"Cumin, bay leaf, cinnamon stick",Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+7,Peas Pulao (Matar Pulao),Rice & Biryani,North Indian,200,44.0,Fresh Coriander Leaves,Herbs,3.0,0.3,Fresh garnish,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+7,Peas Pulao (Matar Pulao),Rice & Biryani,North Indian,200,44.0,Cooking Salt,Seasoning,3.5,0.35,Salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+8,Ghee Rice (Ney Soru),Rice & Biryani,South Indian / Malabar,200,44.0,Kaima / Basmati Rice,Grain,100.0,10.0,Aromatic rice,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+8,Ghee Rice (Ney Soru),Rice & Biryani,South Indian / Malabar,200,44.0,Pure Cow Desi Ghee,Fat,18.0,1.8,Rich cow ghee,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+8,Ghee Rice (Ney Soru),Rice & Biryani,South Indian / Malabar,200,44.0,Sliced Onions,Vegetable,25.0,2.5,Golden fried,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+8,Ghee Rice (Ney Soru),Rice & Biryani,South Indian / Malabar,200,44.0,Cashews & Sultana Raisins,Dry Fruits,8.0,0.8,Fried in ghee for garnish,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+8,Ghee Rice (Ney Soru),Rice & Biryani,South Indian / Malabar,200,44.0,Whole Aromatic Spices,Spices,3.5,0.35,"Cardamom, cloves, star anise",Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+8,Ghee Rice (Ney Soru),Rice & Biryani,South Indian / Malabar,200,44.0,Cooking Salt,Seasoning,3.5,0.35,Salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+9,Kashmiri Pulao,Rice & Biryani,Kashmiri,210,46.0,Long Grain Basmati Rice,Grain,95.0,9.5,Premium basmati,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+9,Kashmiri Pulao,Rice & Biryani,Kashmiri,210,46.0,"Assorted Dry Fruits (Almond, Walnut, Cashew)",Dry Fruits,15.0,1.5,Silvered and toasted,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+9,Kashmiri Pulao,Rice & Biryani,Kashmiri,210,46.0,Fresh Pomegranate & Apple Cubes,Fruit,15.0,1.5,Fresh diced fruits,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+9,Kashmiri Pulao,Rice & Biryani,Kashmiri,210,46.0,Pure Desi Ghee,Fat,15.0,1.5,Desi ghee,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+9,Kashmiri Pulao,Rice & Biryani,Kashmiri,210,46.0,Saffron Milk,Aromatics,5.0,0.5,Kashmiri kesar infused milk,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+9,Kashmiri Pulao,Rice & Biryani,Kashmiri,210,46.0,Fennel & Ginger Powder,Spices,3.0,0.3,Saunf and sonth powders,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+9,Kashmiri Pulao,Rice & Biryani,Kashmiri,210,46.0,Sugar & Salt,Seasoning,4.0,0.4,Subtle sweet savory balance,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+10,Curd Rice (Thayir Sadam),Rice & Biryani,South Indian,220,50.0,Raw Rice (Sona Masoori),Grain,85.0,8.5,Soft overcooked white rice,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+10,Curd Rice (Thayir Sadam),Rice & Biryani,South Indian,220,50.0,Fresh Cow Milk,Dairy,60.0,6.0,Warm milk to temper curd,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+10,Curd Rice (Thayir Sadam),Rice & Biryani,South Indian,220,50.0,Fresh Plain Curd / Yogurt,Dairy,60.0,6.0,Whisked fresh curd,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+10,Curd Rice (Thayir Sadam),Rice & Biryani,South Indian,220,50.0,Refined Sunflower Oil,Fat,8.0,0.8,For mustard tempering,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+10,Curd Rice (Thayir Sadam),Rice & Biryani,South Indian,220,50.0,Mustard Seeds & Urad Dal,Tempering,3.0,0.3,Crunchy tempering,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+10,Curd Rice (Thayir Sadam),Rice & Biryani,South Indian,220,50.0,Fresh Ginger & Green Chillies,Aromatics,4.0,0.4,Finely chopped,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+10,Curd Rice (Thayir Sadam),Rice & Biryani,South Indian,220,50.0,Fresh Curry Leaves & Coriander,Herbs,3.0,0.3,Torn fresh leaves,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+10,Curd Rice (Thayir Sadam),Rice & Biryani,South Indian,220,50.0,Asafoetida (Hing),Spices,0.5,0.05,Aromatic pinch,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+10,Curd Rice (Thayir Sadam),Rice & Biryani,South Indian,220,50.0,Cooking Salt,Seasoning,3.5,0.35,Salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+11,Sambar Rice (Bisibelebath Style),Rice & Biryani,South Indian,230,52.0,Raw Rice (Ponni/Sona Masoori),Grain,75.0,7.5,Mashed soft rice,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+11,Sambar Rice (Bisibelebath Style),Rice & Biryani,South Indian,230,52.0,Toor Dal (Pigeon Pea),Lentils,30.0,3.0,Cooked yellow dal,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+11,Sambar Rice (Bisibelebath Style),Rice & Biryani,South Indian,230,52.0,"Diced Vegetables (Drumstick, Carrot, Pumpkin)",Vegetable,50.0,5.0,Traditional sambar vegetables,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+11,Sambar Rice (Bisibelebath Style),Rice & Biryani,South Indian,230,52.0,Shallots (Small Sambar Onions),Vegetable,20.0,2.0,Peeled whole small onions,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+11,Sambar Rice (Bisibelebath Style),Rice & Biryani,South Indian,230,52.0,Tamarind Pulp,Condiment,8.0,0.8,Tangy tamarind extract,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+11,Sambar Rice (Bisibelebath Style),Rice & Biryani,South Indian,230,52.0,Sesame Oil / Ghee,Fat,12.0,1.2,Gingelly oil and ghee,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+11,Sambar Rice (Bisibelebath Style),Rice & Biryani,South Indian,230,52.0,Sambar Powder & Roasted Spices,Spices,6.0,0.6,"Coriander, fenugreek, red chilli blend",Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+11,Sambar Rice (Bisibelebath Style),Rice & Biryani,South Indian,230,52.0,Mustard Seeds & Curry Leaves,Tempering,2.5,0.25,For tadka,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+11,Sambar Rice (Bisibelebath Style),Rice & Biryani,South Indian,230,52.0,Cooking Salt,Seasoning,4.0,0.4,Salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+12,Lemon Rice (Chitranna),Rice & Biryani,South Indian,195,43.0,Cooked White Rice,Grain,95.0,9.5,Steamed fluffy rice,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+12,Lemon Rice (Chitranna),Rice & Biryani,South Indian,195,43.0,Fresh Lemon Juice,Condiment,10.0,1.0,Fresh squeezed lemon,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+12,Lemon Rice (Chitranna),Rice & Biryani,South Indian,195,43.0,Raw Peanuts (Groundnuts),Legumes,10.0,1.0,Crunchy roasted peanuts,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+12,Lemon Rice (Chitranna),Rice & Biryani,South Indian,195,43.0,Cooking Oil,Fat,12.0,1.2,Groundnut/Sunflower oil,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+12,Lemon Rice (Chitranna),Rice & Biryani,South Indian,195,43.0,Mustard Seeds & Chana Dal,Tempering,4.0,0.4,Crunchy dal tadka,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+12,Lemon Rice (Chitranna),Rice & Biryani,South Indian,195,43.0,Green Chillies & Ginger,Aromatics,5.0,0.5,Chopped ginger and slit chillies,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+12,Lemon Rice (Chitranna),Rice & Biryani,South Indian,195,43.0,Turmeric Powder,Spices,1.5,0.15,For golden yellow hue,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+12,Lemon Rice (Chitranna),Rice & Biryani,South Indian,195,43.0,Curry Leaves,Herbs,2.0,0.2,Fresh sprigs,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+12,Lemon Rice (Chitranna),Rice & Biryani,South Indian,195,43.0,Cooking Salt,Seasoning,3.5,0.35,Salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+13,Tomato Rice (Thakkali Sadam),Rice & Biryani,South Indian,205,45.0,White Rice,Grain,95.0,9.5,Steamed raw rice,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+13,Tomato Rice (Thakkali Sadam),Rice & Biryani,South Indian,205,45.0,Ripe Country Tomatoes,Vegetable,55.0,5.5,Finely chopped ripe tomatoes,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+13,Tomato Rice (Thakkali Sadam),Rice & Biryani,South Indian,205,45.0,Sliced Red Onion,Vegetable,25.0,2.5,Sauteed onion,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+13,Tomato Rice (Thakkali Sadam),Rice & Biryani,South Indian,205,45.0,Cooking Oil,Fat,12.0,1.2,Refined vegetable oil,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+13,Tomato Rice (Thakkali Sadam),Rice & Biryani,South Indian,205,45.0,Ginger-Garlic Paste,Aromatics,6.0,0.6,Crushed paste,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+13,Tomato Rice (Thakkali Sadam),Rice & Biryani,South Indian,205,45.0,Mustard Seeds & Fennel Seeds,Spices,2.5,0.25,For tempering,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+13,Tomato Rice (Thakkali Sadam),Rice & Biryani,South Indian,205,45.0,Red Chilli & Coriander Powder,Spices,3.5,0.35,Spicy seasoning,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+13,Tomato Rice (Thakkali Sadam),Rice & Biryani,South Indian,205,45.0,Fresh Coriander Leaves,Herbs,3.0,0.3,Garnish,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+13,Tomato Rice (Thakkali Sadam),Rice & Biryani,South Indian,205,45.0,Cooking Salt,Seasoning,3.5,0.35,Salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+14,Tamarind Rice (Puliyodharai),Rice & Biryani,South Indian,200,44.0,Cooked Ponni Rice,Grain,95.0,9.5,Fluffy cooled rice,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+14,Tamarind Rice (Puliyodharai),Rice & Biryani,South Indian,200,44.0,Tamarind Extract / Paste,Condiment,14.0,1.4,Thick sour tamarind pulp,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+14,Tamarind Rice (Puliyodharai),Rice & Biryani,South Indian,200,44.0,Gingelly / Sesame Oil,Fat,15.0,1.5,Cold pressed sesame oil,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+14,Tamarind Rice (Puliyodharai),Rice & Biryani,South Indian,200,44.0,Raw Peanuts,Legumes,10.0,1.0,Roasted crunchy peanuts,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+14,Tamarind Rice (Puliyodharai),Rice & Biryani,South Indian,200,44.0,Chana Dal & Urad Dal,Tempering,5.0,0.5,Crispy lentils,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+14,Tamarind Rice (Puliyodharai),Rice & Biryani,South Indian,200,44.0,Puliyodharai Spice Blend,Spices,5.0,0.5,"Fenugreek, red chilli, sesame, pepper",Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+14,Tamarind Rice (Puliyodharai),Rice & Biryani,South Indian,200,44.0,Mustard Seeds & Curry Leaves,Herbs/Tempering,3.0,0.3,Fresh tadka,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+14,Tamarind Rice (Puliyodharai),Rice & Biryani,South Indian,200,44.0,Turmeric & Hing,Spices,1.5,0.15,Golden color and aroma,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+14,Tamarind Rice (Puliyodharai),Rice & Biryani,South Indian,200,44.0,Cooking Salt,Seasoning,4.0,0.4,Salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+15,Moong Dal Khichdi,Rice & Biryani,National / Ayurvedic,220,52.0,Small Grain Rice,Grain,60.0,6.0,Short grain khichdi rice,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+15,Moong Dal Khichdi,Rice & Biryani,National / Ayurvedic,220,52.0,Yellow Split Moong Dal,Lentils,40.0,4.0,Easily digestible yellow lentil,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+15,Moong Dal Khichdi,Rice & Biryani,National / Ayurvedic,220,52.0,Pure Desi Ghee,Fat,14.0,1.4,For tadka,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+15,Moong Dal Khichdi,Rice & Biryani,National / Ayurvedic,220,52.0,Cumin Seeds (Jeera),Spices,2.5,0.25,Whole jeera,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+15,Moong Dal Khichdi,Rice & Biryani,National / Ayurvedic,220,52.0,Fresh Ginger & Green Chilli,Aromatics,4.0,0.4,Finely minced,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+15,Moong Dal Khichdi,Rice & Biryani,National / Ayurvedic,220,52.0,Turmeric & Hing (Asafoetida),Spices,1.5,0.15,Digestive spice blend,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+15,Moong Dal Khichdi,Rice & Biryani,National / Ayurvedic,220,52.0,Cooking Salt,Seasoning,3.5,0.35,Rock salt / Table salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+16,Ven Pongal,Rice & Biryani,South Indian,220,50.0,Raw Rice (Raw Ponni),Grain,65.0,6.5,Soft-cooked rice,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+16,Ven Pongal,Rice & Biryani,South Indian,220,50.0,Split Yellow Moong Dal,Lentils,35.0,3.5,Dry roasted moong dal,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+16,Ven Pongal,Rice & Biryani,South Indian,220,50.0,Pure Cow Desi Ghee,Fat,16.0,1.6,Traditional cow ghee,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+16,Ven Pongal,Rice & Biryani,South Indian,220,50.0,Whole Black Peppercorns,Spices,3.0,0.3,Crushed black pepper,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+16,Ven Pongal,Rice & Biryani,South Indian,220,50.0,Cumin Seeds (Jeera),Spices,2.5,0.25,Whole cumin,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+16,Ven Pongal,Rice & Biryani,South Indian,220,50.0,Cashew Nuts,Dry Fruits,6.0,0.6,Whole halved cashews fried in ghee,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+16,Ven Pongal,Rice & Biryani,South Indian,220,50.0,Fresh Ginger & Curry Leaves,Aromatics,4.0,0.4,Minced ginger and fresh leaves,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+16,Ven Pongal,Rice & Biryani,South Indian,220,50.0,Asafoetida (Hing),Spices,0.5,0.05,Pinch of hing,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+16,Ven Pongal,Rice & Biryani,South Indian,220,50.0,Cooking Salt,Seasoning,3.5,0.35,Salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+17,Bisi Bele Bath,Rice & Biryani,Karnataka,230,53.0,Sona Masoori Rice,Grain,65.0,6.5,Cooked soft rice,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+17,Bisi Bele Bath,Rice & Biryani,Karnataka,230,53.0,Toor Dal,Lentils,30.0,3.0,Pigeon pea dal,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+17,Bisi Bele Bath,Rice & Biryani,Karnataka,230,53.0,"Diced Vegetables (Carrot, Beans, Peas)",Vegetable,45.0,4.5,Mixed vegetable medley,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+17,Bisi Bele Bath,Rice & Biryani,Karnataka,230,53.0,Shallots (Sambar Onions),Vegetable,18.0,1.8,Whole small onions,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+17,Bisi Bele Bath,Rice & Biryani,Karnataka,230,53.0,Tamarind Pulp,Condiment,8.0,0.8,Tangy tamarind paste,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+17,Bisi Bele Bath,Rice & Biryani,Karnataka,230,53.0,Desi Ghee & Refined Oil,Fat,14.0,1.4,Ghee and oil blend,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+17,Bisi Bele Bath,Rice & Biryani,Karnataka,230,53.0,Bisi Bele Bath Masala,Spices,6.5,0.65,"Roasted cinnamon, poppy, chana, red chilli blend",Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+17,Bisi Bele Bath,Rice & Biryani,Karnataka,230,53.0,Cashews & Mustard Tadka,Tempering,4.0,0.4,Ghee roasted cashews and mustard,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+17,Bisi Bele Bath,Rice & Biryani,Karnataka,230,53.0,Cooking Salt,Seasoning,4.0,0.4,Salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+18,Mumbai Tawa Pulao,Rice & Biryani,Street Food / Maharashtra,210,46.0,Boiled Basmati Rice,Grain,95.0,9.5,Pre-cooked fluffy rice,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+18,Mumbai Tawa Pulao,Rice & Biryani,Street Food / Maharashtra,210,46.0,"Mixed Veggies (Capsicum, Peas, Carrot)",Vegetable,50.0,5.0,Diced crunchy vegetables,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+18,Mumbai Tawa Pulao,Rice & Biryani,Street Food / Maharashtra,210,46.0,Finely Chopped Red Onion,Vegetable,25.0,2.5,Sauteed onion,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+18,Mumbai Tawa Pulao,Rice & Biryani,Street Food / Maharashtra,210,46.0,Ripe Red Tomatoes,Vegetable,30.0,3.0,Crushed tomato gravy,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+18,Mumbai Tawa Pulao,Rice & Biryani,Street Food / Maharashtra,210,46.0,Amul Butter & Oil,Fat,16.0,1.6,10g Butter + 6g Oil,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+18,Mumbai Tawa Pulao,Rice & Biryani,Street Food / Maharashtra,210,46.0,Pav Bhaji Masala,Spices,5.0,0.5,Spicy street style masala,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+18,Mumbai Tawa Pulao,Rice & Biryani,Street Food / Maharashtra,210,46.0,Ginger-Garlic Paste,Aromatics,6.0,0.6,Pounded paste,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+18,Mumbai Tawa Pulao,Rice & Biryani,Street Food / Maharashtra,210,46.0,Fresh Coriander & Lemon,Herbs/Condiment,4.0,0.4,Garnish and acidity,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+18,Mumbai Tawa Pulao,Rice & Biryani,Street Food / Maharashtra,210,46.0,Cooking Salt,Seasoning,3.5,0.35,Salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+19,Mushroom Biryani,Rice & Biryani,South / North Indian,210,46.0,Fresh Button Mushrooms,Vegetable,75.0,7.5,Cleaned quartered button mushrooms,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+19,Mushroom Biryani,Rice & Biryani,South / North Indian,210,46.0,Aged Basmati Rice,Grain,105.0,10.5,Long grain rice,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+19,Mushroom Biryani,Rice & Biryani,South / North Indian,210,46.0,Sliced Red Onion,Vegetable,35.0,3.5,Browned birista,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+19,Mushroom Biryani,Rice & Biryani,South / North Indian,210,46.0,Fresh Tomatoes,Vegetable,28.0,2.8,Chopped tomatoes,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+19,Mushroom Biryani,Rice & Biryani,South / North Indian,210,46.0,Refined Cooking Oil & Ghee,Fat,18.0,1.8,Oil and ghee blend,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+19,Mushroom Biryani,Rice & Biryani,South / North Indian,210,46.0,Curd / Dahi,Dairy,16.0,1.6,Whisked plain curd,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+19,Mushroom Biryani,Rice & Biryani,South / North Indian,210,46.0,Ginger-Garlic Paste,Aromatics,10.0,1.0,Fresh paste,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+19,Mushroom Biryani,Rice & Biryani,South / North Indian,210,46.0,Mint & Coriander Leaves,Herbs,6.0,0.6,Chopped herbs,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+19,Mushroom Biryani,Rice & Biryani,South / North Indian,210,46.0,Biryani Masala & Whole Spices,Spices,6.5,0.65,Aromatic masala blend,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+19,Mushroom Biryani,Rice & Biryani,South / North Indian,210,46.0,Cooking Salt,Seasoning,4.0,0.4,Salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+20,Fish Biryani,Rice & Biryani,Coastal / Bengal,220,47.0,Firm Fish Fillets (Seer/Rohu/Surmai),Seafood,120.0,12.0,Cleaned thick cut fish steaks,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+20,Fish Biryani,Rice & Biryani,Coastal / Bengal,220,47.0,Basmati Rice,Grain,105.0,10.5,Long grain rice,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+20,Fish Biryani,Rice & Biryani,Coastal / Bengal,220,47.0,Sliced Onions,Vegetable,38.0,3.8,Fried golden,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+20,Fish Biryani,Rice & Biryani,Coastal / Bengal,220,47.0,Fresh Tomatoes,Vegetable,28.0,2.8,Pureed ripe tomatoes,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+20,Fish Biryani,Rice & Biryani,Coastal / Bengal,220,47.0,Mustard Oil / Refined Oil,Fat,18.0,1.8,Cooking medium,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+20,Fish Biryani,Rice & Biryani,Coastal / Bengal,220,47.0,Whisked Dahi / Curd,Dairy,18.0,1.8,Marinade base,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+20,Fish Biryani,Rice & Biryani,Coastal / Bengal,220,47.0,Ginger-Garlic Paste,Aromatics,10.0,1.0,Fresh aromatic paste,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+20,Fish Biryani,Rice & Biryani,Coastal / Bengal,220,47.0,Mint & Coriander,Herbs,5.0,0.5,Fresh leaves,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+20,Fish Biryani,Rice & Biryani,Coastal / Bengal,220,47.0,Coastal Biryani Spices,Spices,6.5,0.65,"Turmeric, cumin, coriander, garam masala",Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+20,Fish Biryani,Rice & Biryani,Coastal / Bengal,220,47.0,Cooking Salt,Seasoning,4.0,0.4,Table salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+21,Dal Tadka,Dal & Lentils,North Indian,180,22.0,Yellow Toor Dal (Arhar),Lentils,45.0,4.5,Pigeon pea split dal,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+21,Dal Tadka,Dal & Lentils,North Indian,180,22.0,Yellow Moong Dal,Lentils,10.0,1.0,Split moong dal for texture,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+21,Dal Tadka,Dal & Lentils,North Indian,180,22.0,Finely Chopped Red Onion,Vegetable,20.0,2.0,For masala base,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+21,Dal Tadka,Dal & Lentils,North Indian,180,22.0,Fresh Red Tomatoes,Vegetable,25.0,2.5,Ripe diced tomatoes,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+21,Dal Tadka,Dal & Lentils,North Indian,180,22.0,Pure Desi Ghee,Fat,12.0,1.2,For double aromatic tadka,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+21,Dal Tadka,Dal & Lentils,North Indian,180,22.0,Fresh Garlic & Ginger,Aromatics,8.0,0.8,Finely slivered garlic cloves,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+21,Dal Tadka,Dal & Lentils,North Indian,180,22.0,Green Chillies & Dry Red Chilli,Aromatics,4.0,0.4,Whole red chillies for tadka,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+21,Dal Tadka,Dal & Lentils,North Indian,180,22.0,Cumin Seeds & Mustard,Spices,2.5,0.25,Whole jeera and sarson,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+21,Dal Tadka,Dal & Lentils,North Indian,180,22.0,Turmeric & Red Chilli Powder,Spices,2.5,0.25,Color and heat,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+21,Dal Tadka,Dal & Lentils,North Indian,180,22.0,Fresh Coriander Leaves,Herbs,3.0,0.3,Fresh garnish,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+21,Dal Tadka,Dal & Lentils,North Indian,180,22.0,Cooking Salt,Seasoning,3.5,0.35,Salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+22,Dal Makhani,Dal & Lentils,Punjabi,200,26.0,Whole Black Urad Dal (Sabut Urad),Lentils,48.0,4.8,Overnight soaked black gram,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+22,Dal Makhani,Dal & Lentils,Punjabi,200,26.0,Red Kidney Beans (Rajma),Lentils,12.0,1.2,Soaked red kidney beans,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+22,Dal Makhani,Dal & Lentils,Punjabi,200,26.0,Fresh Tomato Puree,Vegetable,45.0,4.5,Smooth ripe tomato puree,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+22,Dal Makhani,Dal & Lentils,Punjabi,200,26.0,Salted Butter (Makhan),Dairy,18.0,1.8,Fresh white butter / Amul butter,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+22,Dal Makhani,Dal & Lentils,Punjabi,200,26.0,Fresh Heavy Cream,Dairy,15.0,1.5,Rich dairy cream for silkiness,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+22,Dal Makhani,Dal & Lentils,Punjabi,200,26.0,Ginger-Garlic Paste,Aromatics,10.0,1.0,Slow-cooked paste,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+22,Dal Makhani,Dal & Lentils,Punjabi,200,26.0,Kashmiri Red Chilli Powder,Spices,3.0,0.3,Vibrant mild red color,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+22,Dal Makhani,Dal & Lentils,Punjabi,200,26.0,Garam Masala & Kasuri Methi,Spices,2.5,0.25,Roasted dried fenugreek leaves,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+22,Dal Makhani,Dal & Lentils,Punjabi,200,26.0,Cooking Salt,Seasoning,3.5,0.35,Salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+23,Dal Fry,Dal & Lentils,North Indian / Dhaba,180,22.0,Yellow Toor Dal,Lentils,48.0,4.8,Split pigeon pea,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+23,Dal Fry,Dal & Lentils,North Indian / Dhaba,180,22.0,Finely Chopped Onion,Vegetable,22.0,2.2,Sauteed brown,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+23,Dal Fry,Dal & Lentils,North Indian / Dhaba,180,22.0,Chopped Tomatoes,Vegetable,25.0,2.5,Cooked into masala,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+23,Dal Fry,Dal & Lentils,North Indian / Dhaba,180,22.0,Refined Oil & Ghee,Fat,12.0,1.2,Cooking fat,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+23,Dal Fry,Dal & Lentils,North Indian / Dhaba,180,22.0,Ginger-Garlic Paste,Aromatics,8.0,0.8,Aromatic paste,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+23,Dal Fry,Dal & Lentils,North Indian / Dhaba,180,22.0,Cumin Seeds & Mustard,Spices,2.5,0.25,Whole spices,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+23,Dal Fry,Dal & Lentils,North Indian / Dhaba,180,22.0,"Spices (Turmeric, Coriander, Chilli)",Spices,3.0,0.3,Ground masala,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+23,Dal Fry,Dal & Lentils,North Indian / Dhaba,180,22.0,Fresh Coriander Leaves,Herbs,3.0,0.3,Chopped garnish,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+23,Dal Fry,Dal & Lentils,North Indian / Dhaba,180,22.0,Cooking Salt,Seasoning,3.5,0.35,Salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+24,Chana Dal Fry,Dal & Lentils,North Indian,190,24.0,Bengal Gram Dal (Chana Dal),Lentils,52.0,5.2,Split chickpea lentils,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+24,Chana Dal Fry,Dal & Lentils,North Indian,190,24.0,Chopped Onion,Vegetable,20.0,2.0,Sauteed onion,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+24,Chana Dal Fry,Dal & Lentils,North Indian,190,24.0,Fresh Tomato,Vegetable,25.0,2.5,Diced tomato,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+24,Chana Dal Fry,Dal & Lentils,North Indian,190,24.0,Cooking Oil / Ghee,Fat,12.0,1.2,Refined oil,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+24,Chana Dal Fry,Dal & Lentils,North Indian,190,24.0,Ginger-Garlic-Chilli Paste,Aromatics,8.0,0.8,Fresh paste,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+24,Chana Dal Fry,Dal & Lentils,North Indian,190,24.0,Cumin & Bay Leaf,Spices,2.5,0.25,Tadka spices,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+24,Chana Dal Fry,Dal & Lentils,North Indian,190,24.0,"Turmeric, Garam Masala",Spices,3.0,0.3,Spice powders,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+24,Chana Dal Fry,Dal & Lentils,North Indian,190,24.0,Fresh Coriander,Herbs,3.0,0.3,Garnish,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+24,Chana Dal Fry,Dal & Lentils,North Indian,190,24.0,Cooking Salt,Seasoning,3.5,0.35,Salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+25,Toor Dal Sambar,Dal & Lentils,South Indian,190,24.0,Toor Dal (Arhar Dal),Lentils,42.0,4.2,Pressure cooked soft dal,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+25,Toor Dal Sambar,Dal & Lentils,South Indian,190,24.0,Mixed Sambar Veggies (Drumstick/Pumpkin/Carrot),Vegetable,45.0,4.5,Fresh diced vegetables,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+25,Toor Dal Sambar,Dal & Lentils,South Indian,190,24.0,Shallots (Small Onions),Vegetable,20.0,2.0,Peeled sambar onions,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+25,Toor Dal Sambar,Dal & Lentils,South Indian,190,24.0,Ripe Tomatoes,Vegetable,20.0,2.0,Chopped tomatoes,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+25,Toor Dal Sambar,Dal & Lentils,South Indian,190,24.0,Tamarind Paste / Pulp,Condiment,8.0,0.8,Tangy extract,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+25,Toor Dal Sambar,Dal & Lentils,South Indian,190,24.0,Sesame Oil / Refined Oil,Fat,10.0,1.0,For tempering,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+25,Toor Dal Sambar,Dal & Lentils,South Indian,190,24.0,Sambar Powder,Spices,6.0,0.6,Fresh roasted sambar podi,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+25,Toor Dal Sambar,Dal & Lentils,South Indian,190,24.0,Mustard Seeds & Curry Leaves,Herbs/Tempering,2.5,0.25,Tadka essentials,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+25,Toor Dal Sambar,Dal & Lentils,South Indian,190,24.0,Asafoetida (Hing),Spices,0.5,0.05,Fragrant hing,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+25,Toor Dal Sambar,Dal & Lentils,South Indian,190,24.0,Cooking Salt,Seasoning,4.0,0.4,Salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+26,Mysore Rasam,Dal & Lentils,South Indian,160,18.0,Toor Dal Water (Cooked Dal Stock),Lentils,18.0,1.8,Thin cooked toor dal stock,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+26,Mysore Rasam,Dal & Lentils,South Indian,160,18.0,Ripe Tomatoes,Vegetable,45.0,4.5,Juicy pureed tomatoes,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+26,Mysore Rasam,Dal & Lentils,South Indian,160,18.0,Tamarind Pulp,Condiment,7.0,0.7,Sour tamarind concentrate,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+26,Mysore Rasam,Dal & Lentils,South Indian,160,18.0,"Mysore Rasam Powder (Lentil, Coriander, Pepper, Cumin)",Spices,5.0,0.5,Freshly roasted spice powder,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+26,Mysore Rasam,Dal & Lentils,South Indian,160,18.0,Pure Desi Ghee,Fat,6.0,0.6,For tadka,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+26,Mysore Rasam,Dal & Lentils,South Indian,160,18.0,Fresh Garlic & Curry Leaves,Aromatics,4.0,0.4,Crushed garlic cloves,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+26,Mysore Rasam,Dal & Lentils,South Indian,160,18.0,Mustard Seeds & Dry Red Chilli,Spices,1.5,0.15,Whole tadka,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+26,Mysore Rasam,Dal & Lentils,South Indian,160,18.0,Fresh Coriander Leaves,Herbs,4.0,0.4,Generous chopped greens,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+26,Mysore Rasam,Dal & Lentils,South Indian,160,18.0,Cooking Salt,Seasoning,3.0,0.3,Salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+27,Moong Dal Tadka,Dal & Lentils,National / Home Style,175,20.0,Yellow Split Moong Dal,Lentils,48.0,4.8,Light yellow moong dal,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+27,Moong Dal Tadka,Dal & Lentils,National / Home Style,175,20.0,Chopped Tomato,Vegetable,22.0,2.2,Fresh diced tomatoes,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+27,Moong Dal Tadka,Dal & Lentils,National / Home Style,175,20.0,Pure Desi Ghee,Fat,10.0,1.0,Desi ghee,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+27,Moong Dal Tadka,Dal & Lentils,National / Home Style,175,20.0,Cumin Seeds & Green Chillies,Aromatics,4.0,0.4,Slit chillies and jeera,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+27,Moong Dal Tadka,Dal & Lentils,National / Home Style,175,20.0,Turmeric & Hing,Spices,1.5,0.15,Mild seasoning,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+27,Moong Dal Tadka,Dal & Lentils,National / Home Style,175,20.0,Fresh Coriander,Herbs,3.0,0.3,Chopped leaves,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+27,Moong Dal Tadka,Dal & Lentils,National / Home Style,175,20.0,Cooking Salt,Seasoning,3.5,0.35,Salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+28,Panchmel Dal (Rajasthani Panchratna),Dal & Lentils,Rajasthani,190,23.0,"Mixed 5 Dals (Toor, Moong, Chana, Urad, Masoor)",Lentils,50.0,5.0,Equal blend of five lentils,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+28,Panchmel Dal (Rajasthani Panchratna),Dal & Lentils,Rajasthani,190,23.0,Chopped Onions & Tomatoes,Vegetable,35.0,3.5,Masala base,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+28,Panchmel Dal (Rajasthani Panchratna),Dal & Lentils,Rajasthani,190,23.0,Pure Desi Ghee,Fat,14.0,1.4,Traditional Rajasthani ghee,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+28,Panchmel Dal (Rajasthani Panchratna),Dal & Lentils,Rajasthani,190,23.0,Ginger-Garlic-Chilli Paste,Aromatics,8.0,0.8,Spicy paste,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+28,Panchmel Dal (Rajasthani Panchratna),Dal & Lentils,Rajasthani,190,23.0,"Cumin, Cloves, Cardamom",Spices,3.0,0.3,Whole spices,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+28,Panchmel Dal (Rajasthani Panchratna),Dal & Lentils,Rajasthani,190,23.0,Dry Mango Powder (Amchur),Spices,2.0,0.2,Tangy flavor,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+28,Panchmel Dal (Rajasthani Panchratna),Dal & Lentils,Rajasthani,190,23.0,Turmeric & Red Chilli Powder,Spices,3.0,0.3,Spice powders,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+28,Panchmel Dal (Rajasthani Panchratna),Dal & Lentils,Rajasthani,190,23.0,Cooking Salt,Seasoning,3.5,0.35,Salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+29,Maa Chole ki Dal (Langarwali Dal),Dal & Lentils,Punjabi,195,24.0,Split Black Urad (Urad Dal Chilka),Lentils,35.0,3.5,Lentils with husk,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+29,Maa Chole ki Dal (Langarwali Dal),Dal & Lentils,Punjabi,195,24.0,Bengal Gram Dal (Chana Dal),Lentils,20.0,2.0,Chana dal,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+29,Maa Chole ki Dal (Langarwali Dal),Dal & Lentils,Punjabi,195,24.0,Finely Chopped Onions,Vegetable,20.0,2.0,Sauteed onion,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+29,Maa Chole ki Dal (Langarwali Dal),Dal & Lentils,Punjabi,195,24.0,Fresh Chopped Tomatoes,Vegetable,25.0,2.5,Fresh tomatoes,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+29,Maa Chole ki Dal (Langarwali Dal),Dal & Lentils,Punjabi,195,24.0,Desi Ghee,Fat,12.0,1.2,Desi ghee,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+29,Maa Chole ki Dal (Langarwali Dal),Dal & Lentils,Punjabi,195,24.0,Fresh Ginger (Thin Juliennes),Aromatics,6.0,0.6,Pounded ginger,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+29,Maa Chole ki Dal (Langarwali Dal),Dal & Lentils,Punjabi,195,24.0,Garlic & Green Chillies,Aromatics,6.0,0.6,Crushed garlic,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+29,Maa Chole ki Dal (Langarwali Dal),Dal & Lentils,Punjabi,195,24.0,"Turmeric, Garam Masala",Spices,3.0,0.3,Spices,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+29,Maa Chole ki Dal (Langarwali Dal),Dal & Lentils,Punjabi,195,24.0,Cooking Salt,Seasoning,3.5,0.35,Salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+30,Gujarati Khatti Meethi Dal,Dal & Lentils,Gujarati,180,22.0,Toor Dal,Lentils,45.0,4.5,Cooked smooth toor dal,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+30,Gujarati Khatti Meethi Dal,Dal & Lentils,Gujarati,180,22.0,Fresh Tomato Cubes,Vegetable,20.0,2.0,Chopped tomato,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+30,Gujarati Khatti Meethi Dal,Dal & Lentils,Gujarati,180,22.0,Jaggery (Gor),Sweetener,8.0,0.8,Natural organic jaggery,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+30,Gujarati Khatti Meethi Dal,Dal & Lentils,Gujarati,180,22.0,Kokum / Lemon Juice,Condiment,4.0,0.4,Sour balance,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+30,Gujarati Khatti Meethi Dal,Dal & Lentils,Gujarati,180,22.0,Raw Peanuts,Legumes,5.0,0.5,Boiled peanuts,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+30,Gujarati Khatti Meethi Dal,Dal & Lentils,Gujarati,180,22.0,Peanut Oil / Ghee,Fat,10.0,1.0,Oil for tempering,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+30,Gujarati Khatti Meethi Dal,Dal & Lentils,Gujarati,180,22.0,"Mustard, Cumin, Cinnamon, Clove",Spices,2.5,0.25,Sweet aromatic spices,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+30,Gujarati Khatti Meethi Dal,Dal & Lentils,Gujarati,180,22.0,Curry Leaves & Ginger-Chilli Paste,Aromatics,4.0,0.4,Fresh flavor,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+30,Gujarati Khatti Meethi Dal,Dal & Lentils,Gujarati,180,22.0,Cooking Salt,Seasoning,3.5,0.35,Salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+31,Andhra Pappu (Tomato Pappu),Dal & Lentils,Andhra Pradesh,185,22.0,Toor Dal,Lentils,48.0,4.8,Pigeon pea dal,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+31,Andhra Pappu (Tomato Pappu),Dal & Lentils,Andhra Pradesh,185,22.0,Country Ripe Tomatoes,Vegetable,40.0,4.0,Tangy tomatoes,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+31,Andhra Pappu (Tomato Pappu),Dal & Lentils,Andhra Pradesh,185,22.0,Green Chillies & Garlic,Aromatics,8.0,0.8,Crushed spicy chillies and garlic,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+31,Andhra Pappu (Tomato Pappu),Dal & Lentils,Andhra Pradesh,185,22.0,Refined Oil,Fat,10.0,1.0,Tempering oil,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+31,Andhra Pappu (Tomato Pappu),Dal & Lentils,Andhra Pradesh,185,22.0,Mustard Seeds & Cumin,Spices,2.5,0.25,Tadka spices,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+31,Andhra Pappu (Tomato Pappu),Dal & Lentils,Andhra Pradesh,185,22.0,Curry Leaves & Dried Red Chillies,Herbs/Spices,3.0,0.3,Crispy tadka,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+31,Andhra Pappu (Tomato Pappu),Dal & Lentils,Andhra Pradesh,185,22.0,Turmeric & Hing,Spices,1.5,0.15,Aromatics,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+31,Andhra Pappu (Tomato Pappu),Dal & Lentils,Andhra Pradesh,185,22.0,Cooking Salt,Seasoning,3.5,0.35,Salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+32,Urad Dal Tadka (Dhuli Urad),Dal & Lentils,North Indian,180,22.0,White Urad Dal (Split Washed),Lentils,48.0,4.8,White skinless urad dal,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+32,Urad Dal Tadka (Dhuli Urad),Dal & Lentils,North Indian,180,22.0,Pure Desi Ghee,Fat,12.0,1.2,Desi ghee,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+32,Urad Dal Tadka (Dhuli Urad),Dal & Lentils,North Indian,180,22.0,Cumin Seeds & Hing,Spices,2.5,0.25,Digestive tadka,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+32,Urad Dal Tadka (Dhuli Urad),Dal & Lentils,North Indian,180,22.0,Fresh Ginger Juliennes,Aromatics,6.0,0.6,Crispy ginger matchsticks,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+32,Urad Dal Tadka (Dhuli Urad),Dal & Lentils,North Indian,180,22.0,Green Chillies,Aromatics,3.0,0.3,Slit chillies,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+32,Urad Dal Tadka (Dhuli Urad),Dal & Lentils,North Indian,180,22.0,Red Chilli Powder & Coriander,Spices,3.0,0.3,Seasoning,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+32,Urad Dal Tadka (Dhuli Urad),Dal & Lentils,North Indian,180,22.0,Cooking Salt,Seasoning,3.5,0.35,Salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+33,Rajma Masala (Punjabi Style),Dal & Lentils,Punjabi,210,26.0,Chitra / Kashmiri Red Kidney Beans (Rajma),Legumes,55.0,5.5,Soaked overnight raw rajma,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+33,Rajma Masala (Punjabi Style),Dal & Lentils,Punjabi,210,26.0,Finely Chopped Red Onions,Vegetable,30.0,3.0,Slow-browned onions,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+33,Rajma Masala (Punjabi Style),Dal & Lentils,Punjabi,210,26.0,Fresh Tomato Puree,Vegetable,40.0,4.0,Smooth tomato gravy,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+33,Rajma Masala (Punjabi Style),Dal & Lentils,Punjabi,210,26.0,Refined Cooking Oil / Ghee,Fat,14.0,1.4,Cooking medium,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+33,Rajma Masala (Punjabi Style),Dal & Lentils,Punjabi,210,26.0,Ginger-Garlic Paste,Aromatics,10.0,1.0,Fresh paste,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+33,Rajma Masala (Punjabi Style),Dal & Lentils,Punjabi,210,26.0,Rajma Masala & Garam Masala,Spices,5.0,0.5,"Coriander, amchur, cumin, clove",Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+33,Rajma Masala (Punjabi Style),Dal & Lentils,Punjabi,210,26.0,Turmeric & Degi Mirch Powder,Spices,3.0,0.3,Vibrant red gravy,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+33,Rajma Masala (Punjabi Style),Dal & Lentils,Punjabi,210,26.0,Fresh Coriander Leaves,Herbs,3.0,0.3,Chopped garnish,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+33,Rajma Masala (Punjabi Style),Dal & Lentils,Punjabi,210,26.0,Cooking Salt,Seasoning,4.0,0.4,Salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+34,Pindi Chole (Amritsari Chana),Dal & Lentils,Punjabi,210,26.0,White Kabuli Chickpeas (Chole),Legumes,55.0,5.5,Soaked raw chickpeas,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+34,Pindi Chole (Amritsari Chana),Dal & Lentils,Punjabi,210,26.0,Black Tea Bag / Amla Infusion,Condiment,2.0,0.2,For authentic dark color,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+34,Pindi Chole (Amritsari Chana),Dal & Lentils,Punjabi,210,26.0,Finely Chopped Onion,Vegetable,28.0,2.8,Caramelized onion,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+34,Pindi Chole (Amritsari Chana),Dal & Lentils,Punjabi,210,26.0,Fresh Tomato Puree,Vegetable,32.0,3.2,Cooked puree,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+34,Pindi Chole (Amritsari Chana),Dal & Lentils,Punjabi,210,26.0,Refined Cooking Oil & Ghee,Fat,14.0,1.4,Cooking fat,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+34,Pindi Chole (Amritsari Chana),Dal & Lentils,Punjabi,210,26.0,Ginger-Garlic Paste,Aromatics,10.0,1.0,Fresh paste,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+34,Pindi Chole (Amritsari Chana),Dal & Lentils,Punjabi,210,26.0,Chole Masala & Anardana (Pomegranate Seed),Spices,6.0,0.6,Tangy earthy dark spice mix,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+34,Pindi Chole (Amritsari Chana),Dal & Lentils,Punjabi,210,26.0,Slit Green Chillies & Ginger Juliennes,Aromatics,5.0,0.5,Garnish,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+34,Pindi Chole (Amritsari Chana),Dal & Lentils,Punjabi,210,26.0,Cooking Salt,Seasoning,4.0,0.4,Salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+35,Kala Chana Curry (Black Chickpea),Dal & Lentils,North / South Indian,195,24.0,Desi Black Chickpeas (Kala Chana),Legumes,52.0,5.2,Soaked black chana,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+35,Kala Chana Curry (Black Chickpea),Dal & Lentils,North / South Indian,195,24.0,Chopped Red Onion,Vegetable,25.0,2.5,Browned onion,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+35,Kala Chana Curry (Black Chickpea),Dal & Lentils,North / South Indian,195,24.0,Fresh Tomatoes,Vegetable,30.0,3.0,Pureed tomatoes,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+35,Kala Chana Curry (Black Chickpea),Dal & Lentils,North / South Indian,195,24.0,Cooking Oil,Fat,12.0,1.2,Mustard or refined oil,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+35,Kala Chana Curry (Black Chickpea),Dal & Lentils,North / South Indian,195,24.0,Ginger-Garlic Paste,Aromatics,8.0,0.8,Pounded aromatics,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+35,Kala Chana Curry (Black Chickpea),Dal & Lentils,North / South Indian,195,24.0,"Coriander, Cumin, Garam Masala",Spices,5.0,0.5,Warm spices,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+35,Kala Chana Curry (Black Chickpea),Dal & Lentils,North / South Indian,195,24.0,Turmeric & Red Chilli Powder,Spices,2.5,0.25,Color and heat,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+35,Kala Chana Curry (Black Chickpea),Dal & Lentils,North / South Indian,195,24.0,Fresh Coriander Leaves,Herbs,3.0,0.3,Garnish,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+35,Kala Chana Curry (Black Chickpea),Dal & Lentils,North / South Indian,195,24.0,Cooking Salt,Seasoning,3.5,0.35,Salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+36,Paneer Butter Masala,Vegetarian Curry,North Indian / Mughlai,220,28.0,Fresh Malai Paneer Cubes,Dairy,80.0,8.0,Soft fresh cottage cheese,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+36,Paneer Butter Masala,Vegetarian Curry,North Indian / Mughlai,220,28.0,Ripe Red Tomato Puree,Vegetable,65.0,6.5,Smooth strained tomato sauce,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+36,Paneer Butter Masala,Vegetarian Curry,North Indian / Mughlai,220,28.0,Sliced Red Onion (Blanched Paste),Vegetable,25.0,2.5,Boiled white onion puree,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+36,Paneer Butter Masala,Vegetarian Curry,North Indian / Mughlai,220,28.0,Salted Dairy Butter,Dairy,16.0,1.6,Rich table butter,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+36,Paneer Butter Masala,Vegetarian Curry,North Indian / Mughlai,220,28.0,Fresh Dairy Cream,Dairy,12.0,1.2,Fresh cooking cream,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+36,Paneer Butter Masala,Vegetarian Curry,North Indian / Mughlai,220,28.0,Cashew Nut Paste (Kaju),Nuts,10.0,1.0,Soaked ground cashew nut cream,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+36,Paneer Butter Masala,Vegetarian Curry,North Indian / Mughlai,220,28.0,Ginger-Garlic Paste,Aromatics,8.0,0.8,Cooked aromatic paste,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+36,Paneer Butter Masala,Vegetarian Curry,North Indian / Mughlai,220,28.0,Kashmiri Red Chilli Powder,Spices,3.0,0.3,Mild red color,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+36,Paneer Butter Masala,Vegetarian Curry,North Indian / Mughlai,220,28.0,Kasuri Methi & Garam Masala,Spices,2.5,0.25,Crushed fragrant fenugreek leaves,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+36,Paneer Butter Masala,Vegetarian Curry,North Indian / Mughlai,220,28.0,Sugar & Salt,Seasoning,4.0,0.4,Subtle sweet balance and salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+37,Palak Paneer,Vegetarian Curry,North Indian,210,26.0,Fresh Green Spinach (Palak),Vegetable,120.0,12.0,Cleaned blanched spinach leaves,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+37,Palak Paneer,Vegetarian Curry,North Indian,210,26.0,Fresh Paneer Cubes,Dairy,80.0,8.0,Soft paneer cubes,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+37,Palak Paneer,Vegetarian Curry,North Indian,210,26.0,Finely Chopped Red Onion,Vegetable,22.0,2.2,Sauteed onion,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+37,Palak Paneer,Vegetarian Curry,North Indian,210,26.0,Fresh Tomatoes,Vegetable,20.0,2.0,Chopped tomatoes,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+37,Palak Paneer,Vegetarian Curry,North Indian,210,26.0,Pure Desi Ghee & Oil,Fat,12.0,1.2,Ghee and oil,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+37,Palak Paneer,Vegetarian Curry,North Indian,210,26.0,Fresh Garlic Cloves,Aromatics,8.0,0.8,Finely minced fresh garlic,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+37,Palak Paneer,Vegetarian Curry,North Indian,210,26.0,Ginger & Green Chillies,Aromatics,6.0,0.6,Crushed ginger and chillies,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+37,Palak Paneer,Vegetarian Curry,North Indian,210,26.0,Fresh Cream,Dairy,8.0,0.8,Cream for garnish and softness,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+37,Palak Paneer,Vegetarian Curry,North Indian,210,26.0,Garam Masala & Cumin,Spices,2.5,0.25,Aromatic spices,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+37,Palak Paneer,Vegetarian Curry,North Indian,210,26.0,Cooking Salt,Seasoning,3.5,0.35,Salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+38,Kadai Paneer,Vegetarian Curry,North Indian / Dhaba,215,27.0,Fresh Paneer Cubes,Dairy,80.0,8.0,Paneer cubes,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+38,Kadai Paneer,Vegetarian Curry,North Indian / Dhaba,215,27.0,Green Bell Peppers (Capsicum),Vegetable,35.0,3.5,Diced green capsicum,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+38,Kadai Paneer,Vegetarian Curry,North Indian / Dhaba,215,27.0,Red Onion Cubes & Chopped,Vegetable,35.0,3.5,Diced crunchy onions and gravy onion,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+38,Kadai Paneer,Vegetarian Curry,North Indian / Dhaba,215,27.0,Fresh Ripe Tomatoes,Vegetable,50.0,5.0,Pureed ripe tomatoes,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+38,Kadai Paneer,Vegetarian Curry,North Indian / Dhaba,215,27.0,Refined Cooking Oil,Fat,14.0,1.4,Vegetable oil,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+38,Kadai Paneer,Vegetarian Curry,North Indian / Dhaba,215,27.0,"Kadai Masala (Coriander, Red Chilli, Fennel)",Spices,5.0,0.5,Freshly roasted crushed spices,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+38,Kadai Paneer,Vegetarian Curry,North Indian / Dhaba,215,27.0,Ginger-Garlic Paste,Aromatics,8.0,0.8,Fresh paste,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+38,Kadai Paneer,Vegetarian Curry,North Indian / Dhaba,215,27.0,Kasuri Methi & Garam Masala,Spices,2.0,0.2,Finishing herbs,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+38,Kadai Paneer,Vegetarian Curry,North Indian / Dhaba,215,27.0,Cooking Salt,Seasoning,3.5,0.35,Salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+39,Shahi Paneer,Vegetarian Curry,Mughlai,220,28.0,Fresh Paneer Cubes,Dairy,80.0,8.0,Soft paneer cubes,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+39,Shahi Paneer,Vegetarian Curry,Mughlai,220,28.0,Boiled White Onion Paste,Vegetable,30.0,3.0,Sweet onion base,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+39,Shahi Paneer,Vegetarian Curry,Mughlai,220,28.0,Cashew Nut & Almond Paste,Nuts,15.0,1.5,Rich nutty gravy base,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+39,Shahi Paneer,Vegetarian Curry,Mughlai,220,28.0,Fresh Curd / Dahi,Dairy,18.0,1.8,Whisked yogurt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+39,Shahi Paneer,Vegetarian Curry,Mughlai,220,28.0,Fresh Dairy Cream,Dairy,12.0,1.2,Thick cream,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+39,Shahi Paneer,Vegetarian Curry,Mughlai,220,28.0,Pure Desi Ghee,Fat,14.0,1.4,Aromatic cow ghee,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+39,Shahi Paneer,Vegetarian Curry,Mughlai,220,28.0,Ginger-Garlic Paste,Aromatics,8.0,0.8,Mild paste,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+39,Shahi Paneer,Vegetarian Curry,Mughlai,220,28.0,Cardamom & Mace Powder (Elaichi-Javitri),Spices,2.0,0.2,Royal Mughlai aroma,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+39,Shahi Paneer,Vegetarian Curry,Mughlai,220,28.0,Saffron Threads & Sugar,Seasoning,2.0,0.2,Aroma and sweetness,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+39,Shahi Paneer,Vegetarian Curry,Mughlai,220,28.0,Cooking Salt,Seasoning,3.5,0.35,Salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+40,Matar Paneer,Vegetarian Curry,North Indian,210,26.0,Fresh Paneer Cubes,Dairy,65.0,6.5,Lightly pan-fried paneer,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+40,Matar Paneer,Vegetarian Curry,North Indian,210,26.0,Green Peas (Fresh/Frozen),Vegetable,45.0,4.5,Sweet green peas,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+40,Matar Paneer,Vegetarian Curry,North Indian,210,26.0,Finely Chopped Onions,Vegetable,25.0,2.5,Sauteed onion,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+40,Matar Paneer,Vegetarian Curry,North Indian,210,26.0,Fresh Tomato Puree,Vegetable,40.0,4.0,Rich tomato base,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+40,Matar Paneer,Vegetarian Curry,North Indian,210,26.0,Refined Cooking Oil,Fat,12.0,1.2,Vegetable oil,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+40,Matar Paneer,Vegetarian Curry,North Indian,210,26.0,Ginger-Garlic Paste,Aromatics,8.0,0.8,Fresh paste,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+40,Matar Paneer,Vegetarian Curry,North Indian,210,26.0,"Coriander, Cumin, Turmeric Powder",Spices,4.0,0.4,Basic ground spices,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+40,Matar Paneer,Vegetarian Curry,North Indian,210,26.0,Garam Masala & Kasuri Methi,Spices,2.0,0.2,Finishing spices,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+40,Matar Paneer,Vegetarian Curry,North Indian,210,26.0,Cooking Salt,Seasoning,3.5,0.35,Salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+41,Aloo Gobi Masala,Vegetarian Curry,North Indian,200,24.0,Fresh Cauliflower (Gobi Florets),Vegetable,80.0,8.0,Cut fresh cauliflower florets,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+41,Aloo Gobi Masala,Vegetarian Curry,North Indian,200,24.0,Potatoes (Aloo Cubes),Vegetable,60.0,6.0,Peeled diced potatoes,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+41,Aloo Gobi Masala,Vegetarian Curry,North Indian,200,24.0,Chopped Red Onion,Vegetable,20.0,2.0,Sauteed onion,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+41,Aloo Gobi Masala,Vegetarian Curry,North Indian,200,24.0,Fresh Diced Tomatoes,Vegetable,25.0,2.5,Chopped tomatoes,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+41,Aloo Gobi Masala,Vegetarian Curry,North Indian,200,24.0,Mustard Oil / Refined Oil,Fat,14.0,1.4,Pungent or refined oil,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+41,Aloo Gobi Masala,Vegetarian Curry,North Indian,200,24.0,Ginger Juliennes & Green Chillies,Aromatics,6.0,0.6,Fresh ginger matchsticks,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+41,Aloo Gobi Masala,Vegetarian Curry,North Indian,200,24.0,Cumin Seeds (Jeera),Spices,2.0,0.2,Whole jeera,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+41,Aloo Gobi Masala,Vegetarian Curry,North Indian,200,24.0,"Turmeric, Coriander, Chilli Powder",Spices,4.0,0.4,Dry spice powders,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+41,Aloo Gobi Masala,Vegetarian Curry,North Indian,200,24.0,Garam Masala & Amchur,Spices,2.0,0.2,Tangy finishing spice,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+41,Aloo Gobi Masala,Vegetarian Curry,North Indian,200,24.0,Fresh Coriander Leaves,Herbs,3.0,0.3,Garnish,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+41,Aloo Gobi Masala,Vegetarian Curry,North Indian,200,24.0,Cooking Salt,Seasoning,3.5,0.35,Salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+42,Aloo Matar Curry,Vegetarian Curry,North Indian,195,24.0,Potatoes (Aloo),Vegetable,70.0,7.0,Boiled cubed potatoes,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+42,Aloo Matar Curry,Vegetarian Curry,North Indian,195,24.0,Green Peas (Matar),Vegetable,45.0,4.5,Tender peas,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+42,Aloo Matar Curry,Vegetarian Curry,North Indian,195,24.0,Chopped Onions,Vegetable,20.0,2.0,Sauteed onions,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+42,Aloo Matar Curry,Vegetarian Curry,North Indian,195,24.0,Fresh Tomato Puree,Vegetable,30.0,3.0,Tangy tomato gravy,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+42,Aloo Matar Curry,Vegetarian Curry,North Indian,195,24.0,Cooking Oil,Fat,12.0,1.2,Refined oil,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+42,Aloo Matar Curry,Vegetarian Curry,North Indian,195,24.0,Ginger-Garlic Paste,Aromatics,6.0,0.6,Aromatic paste,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+42,Aloo Matar Curry,Vegetarian Curry,North Indian,195,24.0,"Turmeric, Cumin, Coriander Powder",Spices,4.0,0.4,Spices,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+42,Aloo Matar Curry,Vegetarian Curry,North Indian,195,24.0,Fresh Coriander,Herbs,3.0,0.3,Garnish,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+42,Aloo Matar Curry,Vegetarian Curry,North Indian,195,24.0,Cooking Salt,Seasoning,3.5,0.35,Salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+43,Dum Aloo (Kashmiri Style),Vegetarian Curry,Kashmiri,210,26.0,Baby Potatoes (Pricked & Fried),Vegetable,110.0,11.0,Whole baby potatoes deep fried,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+43,Dum Aloo (Kashmiri Style),Vegetarian Curry,Kashmiri,210,26.0,Fresh Whisked Curd / Dahi,Dairy,40.0,4.0,Rich yogurt sauce,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+43,Dum Aloo (Kashmiri Style),Vegetarian Curry,Kashmiri,210,26.0,Mustard Oil,Fat,16.0,1.6,Smoking hot mustard oil,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+43,Dum Aloo (Kashmiri Style),Vegetarian Curry,Kashmiri,210,26.0,Kashmiri Red Chilli Powder (Degi Mirch),Spices,6.0,0.6,Vibrant red color without extreme heat,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+43,Dum Aloo (Kashmiri Style),Vegetarian Curry,Kashmiri,210,26.0,Fennel Seed Powder (Saunf),Spices,4.0,0.4,Kashmiri aromatic staple,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+43,Dum Aloo (Kashmiri Style),Vegetarian Curry,Kashmiri,210,26.0,Dry Ginger Powder (Sonth),Spices,3.0,0.3,Warm ginger powder,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+43,Dum Aloo (Kashmiri Style),Vegetarian Curry,Kashmiri,210,26.0,"Whole Spices (Cloves, Cardamom, Hing)",Spices,2.5,0.25,Aromatics,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+43,Dum Aloo (Kashmiri Style),Vegetarian Curry,Kashmiri,210,26.0,Cooking Salt,Seasoning,3.5,0.35,Salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+44,Baingan Bharta,Vegetarian Curry,Punjabi,190,22.0,Large Bharta Eggplants (Brinjal),Vegetable,140.0,14.0,Charcoal roasted mashed brinjal,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+44,Baingan Bharta,Vegetarian Curry,Punjabi,190,22.0,Finely Chopped Red Onion,Vegetable,35.0,3.5,Sauteed onion,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+44,Baingan Bharta,Vegetarian Curry,Punjabi,190,22.0,Fresh Ripe Tomatoes,Vegetable,35.0,3.5,Diced tomatoes,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+44,Baingan Bharta,Vegetarian Curry,Punjabi,190,22.0,Green Peas (Optional),Vegetable,15.0,1.5,Sweet peas,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+44,Baingan Bharta,Vegetarian Curry,Punjabi,190,22.0,Mustard Oil / Desi Ghee,Fat,14.0,1.4,For smoky flavor,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+44,Baingan Bharta,Vegetarian Curry,Punjabi,190,22.0,Fresh Garlic & Green Chillies,Aromatics,8.0,0.8,Crushed garlic and chillies,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+44,Baingan Bharta,Vegetarian Curry,Punjabi,190,22.0,Coriander & Red Chilli Powder,Spices,3.5,0.35,Ground spices,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+44,Baingan Bharta,Vegetarian Curry,Punjabi,190,22.0,Fresh Coriander Leaves,Herbs,4.0,0.4,Generous garnish,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+44,Baingan Bharta,Vegetarian Curry,Punjabi,190,22.0,Cooking Salt,Seasoning,3.5,0.35,Salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+45,Bhindi Masala (Okra),Vegetarian Curry,North Indian,185,21.0,Fresh Okra / Ladyfinger (Bhindi),Vegetable,110.0,11.0,Washed dried cut okra pieces,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+45,Bhindi Masala (Okra),Vegetarian Curry,North Indian,185,21.0,Sliced Red Onions,Vegetable,35.0,3.5,Crispy sauteed onions,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+45,Bhindi Masala (Okra),Vegetarian Curry,North Indian,185,21.0,Chopped Tomatoes,Vegetable,20.0,2.0,Diced tomatoes,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+45,Bhindi Masala (Okra),Vegetarian Curry,North Indian,185,21.0,Refined Cooking Oil,Fat,15.0,1.5,Ample oil to avoid sliminess,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+45,Bhindi Masala (Okra),Vegetarian Curry,North Indian,185,21.0,Ginger & Green Chillies,Aromatics,5.0,0.5,Minced aromatics,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+45,Bhindi Masala (Okra),Vegetarian Curry,North Indian,185,21.0,Amchur (Dry Mango Powder),Spices,2.5,0.25,Essential sourness for okra,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+45,Bhindi Masala (Okra),Vegetarian Curry,North Indian,185,21.0,"Coriander, Cumin, Turmeric Powder",Spices,4.0,0.4,Spices,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+45,Bhindi Masala (Okra),Vegetarian Curry,North Indian,185,21.0,Cooking Salt,Seasoning,3.5,0.35,Salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+46,Mixed Vegetable Korma,Vegetarian Curry,South Indian / Chettinad,210,26.0,"Mixed Veggies (Carrot, Beans, Potato, Cauliflower)",Vegetable,80.0,8.0,Diced fresh vegetables,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+46,Mixed Vegetable Korma,Vegetarian Curry,South Indian / Chettinad,210,26.0,Fresh Coconut Paste,Coconut,20.0,2.0,Fresh grated coconut paste,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+46,Mixed Vegetable Korma,Vegetarian Curry,South Indian / Chettinad,210,26.0,Poppy Seeds & Cashew Paste,Nuts/Seeds,10.0,1.0,Creamy korma binder,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+46,Mixed Vegetable Korma,Vegetarian Curry,South Indian / Chettinad,210,26.0,Chopped Onion,Vegetable,25.0,2.5,Sauteed onion,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+46,Mixed Vegetable Korma,Vegetarian Curry,South Indian / Chettinad,210,26.0,Fresh Tomato,Vegetable,20.0,2.0,Chopped tomato,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+46,Mixed Vegetable Korma,Vegetarian Curry,South Indian / Chettinad,210,26.0,Refined Oil / Ghee,Fat,12.0,1.2,Cooking medium,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+46,Mixed Vegetable Korma,Vegetarian Curry,South Indian / Chettinad,210,26.0,Ginger-Garlic-Fennel Paste,Aromatics,8.0,0.8,South Indian aromatic paste,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+46,Mixed Vegetable Korma,Vegetarian Curry,South Indian / Chettinad,210,26.0,Curry Leaves & Whole Spices,Herbs/Spices,3.0,0.3,Fragrant spices,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+46,Mixed Vegetable Korma,Vegetarian Curry,South Indian / Chettinad,210,26.0,Cooking Salt,Seasoning,3.5,0.35,Salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+47,Vegetable Jalfrezi,Vegetarian Curry,Anglo-Indian / Restaurant,205,25.0,"Mixed Batons (Capsicum, Carrot, Babycorn, Beans)",Vegetable,85.0,8.5,Stir-fried crisp vegetable batons,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+47,Vegetable Jalfrezi,Vegetarian Curry,Anglo-Indian / Restaurant,205,25.0,Fresh Paneer Strips,Dairy,25.0,2.5,Paneer fingers,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+47,Vegetable Jalfrezi,Vegetarian Curry,Anglo-Indian / Restaurant,205,25.0,Sliced Red Onions,Vegetable,25.0,2.5,Sauteed onion petals,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+47,Vegetable Jalfrezi,Vegetarian Curry,Anglo-Indian / Restaurant,205,25.0,Tomato Puree & Vinegar,Vegetable/Condiment,35.0,3.5,Tangy sweet spicy sauce,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+47,Vegetable Jalfrezi,Vegetarian Curry,Anglo-Indian / Restaurant,205,25.0,Refined Oil,Fat,14.0,1.4,Stir-fry oil,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+47,Vegetable Jalfrezi,Vegetarian Curry,Anglo-Indian / Restaurant,205,25.0,Ginger Juliennes & Slit Chillies,Aromatics,6.0,0.6,Crisp aromatics,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+47,Vegetable Jalfrezi,Vegetarian Curry,Anglo-Indian / Restaurant,205,25.0,"Cumin, Coriander, Garam Masala",Spices,4.0,0.4,Dry spices,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+47,Vegetable Jalfrezi,Vegetarian Curry,Anglo-Indian / Restaurant,205,25.0,Cooking Salt,Seasoning,3.5,0.35,Salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+48,Malai Kofta,Vegetarian Curry,North Indian / Mughlai,230,28.0,Fresh Paneer (Grated for Kofta),Dairy,40.0,4.0,Soft paneer base,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+48,Malai Kofta,Vegetarian Curry,North Indian / Mughlai,230,28.0,Boiled Potatoes (Mashed for Kofta),Vegetable,35.0,3.5,Potato binder,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+48,Malai Kofta,Vegetarian Curry,North Indian / Mughlai,230,28.0,Cornflour & Raisins,Starch/Dry Fruits,10.0,1.0,Binder and sweet center,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+48,Malai Kofta,Vegetarian Curry,North Indian / Mughlai,230,28.0,Cashew Nut Puree,Nuts,18.0,1.8,Rich velvet gravy base,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+48,Malai Kofta,Vegetarian Curry,North Indian / Mughlai,230,28.0,Fresh Tomato Puree,Vegetable,30.0,3.0,Mild tomato puree,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+48,Malai Kofta,Vegetarian Curry,North Indian / Mughlai,230,28.0,Fresh Heavy Cream & Butter,Dairy,18.0,1.8,Butter and cream,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+48,Malai Kofta,Vegetarian Curry,North Indian / Mughlai,230,28.0,Refined Oil (Frying & Cooking),Fat,20.0,2.0,For deep frying kofta and gravy,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+48,Malai Kofta,Vegetarian Curry,North Indian / Mughlai,230,28.0,Ginger-Garlic Paste,Aromatics,6.0,0.6,Mild aromatic paste,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+48,Malai Kofta,Vegetarian Curry,North Indian / Mughlai,230,28.0,"Shahi Spices (Cardamom, Mace)",Spices,2.5,0.25,Sweet Mughlai spices,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+48,Malai Kofta,Vegetarian Curry,North Indian / Mughlai,230,28.0,Cooking Salt,Seasoning,3.5,0.35,Salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+49,Navratan Korma,Vegetarian Curry,Mughlai,225,28.0,"Assorted 9 Jewels (Veggies, Paneer, Dry Fruits, Pineapple)",Mixed,95.0,9.5,9 precious ingredients blend,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+49,Navratan Korma,Vegetarian Curry,Mughlai,225,28.0,Cashew-Poppy Seed Paste,Nuts/Seeds,18.0,1.8,Creamy white gravy,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+49,Navratan Korma,Vegetarian Curry,Mughlai,225,28.0,Fresh Cream & Milk,Dairy,20.0,2.0,Rich dairy base,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+49,Navratan Korma,Vegetarian Curry,Mughlai,225,28.0,Desi Ghee & Oil,Fat,14.0,1.4,Aromatic fat,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+49,Navratan Korma,Vegetarian Curry,Mughlai,225,28.0,Boiled Onion Puree,Vegetable,20.0,2.0,Sweet white gravy base,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+49,Navratan Korma,Vegetarian Curry,Mughlai,225,28.0,Ginger-Green Chilli Paste,Aromatics,6.0,0.6,Mild seasoning,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+49,Navratan Korma,Vegetarian Curry,Mughlai,225,28.0,White Pepper & Green Cardamom,Spices,2.0,0.2,Fragrant spices,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+49,Navratan Korma,Vegetarian Curry,Mughlai,225,28.0,Sugar & Salt,Seasoning,3.0,0.3,Subtle sweetness and salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+50,Lauki Chana Dal (Bottle Gourd),Vegetarian Curry,Home Style / Bihar,180,22.0,Fresh Bottle Gourd (Lauki / Doodhi Cubes),Vegetable,80.0,8.0,Tender peeled bottle gourd,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+50,Lauki Chana Dal (Bottle Gourd),Vegetarian Curry,Home Style / Bihar,180,22.0,Bengal Gram Dal (Chana Dal),Lentils,35.0,3.5,Soaked chana dal,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+50,Lauki Chana Dal (Bottle Gourd),Vegetarian Curry,Home Style / Bihar,180,22.0,Chopped Tomato,Vegetable,25.0,2.5,Fresh diced tomato,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+50,Lauki Chana Dal (Bottle Gourd),Vegetarian Curry,Home Style / Bihar,180,22.0,Refined Cooking Oil / Ghee,Fat,10.0,1.0,Tempering fat,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+50,Lauki Chana Dal (Bottle Gourd),Vegetarian Curry,Home Style / Bihar,180,22.0,Cumin Seeds & Hing,Spices,2.0,0.2,Whole jeera and hing,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+50,Lauki Chana Dal (Bottle Gourd),Vegetarian Curry,Home Style / Bihar,180,22.0,Ginger & Green Chillies,Aromatics,5.0,0.5,Crushed paste,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+50,Lauki Chana Dal (Bottle Gourd),Vegetarian Curry,Home Style / Bihar,180,22.0,"Turmeric, Coriander, Garam Masala",Spices,3.5,0.35,Home style spices,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+50,Lauki Chana Dal (Bottle Gourd),Vegetarian Curry,Home Style / Bihar,180,22.0,Cooking Salt,Seasoning,3.5,0.35,Salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+51,Tindora Masala (Kundru),Vegetarian Curry,Gujarati / Maharashtra,175,20.0,Fresh Ivy Gourd (Tindora / Kundru Slit),Vegetable,110.0,11.0,Vertically slit ivy gourd,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+51,Tindora Masala (Kundru),Vegetarian Curry,Gujarati / Maharashtra,175,20.0,Crushed Roasted Peanuts,Legumes,15.0,1.5,Coarse peanut powder,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+51,Tindora Masala (Kundru),Vegetarian Curry,Gujarati / Maharashtra,175,20.0,Refined Oil,Fat,14.0,1.4,Stir-fry oil,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+51,Tindora Masala (Kundru),Vegetarian Curry,Gujarati / Maharashtra,175,20.0,Mustard Seeds & Cumin,Spices,2.0,0.2,Tempering seeds,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+51,Tindora Masala (Kundru),Vegetarian Curry,Gujarati / Maharashtra,175,20.0,"Turmeric, Red Chilli, Coriander Powder",Spices,4.0,0.4,Dry spice mix,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+51,Tindora Masala (Kundru),Vegetarian Curry,Gujarati / Maharashtra,175,20.0,Amchur & Jaggery Pinch,Seasoning,3.0,0.3,Sweet sour seasoning,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+51,Tindora Masala (Kundru),Vegetarian Curry,Gujarati / Maharashtra,175,20.0,Cooking Salt,Seasoning,3.5,0.35,Salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+52,Mushroom Matar Masala,Vegetarian Curry,North Indian,205,25.0,Fresh Button Mushrooms (Quartered),Vegetable,75.0,7.5,Cleaned fresh mushrooms,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+52,Mushroom Matar Masala,Vegetarian Curry,North Indian,205,25.0,Green Peas (Matar),Vegetable,40.0,4.0,Sweet tender peas,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+52,Mushroom Matar Masala,Vegetarian Curry,North Indian,205,25.0,Chopped Red Onion,Vegetable,25.0,2.5,Sauteed onion,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+52,Mushroom Matar Masala,Vegetarian Curry,North Indian,205,25.0,Fresh Tomato Puree,Vegetable,35.0,3.5,Rich tomato sauce,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+52,Mushroom Matar Masala,Vegetarian Curry,North Indian,205,25.0,Refined Cooking Oil,Fat,12.0,1.2,Vegetable oil,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+52,Mushroom Matar Masala,Vegetarian Curry,North Indian,205,25.0,Ginger-Garlic Paste,Aromatics,8.0,0.8,Fresh paste,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+52,Mushroom Matar Masala,Vegetarian Curry,North Indian,205,25.0,"Coriander, Cumin, Garam Masala",Spices,4.5,0.45,Rich curry spices,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+52,Mushroom Matar Masala,Vegetarian Curry,North Indian,205,25.0,Kasuri Methi & Cream,Dairy/Herbs,6.0,0.6,Finishing richness,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+52,Mushroom Matar Masala,Vegetarian Curry,North Indian,205,25.0,Cooking Salt,Seasoning,3.5,0.35,Salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+53,Methi Matar Malai,Vegetarian Curry,North Indian,215,26.0,Fresh Fenugreek Leaves (Methi),Vegetable,50.0,5.0,Chopped fresh methi leaves,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+53,Methi Matar Malai,Vegetarian Curry,North Indian,215,26.0,Sweet Green Peas (Matar),Vegetable,50.0,5.0,Boiled tender green peas,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+53,Methi Matar Malai,Vegetarian Curry,North Indian,215,26.0,Fresh Heavy Cream (Malai),Dairy,25.0,2.5,Rich fresh dairy cream,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+53,Methi Matar Malai,Vegetarian Curry,North Indian,215,26.0,Cashew Nut Paste,Nuts,15.0,1.5,Soaked cashew cream,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+53,Methi Matar Malai,Vegetarian Curry,North Indian,215,26.0,Boiled Onion Puree,Vegetable,20.0,2.0,White onion base,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+53,Methi Matar Malai,Vegetarian Curry,North Indian,215,26.0,Pure Desi Ghee,Fat,12.0,1.2,Cow ghee,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+53,Methi Matar Malai,Vegetarian Curry,North Indian,215,26.0,Ginger-Green Chilli Paste,Aromatics,6.0,0.6,Fresh paste,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+53,Methi Matar Malai,Vegetarian Curry,North Indian,215,26.0,Garam Masala & Cardamom,Spices,2.0,0.2,Aromatics,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+53,Methi Matar Malai,Vegetarian Curry,North Indian,215,26.0,Sugar & Salt,Seasoning,3.5,0.35,Balance bitterness of methi,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+54,Gobi Manchurian Gravy,Vegetarian Curry,Indo-Chinese,200,24.0,Cauliflower Florets (Crispy Coated),Vegetable,85.0,8.5,Cornflour-battered fried gobi,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+54,Gobi Manchurian Gravy,Vegetarian Curry,Indo-Chinese,200,24.0,Cornflour (Slurry & Batter),Starch,18.0,1.8,Gravy thickener and coating,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+54,Gobi Manchurian Gravy,Vegetarian Curry,Indo-Chinese,200,24.0,Finely Chopped Garlic & Ginger,Aromatics,10.0,1.0,Generous Chinese aromatics,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+54,Gobi Manchurian Gravy,Vegetarian Curry,Indo-Chinese,200,24.0,Spring Onion Whites & Greens,Vegetable,15.0,1.5,Scallions,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+54,Gobi Manchurian Gravy,Vegetarian Curry,Indo-Chinese,200,24.0,Dark Soy Sauce & Chilli Sauce,Sauces,12.0,1.2,Indo-Chinese condiment blend,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+54,Gobi Manchurian Gravy,Vegetarian Curry,Indo-Chinese,200,24.0,Refined Oil (Frying & Gravy),Fat,18.0,1.8,Vegetable oil,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+54,Gobi Manchurian Gravy,Vegetarian Curry,Indo-Chinese,200,24.0,Tomato Ketchup & Vinegar,Sauces,8.0,0.8,Tangy balance,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+54,Gobi Manchurian Gravy,Vegetarian Curry,Indo-Chinese,200,24.0,Black Pepper & Salt,Seasoning,3.0,0.3,Crushed black pepper and salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+55,Chana Masala (Dhaba Style),Vegetarian Curry,Punjabi,210,25.0,White Chickpeas (Kabuli Chana),Legumes,55.0,5.5,Soaked tender chickpeas,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+55,Chana Masala (Dhaba Style),Vegetarian Curry,Punjabi,210,25.0,Finely Chopped Red Onion,Vegetable,28.0,2.8,Sauteed onion,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+55,Chana Masala (Dhaba Style),Vegetarian Curry,Punjabi,210,25.0,Fresh Chopped Tomatoes,Vegetable,35.0,3.5,Juicy tomatoes,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+55,Chana Masala (Dhaba Style),Vegetarian Curry,Punjabi,210,25.0,Refined Oil,Fat,14.0,1.4,Vegetable oil,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+55,Chana Masala (Dhaba Style),Vegetarian Curry,Punjabi,210,25.0,Ginger-Garlic Paste,Aromatics,8.0,0.8,Fresh paste,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+55,Chana Masala (Dhaba Style),Vegetarian Curry,Punjabi,210,25.0,Chana Masala Spices & Amchur,Spices,5.5,0.55,Pungent tangy spice blend,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+55,Chana Masala (Dhaba Style),Vegetarian Curry,Punjabi,210,25.0,"Coriander, Cumin, Turmeric",Spices,4.0,0.4,Ground spices,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+55,Chana Masala (Dhaba Style),Vegetarian Curry,Punjabi,210,25.0,Fresh Coriander Leaves,Herbs,3.0,0.3,Garnish,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+55,Chana Masala (Dhaba Style),Vegetarian Curry,Punjabi,210,25.0,Cooking Salt,Seasoning,3.5,0.35,Salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+56,Butter Chicken (Murgh Makhani),Non-Veg Curry,Punjabi / Delhi,230,29.0,Boneless Chicken Thighs (Tandoori Roasted),Poultry,125.0,12.5,Marinated roasted chicken pieces,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+56,Butter Chicken (Murgh Makhani),Non-Veg Curry,Punjabi / Delhi,230,29.0,Ripe Tomato Puree,Vegetable,70.0,7.0,Silky strained tomato reduction,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+56,Butter Chicken (Murgh Makhani),Non-Veg Curry,Punjabi / Delhi,230,29.0,Salted Table Butter (Amul),Dairy,18.0,1.8,Wholesome butter,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+56,Butter Chicken (Murgh Makhani),Non-Veg Curry,Punjabi / Delhi,230,29.0,Fresh Heavy Cream,Dairy,15.0,1.5,Silky cooking cream,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+56,Butter Chicken (Murgh Makhani),Non-Veg Curry,Punjabi / Delhi,230,29.0,Cashew Nut Paste,Nuts,10.0,1.0,Cashew cream binder,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+56,Butter Chicken (Murgh Makhani),Non-Veg Curry,Punjabi / Delhi,230,29.0,Ginger-Garlic Paste,Aromatics,10.0,1.0,Cooked aromatic paste,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+56,Butter Chicken (Murgh Makhani),Non-Veg Curry,Punjabi / Delhi,230,29.0,Kashmiri Red Chilli Powder,Spices,3.5,0.35,Vibrant natural red color,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+56,Butter Chicken (Murgh Makhani),Non-Veg Curry,Punjabi / Delhi,230,29.0,Kasuri Methi & Garam Masala,Spices,2.5,0.25,Toasted fenugreek and garam masala,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+56,Butter Chicken (Murgh Makhani),Non-Veg Curry,Punjabi / Delhi,230,29.0,Sugar / Honey & Salt,Seasoning,3.5,0.35,Subtle sweet balance and salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+57,Chicken Tikka Masala,Non-Veg Curry,North Indian / UK,225,28.0,Boneless Chicken Breast/Thigh Cubes,Poultry,120.0,12.0,Yogurt-marinated grilled tikka,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+57,Chicken Tikka Masala,Non-Veg Curry,North Indian / UK,225,28.0,Chopped Onions & Bell Peppers,Vegetable,35.0,3.5,Diced capsicum and sauteed onion,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+57,Chicken Tikka Masala,Non-Veg Curry,North Indian / UK,225,28.0,Fresh Tomato Puree,Vegetable,50.0,5.0,Rich tomato base,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+57,Chicken Tikka Masala,Non-Veg Curry,North Indian / UK,225,28.0,Refined Oil & Butter,Fat,15.0,1.5,Cooking medium,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+57,Chicken Tikka Masala,Non-Veg Curry,North Indian / UK,225,28.0,Fresh Curd / Dahi,Dairy,15.0,1.5,For tikka marinade,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+57,Chicken Tikka Masala,Non-Veg Curry,North Indian / UK,225,28.0,Ginger-Garlic Paste,Aromatics,10.0,1.0,Fresh paste,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+57,Chicken Tikka Masala,Non-Veg Curry,North Indian / UK,225,28.0,Tikka Masala Spice Blend,Spices,5.0,0.5,"Warm coriander, cumin, paprika",Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+57,Chicken Tikka Masala,Non-Veg Curry,North Indian / UK,225,28.0,Fresh Cream,Dairy,10.0,1.0,Finishing cream,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+57,Chicken Tikka Masala,Non-Veg Curry,North Indian / UK,225,28.0,Cooking Salt,Seasoning,4.0,0.4,Salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+58,Chettinad Chicken Curry,Non-Veg Curry,Chettinad / Tamil Nadu,225,28.0,Bone-in Chicken,Poultry,125.0,12.5,Curry cut fresh chicken,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+58,Chettinad Chicken Curry,Non-Veg Curry,Chettinad / Tamil Nadu,225,28.0,Shallots (Small Sambar Onions),Vegetable,35.0,3.5,Peeled country shallots,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+58,Chettinad Chicken Curry,Non-Veg Curry,Chettinad / Tamil Nadu,225,28.0,Country Ripe Tomatoes,Vegetable,25.0,2.5,Chopped tomatoes,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+58,Chettinad Chicken Curry,Non-Veg Curry,Chettinad / Tamil Nadu,225,28.0,Fresh Grated Coconut,Coconut,18.0,1.8,Roasted ground coconut paste,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+58,Chettinad Chicken Curry,Non-Veg Curry,Chettinad / Tamil Nadu,225,28.0,Cold Pressed Gingelly / Sesame Oil,Fat,16.0,1.6,Traditional sesame oil,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+58,Chettinad Chicken Curry,Non-Veg Curry,Chettinad / Tamil Nadu,225,28.0,Ginger-Garlic Paste,Aromatics,10.0,1.0,Fresh paste,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+58,Chettinad Chicken Curry,Non-Veg Curry,Chettinad / Tamil Nadu,225,28.0,"Roasted Chettinad Spice Blend (Kalpasi, Star Anise, Pepper)",Spices,8.0,0.8,"Stone flower, fennel, black pepper",Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+58,Chettinad Chicken Curry,Non-Veg Curry,Chettinad / Tamil Nadu,225,28.0,Curry Leaves,Herbs,4.0,0.4,Generous fresh curry leaves,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+58,Chettinad Chicken Curry,Non-Veg Curry,Chettinad / Tamil Nadu,225,28.0,Cooking Salt,Seasoning,4.0,0.4,Sea salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+59,Andhra Chicken Curry (Kodi Kura),Non-Veg Curry,Andhra Pradesh,220,27.0,Bone-in Chicken,Poultry,125.0,12.5,Fresh cut chicken pieces,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+59,Andhra Chicken Curry (Kodi Kura),Non-Veg Curry,Andhra Pradesh,220,27.0,Sliced Red Onions,Vegetable,35.0,3.5,Browned onions,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+59,Andhra Chicken Curry (Kodi Kura),Non-Veg Curry,Andhra Pradesh,220,27.0,Fresh Ripe Tomatoes,Vegetable,25.0,2.5,Chopped tomatoes,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+59,Andhra Chicken Curry (Kodi Kura),Non-Veg Curry,Andhra Pradesh,220,27.0,Refined Cooking Oil,Fat,16.0,1.6,Sunflower or groundnut oil,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+59,Andhra Chicken Curry (Kodi Kura),Non-Veg Curry,Andhra Pradesh,220,27.0,Fresh Ginger-Garlic Paste,Aromatics,12.0,1.2,Aromatic paste,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+59,Andhra Chicken Curry (Kodi Kura),Non-Veg Curry,Andhra Pradesh,220,27.0,Poppy Seeds & Cashew Paste,Nuts/Seeds,8.0,0.8,Thickening paste,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+59,Andhra Chicken Curry (Kodi Kura),Non-Veg Curry,Andhra Pradesh,220,27.0,Guntur Spicy Red Chilli Powder,Spices,6.0,0.6,Authentic Andhra red chilli,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+59,Andhra Chicken Curry (Kodi Kura),Non-Veg Curry,Andhra Pradesh,220,27.0,"Coriander, Cumin, Garam Masala",Spices,5.0,0.5,Pounded spices,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+59,Andhra Chicken Curry (Kodi Kura),Non-Veg Curry,Andhra Pradesh,220,27.0,Curry Leaves & Green Chillies,Aromatics,5.0,0.5,Fresh slit chillies and leaves,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+59,Andhra Chicken Curry (Kodi Kura),Non-Veg Curry,Andhra Pradesh,220,27.0,Cooking Salt,Seasoning,4.0,0.4,Salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+60,Chicken Korma (Shahi Murgh),Non-Veg Curry,Awadhi / Mughlai,230,29.0,Bone-in Chicken,Poultry,125.0,12.5,Tender chicken pieces,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+60,Chicken Korma (Shahi Murgh),Non-Veg Curry,Awadhi / Mughlai,230,29.0,Caramelized Onion Paste (Birista),Vegetable,35.0,3.5,Fried golden onion paste,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+60,Chicken Korma (Shahi Murgh),Non-Veg Curry,Awadhi / Mughlai,230,29.0,Fresh Whisked Curd / Dahi,Dairy,25.0,2.5,Thick dahi base,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+60,Chicken Korma (Shahi Murgh),Non-Veg Curry,Awadhi / Mughlai,230,29.0,Cashew-Almond Paste,Nuts,12.0,1.2,Nutty korma paste,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+60,Chicken Korma (Shahi Murgh),Non-Veg Curry,Awadhi / Mughlai,230,29.0,Pure Desi Ghee & Oil,Fat,16.0,1.6,Ghee and oil,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+60,Chicken Korma (Shahi Murgh),Non-Veg Curry,Awadhi / Mughlai,230,29.0,Ginger-Garlic Paste,Aromatics,10.0,1.0,Pounded paste,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+60,Chicken Korma (Shahi Murgh),Non-Veg Curry,Awadhi / Mughlai,230,29.0,"Korma Spices (Nutmeg, Mace, Cardamom)",Spices,3.0,0.3,Aromatic sweet Mughlai spices,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+60,Chicken Korma (Shahi Murgh),Non-Veg Curry,Awadhi / Mughlai,230,29.0,Kewra / Rose Water Drop,Aromatics,1.0,0.1,Floral essence,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+60,Chicken Korma (Shahi Murgh),Non-Veg Curry,Awadhi / Mughlai,230,29.0,Cooking Salt,Seasoning,4.0,0.4,Salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+61,Kadai Chicken,Non-Veg Curry,North Indian / Dhaba,220,27.0,Bone-in Chicken,Poultry,125.0,12.5,Chicken curry cut,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+61,Kadai Chicken,Non-Veg Curry,North Indian / Dhaba,220,27.0,Green Capsicum & Onion Chunks,Vegetable,35.0,3.5,Diced crunchy peppers and onions,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+61,Kadai Chicken,Non-Veg Curry,North Indian / Dhaba,220,27.0,Fresh Ripe Tomatoes,Vegetable,45.0,4.5,Chopped juicy tomatoes,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+61,Kadai Chicken,Non-Veg Curry,North Indian / Dhaba,220,27.0,Refined Oil,Fat,15.0,1.5,Cooking medium,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+61,Kadai Chicken,Non-Veg Curry,North Indian / Dhaba,220,27.0,Fresh Kadai Masala (Coriander & Chilli),Spices,5.5,0.55,Coarsely crushed roasted spices,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+61,Kadai Chicken,Non-Veg Curry,North Indian / Dhaba,220,27.0,Ginger-Garlic Paste,Aromatics,10.0,1.0,Fresh paste,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+61,Kadai Chicken,Non-Veg Curry,North Indian / Dhaba,220,27.0,Kasuri Methi,Herbs,2.0,0.2,Crushed leaves,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+61,Kadai Chicken,Non-Veg Curry,North Indian / Dhaba,220,27.0,Cooking Salt,Seasoning,4.0,0.4,Salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+62,Mangalorean Chicken Sukka (Kori Sukka),Non-Veg Curry,Mangalore / Coastal,215,26.0,Bone-in Chicken,Poultry,125.0,12.5,Chicken pieces,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+62,Mangalorean Chicken Sukka (Kori Sukka),Non-Veg Curry,Mangalore / Coastal,215,26.0,Fresh Grated Coconut (Roasted),Coconut,30.0,3.0,Dry roasted golden coconut flakes,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+62,Mangalorean Chicken Sukka (Kori Sukka),Non-Veg Curry,Mangalore / Coastal,215,26.0,Sliced Red Onions,Vegetable,35.0,3.5,Sauteed onion,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+62,Mangalorean Chicken Sukka (Kori Sukka),Non-Veg Curry,Mangalore / Coastal,215,26.0,Coconut Oil / Ghee,Fat,15.0,1.5,Pure coconut oil,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+62,Mangalorean Chicken Sukka (Kori Sukka),Non-Veg Curry,Mangalore / Coastal,215,26.0,Tamarind Paste,Condiment,5.0,0.5,Tangy balance,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+62,Mangalorean Chicken Sukka (Kori Sukka),Non-Veg Curry,Mangalore / Coastal,215,26.0,Ginger-Garlic Paste,Aromatics,10.0,1.0,Pounded paste,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+62,Mangalorean Chicken Sukka (Kori Sukka),Non-Veg Curry,Mangalore / Coastal,215,26.0,"Kundapur Sukka Masala (Byadagi Chilli, Coriander, Cumin)",Spices,7.0,0.7,Dry roasted aromatic blend,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+62,Mangalorean Chicken Sukka (Kori Sukka),Non-Veg Curry,Mangalore / Coastal,215,26.0,Curry Leaves,Herbs,4.0,0.4,Fresh curry leaves,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+62,Mangalorean Chicken Sukka (Kori Sukka),Non-Veg Curry,Mangalore / Coastal,215,26.0,Cooking Salt,Seasoning,4.0,0.4,Salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+63,Mutton Rogan Josh,Non-Veg Curry,Kashmiri,230,28.0,Bone-in Tender Goat Mutton,Meat,125.0,12.5,Goat meat pieces with marrow bones,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+63,Mutton Rogan Josh,Non-Veg Curry,Kashmiri,230,28.0,Fresh Whisked Curd / Dahi,Dairy,35.0,3.5,Yogurt gravy base,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+63,Mutton Rogan Josh,Non-Veg Curry,Kashmiri,230,28.0,Pure Mustard Oil,Fat,18.0,1.8,Smoked mustard oil,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+63,Mutton Rogan Josh,Non-Veg Curry,Kashmiri,230,28.0,Ratan Jot / Kashmiri Degi Mirch,Spices,6.0,0.6,Authentic red bark or chilli extract,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+63,Mutton Rogan Josh,Non-Veg Curry,Kashmiri,230,28.0,Fennel Seed Powder (Saunf),Spices,4.5,0.45,Kashmiri ground fennel,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+63,Mutton Rogan Josh,Non-Veg Curry,Kashmiri,230,28.0,Dry Ginger Powder (Sonth),Spices,3.5,0.35,Warm dry ginger,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+63,Mutton Rogan Josh,Non-Veg Curry,Kashmiri,230,28.0,"Whole Spices (Black Cardamom, Cinnamon, Cloves, Hing)",Spices,3.0,0.3,Whole aromatics,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+63,Mutton Rogan Josh,Non-Veg Curry,Kashmiri,230,28.0,Cooking Salt,Seasoning,4.5,0.45,Salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+64,Homestyle Mutton Curry,Non-Veg Curry,National / Regional,225,27.0,Bone-in Goat Mutton,Meat,125.0,12.5,Curry cut mutton,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+64,Homestyle Mutton Curry,Non-Veg Curry,National / Regional,225,27.0,Finely Sliced Red Onions,Vegetable,45.0,4.5,Browned onions,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+64,Homestyle Mutton Curry,Non-Veg Curry,National / Regional,225,27.0,Fresh Ripe Tomatoes,Vegetable,35.0,3.5,Chopped tomatoes,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+64,Homestyle Mutton Curry,Non-Veg Curry,National / Regional,225,27.0,Mustard Oil / Refined Oil,Fat,18.0,1.8,Pungent or refined oil,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+64,Homestyle Mutton Curry,Non-Veg Curry,National / Regional,225,27.0,Ginger-Garlic Paste,Aromatics,12.0,1.2,Coarsely ground paste,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+64,Homestyle Mutton Curry,Non-Veg Curry,National / Regional,225,27.0,"Garam Masala, Meat Masala",Spices,6.0,0.6,Robust spice powders,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+64,Homestyle Mutton Curry,Non-Veg Curry,National / Regional,225,27.0,Turmeric & Red Chilli Powder,Spices,4.0,0.4,Color and heat,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+64,Homestyle Mutton Curry,Non-Veg Curry,National / Regional,225,27.0,Cooking Salt,Seasoning,4.5,0.45,Salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+65,Kosha Mangsho (Bengali Mutton),Non-Veg Curry,Bengali,230,28.0,Bone-in Goat Mutton,Meat,125.0,12.5,Slow-cooked mutton pieces,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+65,Kosha Mangsho (Bengali Mutton),Non-Veg Curry,Bengali,230,28.0,Thick Onion Paste & Sliced,Vegetable,50.0,5.0,Dark caramelized onions,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+65,Kosha Mangsho (Bengali Mutton),Non-Veg Curry,Bengali,230,28.0,Whisked Dahi / Curd,Dairy,20.0,2.0,Yogurt marinade,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+65,Kosha Mangsho (Bengali Mutton),Non-Veg Curry,Bengali,230,28.0,Pure Mustard Oil,Fat,20.0,2.0,Kachi ghani mustard oil,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+65,Kosha Mangsho (Bengali Mutton),Non-Veg Curry,Bengali,230,28.0,Ginger-Garlic Paste,Aromatics,14.0,1.4,Freshly ground paste,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+65,Kosha Mangsho (Bengali Mutton),Non-Veg Curry,Bengali,230,28.0,"Bengali Garam Masala (Elach, Darchini, Lavang)",Spices,4.0,0.4,Fresh fragrant spices,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+65,Kosha Mangsho (Bengali Mutton),Non-Veg Curry,Bengali,230,28.0,Sugar (Caramelized for Color),Seasoning,3.0,0.3,Traditional dark brown caramelization,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+65,Kosha Mangsho (Bengali Mutton),Non-Veg Curry,Bengali,230,28.0,Cooking Salt,Seasoning,4.5,0.45,Salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+66,Meen Kuzhambu (Tamil Fish Curry),Non-Veg Curry,Tamil Nadu,210,25.0,Fresh Seer Fish / Rohu Steaks,Seafood,120.0,12.0,Cleaned fish steaks,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+66,Meen Kuzhambu (Tamil Fish Curry),Non-Veg Curry,Tamil Nadu,210,25.0,Shallots (Small Sambar Onions),Vegetable,30.0,3.0,Peeled country shallots,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+66,Meen Kuzhambu (Tamil Fish Curry),Non-Veg Curry,Tamil Nadu,210,25.0,Ripe Country Tomatoes,Vegetable,30.0,3.0,Chopped tomatoes,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+66,Meen Kuzhambu (Tamil Fish Curry),Non-Veg Curry,Tamil Nadu,210,25.0,Tamarind Pulp (Concentrated),Condiment,15.0,1.5,Piquant tamarind extract,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+66,Meen Kuzhambu (Tamil Fish Curry),Non-Veg Curry,Tamil Nadu,210,25.0,Cold Pressed Sesame Oil,Fat,16.0,1.6,Gingelly oil,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+66,Meen Kuzhambu (Tamil Fish Curry),Non-Veg Curry,Tamil Nadu,210,25.0,Garlic Cloves (Whole),Aromatics,10.0,1.0,Generous peeled garlic cloves,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+66,Meen Kuzhambu (Tamil Fish Curry),Non-Veg Curry,Tamil Nadu,210,25.0,Fenugreek Seeds (Methi),Spices,2.0,0.2,Essential bitter tempering,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+66,Meen Kuzhambu (Tamil Fish Curry),Non-Veg Curry,Tamil Nadu,210,25.0,Fish Curry Masala & Chilli Powder,Spices,6.0,0.6,"Red chilli, coriander, turmeric",Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+66,Meen Kuzhambu (Tamil Fish Curry),Non-Veg Curry,Tamil Nadu,210,25.0,Curry Leaves,Herbs,4.0,0.4,Fresh sprigs,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+66,Meen Kuzhambu (Tamil Fish Curry),Non-Veg Curry,Tamil Nadu,210,25.0,Cooking Salt,Seasoning,4.0,0.4,Sea salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+67,Goan Fish Curry,Non-Veg Curry,Goan / Coastal,215,26.0,Kingfish / Pomfret Steaks,Seafood,120.0,12.0,Fresh cleaned fish,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+67,Goan Fish Curry,Non-Veg Curry,Goan / Coastal,215,26.0,Fresh Grated Coconut,Coconut,35.0,3.5,Fresh grated coconut milk paste,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+67,Goan Fish Curry,Non-Veg Curry,Goan / Coastal,215,26.0,Kashmiri Dried Red Chillies,Spices,5.0,0.5,Vibrant red whole chillies,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+67,Goan Fish Curry,Non-Veg Curry,Goan / Coastal,215,26.0,Tamarind / Kokum Petals,Condiment,6.0,0.6,Sour Goan kokum/tamarind,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+67,Goan Fish Curry,Non-Veg Curry,Goan / Coastal,215,26.0,Coconut Oil,Fat,14.0,1.4,Pure coconut oil,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+67,Goan Fish Curry,Non-Veg Curry,Goan / Coastal,215,26.0,Garlic & Ginger,Aromatics,8.0,0.8,Ground into coconut paste,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+67,Goan Fish Curry,Non-Veg Curry,Goan / Coastal,215,26.0,Coriander Seeds & Cumin,Spices,3.5,0.35,Roasted spices,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+67,Goan Fish Curry,Non-Veg Curry,Goan / Coastal,215,26.0,Green Chillies (Slit),Aromatics,3.0,0.3,Fresh slit chillies,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+67,Goan Fish Curry,Non-Veg Curry,Goan / Coastal,215,26.0,Cooking Salt,Seasoning,4.0,0.4,Salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+68,Prawn Masala (South Indian Style),Non-Veg Curry,South Indian,210,25.0,Cleaned Deveined Prawns,Seafood,115.0,11.5,Tender fresh prawns,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+68,Prawn Masala (South Indian Style),Non-Veg Curry,South Indian,210,25.0,Finely Chopped Red Onions,Vegetable,40.0,4.0,Sauteed onion,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+68,Prawn Masala (South Indian Style),Non-Veg Curry,South Indian,210,25.0,Ripe Tomatoes,Vegetable,30.0,3.0,Chopped tomatoes,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+68,Prawn Masala (South Indian Style),Non-Veg Curry,South Indian,210,25.0,Cooking Oil,Fat,15.0,1.5,Refined sunflower oil,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+68,Prawn Masala (South Indian Style),Non-Veg Curry,South Indian,210,25.0,Ginger-Garlic Paste,Aromatics,10.0,1.0,Fresh paste,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+68,Prawn Masala (South Indian Style),Non-Veg Curry,South Indian,210,25.0,"Fennel, Pepper, Cumin, Coriander Powder",Spices,6.0,0.6,Prawn masala blend,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+68,Prawn Masala (South Indian Style),Non-Veg Curry,South Indian,210,25.0,Curry Leaves & Green Chillies,Aromatics,4.0,0.4,Tadka greens,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+68,Prawn Masala (South Indian Style),Non-Veg Curry,South Indian,210,25.0,Cooking Salt,Seasoning,4.0,0.4,Salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+69,Egg Curry (Dhaba Style Tariwali),Non-Veg Curry,North Indian / Dhaba,200,24.0,Boiled Farm Eggs,Poultry,100.0,10.0,2 boiled eggs per person (~100g),Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+69,Egg Curry (Dhaba Style Tariwali),Non-Veg Curry,North Indian / Dhaba,200,24.0,Finely Chopped Red Onions,Vegetable,30.0,3.0,Browned onion,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+69,Egg Curry (Dhaba Style Tariwali),Non-Veg Curry,North Indian / Dhaba,200,24.0,Fresh Tomato Puree,Vegetable,35.0,3.5,Juicy tomato gravy,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+69,Egg Curry (Dhaba Style Tariwali),Non-Veg Curry,North Indian / Dhaba,200,24.0,Refined Oil,Fat,14.0,1.4,For shallow frying eggs and gravy,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+69,Egg Curry (Dhaba Style Tariwali),Non-Veg Curry,North Indian / Dhaba,200,24.0,Ginger-Garlic Paste,Aromatics,8.0,0.8,Fresh paste,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+69,Egg Curry (Dhaba Style Tariwali),Non-Veg Curry,North Indian / Dhaba,200,24.0,"Turmeric, Chilli, Coriander, Garam Masala",Spices,5.0,0.5,Spices,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+69,Egg Curry (Dhaba Style Tariwali),Non-Veg Curry,North Indian / Dhaba,200,24.0,Fresh Coriander Leaves,Herbs,3.0,0.3,Garnish,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+69,Egg Curry (Dhaba Style Tariwali),Non-Veg Curry,North Indian / Dhaba,200,24.0,Cooking Salt,Seasoning,4.0,0.4,Salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+70,Keema Matar (Minced Goat Mutton),Non-Veg Curry,Mughlai,220,26.0,Minced Goat Meat (Mutton Keema),Meat,115.0,11.5,Fresh washed minced meat,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+70,Keema Matar (Minced Goat Mutton),Non-Veg Curry,Mughlai,220,26.0,Green Peas (Matar),Vegetable,35.0,3.5,Tender green peas,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+70,Keema Matar (Minced Goat Mutton),Non-Veg Curry,Mughlai,220,26.0,Finely Sliced Red Onions,Vegetable,40.0,4.0,Browned onions,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+70,Keema Matar (Minced Goat Mutton),Non-Veg Curry,Mughlai,220,26.0,Chopped Ripe Tomatoes,Vegetable,30.0,3.0,Diced tomatoes,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+70,Keema Matar (Minced Goat Mutton),Non-Veg Curry,Mughlai,220,26.0,Pure Desi Ghee & Oil,Fat,16.0,1.6,Ghee and oil,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+70,Keema Matar (Minced Goat Mutton),Non-Veg Curry,Mughlai,220,26.0,Ginger-Garlic Paste,Aromatics,12.0,1.2,Fresh paste,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+70,Keema Matar (Minced Goat Mutton),Non-Veg Curry,Mughlai,220,26.0,"Whole Spices (Bay leaf, Clove, Cinnamon)",Spices,3.0,0.3,Whole aromatics,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+70,Keema Matar (Minced Goat Mutton),Non-Veg Curry,Mughlai,220,26.0,Meat Masala & Garam Masala,Spices,6.0,0.6,Robust ground spices,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+70,Keema Matar (Minced Goat Mutton),Non-Veg Curry,Mughlai,220,26.0,Fresh Mint & Coriander,Herbs,4.0,0.4,Chopped fresh herbs,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+70,Keema Matar (Minced Goat Mutton),Non-Veg Curry,Mughlai,220,26.0,Cooking Salt,Seasoning,4.0,0.4,Salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+71,Tandoori Roti,Breads & Staples,North Indian,110,11.0,Whole Wheat Flour (Atta),Flour,85.0,8.5,Coarse stone-ground wheat flour,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+71,Tandoori Roti,Breads & Staples,North Indian,110,11.0,Water (For Dough),Liquid,45.0,4.5,Clean water for kneading,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+71,Tandoori Roti,Breads & Staples,North Indian,110,11.0,Pure Desi Ghee / Butter (Topping),Fat,6.0,0.6,Optional brush of ghee,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+71,Tandoori Roti,Breads & Staples,North Indian,110,11.0,Cooking Salt,Seasoning,1.5,0.15,Salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+72,Chapati / Phulka,Breads & Staples,National Staple,100,10.0,Whole Wheat Flour (Atta),Flour,80.0,8.0,Yields 3 soft phulkas per diner,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+72,Chapati / Phulka,Breads & Staples,National Staple,100,10.0,Water (For Dough),Liquid,45.0,4.5,Warm water for kneading,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+72,Chapati / Phulka,Breads & Staples,National Staple,100,10.0,Refined Oil / Ghee,Fat,5.0,0.5,For dough softness and brushing,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+72,Chapati / Phulka,Breads & Staples,National Staple,100,10.0,Cooking Salt,Seasoning,1.0,0.1,Pinch of salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+73,Butter Naan,Breads & Staples,North Indian / Tandoor,120,12.0,All Purpose Flour (Maida),Flour,85.0,8.5,Refined wheat flour,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+73,Butter Naan,Breads & Staples,North Indian / Tandoor,120,12.0,Fresh Curd / Dahi,Dairy,15.0,1.5,For fermentation and softness,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+73,Butter Naan,Breads & Staples,North Indian / Tandoor,120,12.0,Baking Powder & Soda,Leavening,1.5,0.15,Leavening agents,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+73,Butter Naan,Breads & Staples,North Indian / Tandoor,120,12.0,Salted Table Butter,Dairy,12.0,1.2,Generous melted butter brushing,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+73,Butter Naan,Breads & Staples,North Indian / Tandoor,120,12.0,Milk & Warm Water,Liquid,40.0,4.0,For kneading soft dough,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+73,Butter Naan,Breads & Staples,North Indian / Tandoor,120,12.0,Sugar & Salt,Seasoning,2.0,0.2,Dough seasoning,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+74,Garlic Naan,Breads & Staples,North Indian / Restaurant,125,12.5,All Purpose Flour (Maida),Flour,85.0,8.5,Refined flour,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+74,Garlic Naan,Breads & Staples,North Indian / Restaurant,125,12.5,Finely Minced Garlic,Aromatics,8.0,0.8,Fresh chopped garlic topping,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+74,Garlic Naan,Breads & Staples,North Indian / Restaurant,125,12.5,Fresh Coriander Leaves,Herbs,3.0,0.3,Minced green topping,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+74,Garlic Naan,Breads & Staples,North Indian / Restaurant,125,12.5,Table Butter,Dairy,12.0,1.2,Melted garlic butter,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+74,Garlic Naan,Breads & Staples,North Indian / Restaurant,125,12.5,Curd & Milk,Dairy,25.0,2.5,Dough liquid,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+74,Garlic Naan,Breads & Staples,North Indian / Restaurant,125,12.5,Baking Soda & Salt,Seasoning,2.0,0.2,Leavening and salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+75,Laccha Paratha,Breads & Staples,Punjabi,130,13.0,Whole Wheat Flour (Atta),Flour,85.0,8.5,Stone ground wheat flour,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+75,Laccha Paratha,Breads & Staples,Punjabi,130,13.0,Pure Desi Ghee,Fat,18.0,1.8,Laminated between flaky dough layers,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+75,Laccha Paratha,Breads & Staples,Punjabi,130,13.0,Ajwain (Carom Seeds),Spices,1.0,0.1,Crushed fragrant seeds,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+75,Laccha Paratha,Breads & Staples,Punjabi,130,13.0,Water & Salt,Seasoning/Liquid,45.0,4.5,Kneading water and salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+76,Aloo Paratha,Breads & Staples,Punjabi,170,17.0,Whole Wheat Flour (Atta),Flour,75.0,7.5,Dough for 2 stuffed parathas,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+76,Aloo Paratha,Breads & Staples,Punjabi,170,17.0,Boiled Mashed Potatoes (Aloo),Vegetable,70.0,7.0,Spiced potato stuffing,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+76,Aloo Paratha,Breads & Staples,Punjabi,170,17.0,Finely Chopped Onion & Green Chillies,Vegetable/Aromatics,15.0,1.5,Stuffing crunch,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+76,Aloo Paratha,Breads & Staples,Punjabi,170,17.0,Amchur & Ajwain Powder,Spices,2.5,0.25,Tangy spices,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+76,Aloo Paratha,Breads & Staples,Punjabi,170,17.0,Pure Desi Ghee / Butter,Fat,16.0,1.6,For shallow frying parathas,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+76,Aloo Paratha,Breads & Staples,Punjabi,170,17.0,Fresh Coriander,Herbs,3.0,0.3,Chopped herbs,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+76,Aloo Paratha,Breads & Staples,Punjabi,170,17.0,Cooking Salt,Seasoning,2.5,0.25,Salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+77,Paneer Paratha,Breads & Staples,Punjabi,175,17.5,Whole Wheat Flour (Atta),Flour,70.0,7.0,Dough flour,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+77,Paneer Paratha,Breads & Staples,Punjabi,175,17.5,Grated Fresh Paneer,Dairy,65.0,6.5,Spiced cottage cheese filling,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+77,Paneer Paratha,Breads & Staples,Punjabi,175,17.5,Green Chillies & Ginger,Aromatics,5.0,0.5,Minced aromatics,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+77,Paneer Paratha,Breads & Staples,Punjabi,175,17.5,Garam Masala & Kasuri Methi,Spices,2.0,0.2,Aromatic seasoning,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+77,Paneer Paratha,Breads & Staples,Punjabi,175,17.5,Pure Desi Ghee,Fat,16.0,1.6,Tawa shallow frying,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+77,Paneer Paratha,Breads & Staples,Punjabi,175,17.5,Cooking Salt,Seasoning,2.5,0.25,Salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+78,Poori / Puri,Breads & Staples,National Staple,120,12.0,Whole Wheat Flour (Atta),Flour,75.0,7.5,Yields 4 puffed puris,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+78,Poori / Puri,Breads & Staples,National Staple,120,12.0,Sooji / Rava (Semolina),Grain,8.0,0.8,For crispness,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+78,Poori / Puri,Breads & Staples,National Staple,120,12.0,Refined Oil (Deep Frying),Fat,22.0,2.2,Oil absorption during frying,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+78,Poori / Puri,Breads & Staples,National Staple,120,12.0,Ajwain & Salt,Seasoning,1.5,0.15,Carom seeds and salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+78,Poori / Puri,Breads & Staples,National Staple,120,12.0,Water,Liquid,40.0,4.0,Tight dough water,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+79,Bhature,Breads & Staples,Punjabi,140,14.0,All Purpose Flour (Maida),Flour,80.0,8.0,Yields 2 large fluffy bhaturas,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+79,Bhature,Breads & Staples,Punjabi,140,14.0,Fine Semolina (Sooji),Grain,12.0,1.2,Crunchy texture,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+79,Bhature,Breads & Staples,Punjabi,140,14.0,Fresh Curd / Dahi,Dairy,20.0,2.0,Natural sour leavening,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+79,Bhature,Breads & Staples,Punjabi,140,14.0,Baking Powder & Soda,Leavening,1.5,0.15,Leavening blend,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+79,Bhature,Breads & Staples,Punjabi,140,14.0,Refined Oil (Deep Frying),Fat,25.0,2.5,High heat frying oil,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+79,Bhature,Breads & Staples,Punjabi,140,14.0,Sugar & Salt,Seasoning,2.0,0.2,Browning sugar and salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+80,Plain Naan,Breads & Staples,North Indian / Tandoor,115,11.5,All Purpose Flour (Maida),Flour,85.0,8.5,Refined wheat flour,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+80,Plain Naan,Breads & Staples,North Indian / Tandoor,115,11.5,Fresh Curd / Yogurt,Dairy,15.0,1.5,Soft dough binder,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+80,Plain Naan,Breads & Staples,North Indian / Tandoor,115,11.5,Milk & Warm Water,Liquid,40.0,4.0,Dough liquid,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+80,Plain Naan,Breads & Staples,North Indian / Tandoor,115,11.5,Baking Soda & Powder,Leavening,1.5,0.15,Leavening agents,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+80,Plain Naan,Breads & Staples,North Indian / Tandoor,115,11.5,Desi Ghee / Butter,Fat,6.0,0.6,Light brushing,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+80,Plain Naan,Breads & Staples,North Indian / Tandoor,115,11.5,Cooking Salt,Seasoning,1.5,0.15,Salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+81,Punjabi Samosa,Snacks & Breakfast,National / Street Food,140,14.0,Boiled Potatoes (Aloo Cubes),Vegetable,70.0,7.0,Spiced potato filling (2 samosas),Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+81,Punjabi Samosa,Snacks & Breakfast,National / Street Food,140,14.0,All Purpose Flour (Maida),Flour,45.0,4.5,Crisp pastry crust,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+81,Punjabi Samosa,Snacks & Breakfast,National / Street Food,140,14.0,Green Peas (Matar),Vegetable,15.0,1.5,Sweet peas,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+81,Punjabi Samosa,Snacks & Breakfast,National / Street Food,140,14.0,Refined Oil (Dough Moin & Deep Frying),Fat,20.0,2.0,Crispy flaky crust fat,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+81,Punjabi Samosa,Snacks & Breakfast,National / Street Food,140,14.0,"Whole Spices (Coriander, Cumin, Anardana)",Spices,3.0,0.3,Coarsely crushed masala,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+81,Punjabi Samosa,Snacks & Breakfast,National / Street Food,140,14.0,Ginger & Green Chillies,Aromatics,4.0,0.4,Minced aromatics,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+81,Punjabi Samosa,Snacks & Breakfast,National / Street Food,140,14.0,Cooking Salt,Seasoning,2.5,0.25,Salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+82,Vegetable Cutlet,Snacks & Breakfast,Railways / Snacks,130,13.0,Boiled Potatoes (Mashed),Vegetable,50.0,5.0,Main binder,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+82,Vegetable Cutlet,Snacks & Breakfast,Railways / Snacks,130,13.0,"Finely Diced Veggies (Carrot, Beetroot, Beans)",Vegetable,40.0,4.0,Vibrant colorful filling,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+82,Vegetable Cutlet,Snacks & Breakfast,Railways / Snacks,130,13.0,Breadcrumbs (Coating),Bakery,15.0,1.5,Crispy outer crumb,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+82,Vegetable Cutlet,Snacks & Breakfast,Railways / Snacks,130,13.0,Refined Oil (Shallow Frying),Fat,15.0,1.5,Cooking medium,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+82,Vegetable Cutlet,Snacks & Breakfast,Railways / Snacks,130,13.0,Cornflour Slurry,Starch,8.0,0.8,Adhesion slurry,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+82,Vegetable Cutlet,Snacks & Breakfast,Railways / Snacks,130,13.0,Garam Masala & Chaat Masala,Spices,2.5,0.25,Spices,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+82,Vegetable Cutlet,Snacks & Breakfast,Railways / Snacks,130,13.0,Cooking Salt,Seasoning,2.5,0.25,Salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+83,Onion Pakora (Kanda Bhaji),Snacks & Breakfast,Monsoon Snack,120,12.0,Thinly Sliced Red Onions,Vegetable,80.0,8.0,Moisture-extracted onions,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+83,Onion Pakora (Kanda Bhaji),Snacks & Breakfast,Monsoon Snack,120,12.0,Gram Flour (Besan),Legume Flour,35.0,3.5,Chickpea flour coating,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+83,Onion Pakora (Kanda Bhaji),Snacks & Breakfast,Monsoon Snack,120,12.0,Rice Flour,Grain Flour,8.0,0.8,For extra crunchiness,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+83,Onion Pakora (Kanda Bhaji),Snacks & Breakfast,Monsoon Snack,120,12.0,Refined Oil (Deep Frying),Fat,22.0,2.2,Deep frying oil,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+83,Onion Pakora (Kanda Bhaji),Snacks & Breakfast,Monsoon Snack,120,12.0,Green Chillies & Curry Leaves,Aromatics,4.0,0.4,Minced chillies,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+83,Onion Pakora (Kanda Bhaji),Snacks & Breakfast,Monsoon Snack,120,12.0,Ajwain & Turmeric,Spices,1.5,0.15,Carom seeds and turmeric,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+83,Onion Pakora (Kanda Bhaji),Snacks & Breakfast,Monsoon Snack,120,12.0,Cooking Salt,Seasoning,2.5,0.25,Salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+84,Pav Bhaji (Bhaji Portion),Snacks & Breakfast,Mumbai Street Food,220,26.0,Potatoes (Boiled & Mashed),Vegetable,65.0,6.5,Potato body of bhaji,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+84,Pav Bhaji (Bhaji Portion),Snacks & Breakfast,Mumbai Street Food,220,26.0,Fresh Cauliflower & Green Peas,Vegetable,45.0,4.5,Mashed vegetables,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+84,Pav Bhaji (Bhaji Portion),Snacks & Breakfast,Mumbai Street Food,220,26.0,Finely Chopped Red Onion,Vegetable,30.0,3.0,Sauteed onion,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+84,Pav Bhaji (Bhaji Portion),Snacks & Breakfast,Mumbai Street Food,220,26.0,Fresh Ripe Tomatoes,Vegetable,45.0,4.5,Juicy tomato gravy,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+84,Pav Bhaji (Bhaji Portion),Snacks & Breakfast,Mumbai Street Food,220,26.0,Capsicum (Green Bell Pepper),Vegetable,20.0,2.0,Distinct crunchy bell pepper,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+84,Pav Bhaji (Bhaji Portion),Snacks & Breakfast,Mumbai Street Food,220,26.0,Amul Salted Butter,Dairy,22.0,2.2,Generous Amul butter,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+84,Pav Bhaji (Bhaji Portion),Snacks & Breakfast,Mumbai Street Food,220,26.0,Pav Bhaji Masala,Spices,6.0,0.6,Authentic street style masala,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+84,Pav Bhaji (Bhaji Portion),Snacks & Breakfast,Mumbai Street Food,220,26.0,Ginger-Garlic Paste,Aromatics,8.0,0.8,Fresh paste,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+84,Pav Bhaji (Bhaji Portion),Snacks & Breakfast,Mumbai Street Food,220,26.0,Cooking Salt,Seasoning,3.5,0.35,Salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+85,Steamed Idli (3 Idlis/Person),Snacks & Breakfast,South Indian,150,15.0,Idli Rice / Parboiled Rice,Grain,55.0,5.5,Fermented rice batter component,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+85,Steamed Idli (3 Idlis/Person),Snacks & Breakfast,South Indian,150,15.0,Whole White Urad Dal (Gota),Lentils,20.0,2.0,Fluffy whipped urad dal batter,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+85,Steamed Idli (3 Idlis/Person),Snacks & Breakfast,South Indian,150,15.0,Fenugreek Seeds (Methi),Spices,0.5,0.05,For fermentation aroma,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+85,Steamed Idli (3 Idlis/Person),Snacks & Breakfast,South Indian,150,15.0,Water (Soaking & Grinding),Liquid,50.0,5.0,Clean water,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+85,Steamed Idli (3 Idlis/Person),Snacks & Breakfast,South Indian,150,15.0,Cooking Salt,Seasoning,2.0,0.2,Rock salt / Table salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+86,Medu Vada (2 Vadas/Person),Snacks & Breakfast,South Indian,130,13.0,Whole White Urad Dal,Lentils,55.0,5.5,Fluffy ground urad dal batter,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+86,Medu Vada (2 Vadas/Person),Snacks & Breakfast,South Indian,130,13.0,Refined Oil (Deep Frying),Fat,22.0,2.2,High-heat frying absorption,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+86,Medu Vada (2 Vadas/Person),Snacks & Breakfast,South Indian,130,13.0,Finely Chopped Green Chillies & Ginger,Aromatics,4.0,0.4,Fresh aromatics in batter,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+86,Medu Vada (2 Vadas/Person),Snacks & Breakfast,South Indian,130,13.0,Black Peppercorns & Cumin Seeds,Spices,2.0,0.2,Whole peppercorns,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+86,Medu Vada (2 Vadas/Person),Snacks & Breakfast,South Indian,130,13.0,Fresh Curry Leaves & Coconut Bits,Herbs/Coconut,4.0,0.4,Crunchy coconut pieces,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+86,Medu Vada (2 Vadas/Person),Snacks & Breakfast,South Indian,130,13.0,Asafoetida (Hing),Spices,0.5,0.05,Pinch of hing,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+86,Medu Vada (2 Vadas/Person),Snacks & Breakfast,South Indian,130,13.0,Cooking Salt,Seasoning,2.5,0.25,Salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+87,Masala Dosa (Potato Masala Portion),Snacks & Breakfast,South Indian,140,14.0,Boiled Potatoes (Roughly Mashed),Vegetable,85.0,8.5,Soft potato filling,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+87,Masala Dosa (Potato Masala Portion),Snacks & Breakfast,South Indian,140,14.0,Sliced Red Onions,Vegetable,25.0,2.5,Sauteed onions,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+87,Masala Dosa (Potato Masala Portion),Snacks & Breakfast,South Indian,140,14.0,Refined Oil,Fat,10.0,1.0,Tempering fat,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+87,Masala Dosa (Potato Masala Portion),Snacks & Breakfast,South Indian,140,14.0,"Mustard Seeds, Chana Dal, Urad Dal",Tempering,3.0,0.3,Crunchy dal tadka,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+87,Masala Dosa (Potato Masala Portion),Snacks & Breakfast,South Indian,140,14.0,Green Chillies & Ginger,Aromatics,4.0,0.4,Chopped aromatics,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+87,Masala Dosa (Potato Masala Portion),Snacks & Breakfast,South Indian,140,14.0,Turmeric Powder,Spices,1.0,0.1,Bright yellow color,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+87,Masala Dosa (Potato Masala Portion),Snacks & Breakfast,South Indian,140,14.0,Curry Leaves & Coriander,Herbs,3.0,0.3,Fresh greens,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+87,Masala Dosa (Potato Masala Portion),Snacks & Breakfast,South Indian,140,14.0,Cooking Salt,Seasoning,2.5,0.25,Salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+88,Kanda Poha,Snacks & Breakfast,Maharashtrian,160,16.0,Thick Flattened Rice (Poha),Grain,65.0,6.5,Washed rinsed flattened rice,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+88,Kanda Poha,Snacks & Breakfast,Maharashtrian,160,16.0,Sliced Red Onions (Kanda),Vegetable,30.0,3.0,Soft sauteed onions,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+88,Kanda Poha,Snacks & Breakfast,Maharashtrian,160,16.0,Raw Peanuts,Legumes,10.0,1.0,Crispy fried peanuts,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+88,Kanda Poha,Snacks & Breakfast,Maharashtrian,160,16.0,Refined Oil,Fat,12.0,1.2,Groundnut or sunflower oil,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+88,Kanda Poha,Snacks & Breakfast,Maharashtrian,160,16.0,Mustard Seeds & Cumin,Spices,2.0,0.2,Tadka seeds,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+88,Kanda Poha,Snacks & Breakfast,Maharashtrian,160,16.0,Green Chillies & Curry Leaves,Aromatics,4.0,0.4,Slit chillies and fresh leaves,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+88,Kanda Poha,Snacks & Breakfast,Maharashtrian,160,16.0,Turmeric Powder,Spices,1.0,0.1,Bright yellow color,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+88,Kanda Poha,Snacks & Breakfast,Maharashtrian,160,16.0,Fresh Lemon Juice & Sugar,Condiment,3.0,0.3,Sweet sour seasoning,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+88,Kanda Poha,Snacks & Breakfast,Maharashtrian,160,16.0,Cooking Salt,Seasoning,2.5,0.25,Salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+89,Rava Upma,Snacks & Breakfast,South Indian,165,17.0,Roasted Semolina (Rava / Sooji),Grain,55.0,5.5,Golden roasted semolina,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+89,Rava Upma,Snacks & Breakfast,South Indian,165,17.0,"Diced Veggies (Carrot, Beans, Peas)",Vegetable,25.0,2.5,Tender boiled veggies,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+89,Rava Upma,Snacks & Breakfast,South Indian,165,17.0,Sliced Onions,Vegetable,18.0,1.8,Sauteed onions,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+89,Rava Upma,Snacks & Breakfast,South Indian,165,17.0,Pure Desi Ghee / Refined Oil,Fat,12.0,1.2,Cooking medium,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+89,Rava Upma,Snacks & Breakfast,South Indian,165,17.0,Cashews & Peanuts,Nuts,5.0,0.5,Fried nuts for crunch,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+89,Rava Upma,Snacks & Breakfast,South Indian,165,17.0,"Mustard, Chana Dal, Urad Dal",Tempering,3.0,0.3,Crunchy tadka,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+89,Rava Upma,Snacks & Breakfast,South Indian,165,17.0,Ginger & Green Chillies,Aromatics,4.0,0.4,Minced aromatics,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+89,Rava Upma,Snacks & Breakfast,South Indian,165,17.0,Water (For Cooking Rava),Liquid,140.0,14.0,Boiling water ratio,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+89,Rava Upma,Snacks & Breakfast,South Indian,165,17.0,Cooking Salt,Seasoning,2.5,0.25,Salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+90,Chole Bhature (Snack Chole Portion),Snacks & Breakfast,Delhi / Punjabi,180,20.0,White Chickpeas (Kabuli Chana),Legumes,50.0,5.0,Soaked tender chickpeas,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+90,Chole Bhature (Snack Chole Portion),Snacks & Breakfast,Delhi / Punjabi,180,20.0,Chopped Onion & Tomato,Vegetable,40.0,4.0,Masala base,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+90,Chole Bhature (Snack Chole Portion),Snacks & Breakfast,Delhi / Punjabi,180,20.0,Refined Oil & Ghee,Fat,12.0,1.2,Cooking fat,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+90,Chole Bhature (Snack Chole Portion),Snacks & Breakfast,Delhi / Punjabi,180,20.0,Chole Masala & Tea Extract,Spices/Color,5.0,0.5,Spices and dark color,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+90,Chole Bhature (Snack Chole Portion),Snacks & Breakfast,Delhi / Punjabi,180,20.0,Ginger-Garlic Paste,Aromatics,6.0,0.6,Fresh paste,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+90,Chole Bhature (Snack Chole Portion),Snacks & Breakfast,Delhi / Punjabi,180,20.0,Cooking Salt,Seasoning,3.0,0.3,Salt,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+91,Gulab Jamun (2 Pieces/Person),Sweets & Desserts,National Sweet,120,12.0,Fresh Khoya / Mawa (Dried Whole Milk),Dairy,40.0,4.0,Soft unsweetened khoya,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+91,Gulab Jamun (2 Pieces/Person),Sweets & Desserts,National Sweet,120,12.0,All Purpose Flour (Maida),Flour,10.0,1.0,Binder for jamun balls,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+91,Gulab Jamun (2 Pieces/Person),Sweets & Desserts,National Sweet,120,12.0,Refined Sugar (For Chasni Syrup),Sweetener,65.0,6.5,Clear one-string sugar syrup,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+91,Gulab Jamun (2 Pieces/Person),Sweets & Desserts,National Sweet,120,12.0,Desi Ghee / Refined Oil (Frying),Fat,18.0,1.8,Slow deep frying medium,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+91,Gulab Jamun (2 Pieces/Person),Sweets & Desserts,National Sweet,120,12.0,Green Cardamom & Rose Water,Aromatics,1.5,0.15,Syrup flavoring,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+91,Gulab Jamun (2 Pieces/Person),Sweets & Desserts,National Sweet,120,12.0,Water (For Syrup),Liquid,50.0,5.0,Syrup water,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+92,Rasgulla (2 Pieces/Person),Sweets & Desserts,Bengali / Odisha,120,12.0,Fresh Cow Milk Chhena (Cottage Cheese Curds),Dairy,45.0,4.5,Fresh kneaded smooth chhena,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+92,Rasgulla (2 Pieces/Person),Sweets & Desserts,Bengali / Odisha,120,12.0,Refined White Sugar,Sweetener,60.0,6.0,Light watery boiling sugar syrup,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+92,Rasgulla (2 Pieces/Person),Sweets & Desserts,Bengali / Odisha,120,12.0,Green Cardamom Powder,Spices,0.5,0.05,Subtle aroma,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+92,Rasgulla (2 Pieces/Person),Sweets & Desserts,Bengali / Odisha,120,12.0,Clean Water (For Boiling Syrup),Liquid,120.0,12.0,Light syrup medium,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+93,Gajar ka Halwa (Carrot Halwa),Sweets & Desserts,North Indian / Winter,130,13.0,Fresh Red Winter Carrots (Grated),Vegetable,140.0,14.0,Juicy grated red carrots,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+93,Gajar ka Halwa (Carrot Halwa),Sweets & Desserts,North Indian / Winter,130,13.0,Full Cream Buffalo/Cow Milk,Dairy,80.0,8.0,Reduced milk,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+93,Gajar ka Halwa (Carrot Halwa),Sweets & Desserts,North Indian / Winter,130,13.0,Pure Desi Ghee,Fat,16.0,1.6,Rich cow ghee for bhunai,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+93,Gajar ka Halwa (Carrot Halwa),Sweets & Desserts,North Indian / Winter,130,13.0,Refined Sugar,Sweetener,28.0,2.8,Granulated sugar,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+93,Gajar ka Halwa (Carrot Halwa),Sweets & Desserts,North Indian / Winter,130,13.0,Fresh Khoya / Mawa,Dairy,15.0,1.5,Crumbled khoya richness,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+93,Gajar ka Halwa (Carrot Halwa),Sweets & Desserts,North Indian / Winter,130,13.0,Cashew Nuts & Almond Slivers,Nuts,6.0,0.6,Fried nut garnish,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+93,Gajar ka Halwa (Carrot Halwa),Sweets & Desserts,North Indian / Winter,130,13.0,Green Cardamom Powder,Spices,1.0,0.1,Fragrant elaichi powder,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+94,Rice Kheer / Payasam,Sweets & Desserts,National Festival,150,15.0,Full Cream Milk,Dairy,160.0,16.0,Rich boiled reduced milk,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+94,Rice Kheer / Payasam,Sweets & Desserts,National Festival,150,15.0,Small Grain Fragrant Basmati Rice (Broken),Grain,15.0,1.5,Slow-cooked soft rice,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+94,Rice Kheer / Payasam,Sweets & Desserts,National Festival,150,15.0,Refined White Sugar,Sweetener,25.0,2.5,Granulated sugar,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+94,Rice Kheer / Payasam,Sweets & Desserts,National Festival,150,15.0,Pure Desi Ghee,Fat,4.0,0.4,Nut roasting fat,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+94,Rice Kheer / Payasam,Sweets & Desserts,National Festival,150,15.0,"Cashews, Almonds & Raisins",Dry Fruits,6.0,0.6,Fried dry fruits,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+94,Rice Kheer / Payasam,Sweets & Desserts,National Festival,150,15.0,Green Cardamom Powder & Saffron,Spices/Aromatics,1.0,0.1,Fragrant spices,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+95,Moong Dal Halwa,Sweets & Desserts,Rajasthani / Wedding,130,13.0,Yellow Split Moong Dal (Ground Paste),Lentils,40.0,4.0,Soaked coarsely ground paste,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+95,Moong Dal Halwa,Sweets & Desserts,Rajasthani / Wedding,130,13.0,Pure Desi Ghee,Fat,35.0,3.5,Equal ratio traditional ghee bhunai,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+95,Moong Dal Halwa,Sweets & Desserts,Rajasthani / Wedding,130,13.0,Refined Sugar,Sweetener,35.0,3.5,Granulated sugar syrup,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+95,Moong Dal Halwa,Sweets & Desserts,Rajasthani / Wedding,130,13.0,Full Cream Milk & Khoya,Dairy,30.0,3.0,Rich dairy binder,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+95,Moong Dal Halwa,Sweets & Desserts,Rajasthani / Wedding,130,13.0,Slivered Almonds & Pistachios,Nuts,6.0,0.6,Toasted nuts,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+95,Moong Dal Halwa,Sweets & Desserts,Rajasthani / Wedding,130,13.0,Cardamom & Saffron,Spices,1.0,0.1,Royal saffron aroma,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+96,Shahi Tukda,Sweets & Desserts,Hyderabadi / Awadhi,140,14.0,White Bread Slices (Ghee Fried),Bakery,40.0,4.0,Crispy triangular bread slices,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+96,Shahi Tukda,Sweets & Desserts,Hyderabadi / Awadhi,140,14.0,Full Cream Milk (Rabri Reduction),Dairy,100.0,10.0,Thick condensed rabri,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+96,Shahi Tukda,Sweets & Desserts,Hyderabadi / Awadhi,140,14.0,Refined Sugar,Sweetener,35.0,3.5,Sugar syrup soaking,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+96,Shahi Tukda,Sweets & Desserts,Hyderabadi / Awadhi,140,14.0,Pure Desi Ghee (Deep Frying),Fat,22.0,2.2,Golden ghee frying,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+96,Shahi Tukda,Sweets & Desserts,Hyderabadi / Awadhi,140,14.0,"Cardamom, Saffron & Rose Water",Aromatics,1.5,0.15,Syrup essence,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+96,Shahi Tukda,Sweets & Desserts,Hyderabadi / Awadhi,140,14.0,Silvered Pistachios & Almonds,Nuts,6.0,0.6,Nut garnish,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+97,Sooji Halwa / Kesari Bath,Sweets & Desserts,National Temple / Home,130,13.0,Fine Semolina (Sooji / Rava),Grain,40.0,4.0,Ghee roasted semolina,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+97,Sooji Halwa / Kesari Bath,Sweets & Desserts,National Temple / Home,130,13.0,Pure Desi Ghee,Fat,25.0,2.5,Cow ghee,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+97,Sooji Halwa / Kesari Bath,Sweets & Desserts,National Temple / Home,130,13.0,Refined White Sugar,Sweetener,40.0,4.0,Granulated sugar,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+97,Sooji Halwa / Kesari Bath,Sweets & Desserts,National Temple / Home,130,13.0,Boiling Water / Milk,Liquid,100.0,10.0,Liquid cooking medium,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+97,Sooji Halwa / Kesari Bath,Sweets & Desserts,National Temple / Home,130,13.0,Cashews & Golden Raisins,Dry Fruits,6.0,0.6,Ghee roasted nuts,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+97,Sooji Halwa / Kesari Bath,Sweets & Desserts,National Temple / Home,130,13.0,Cardamom Powder & Saffron Pinch,Spices,1.0,0.1,Fragrance and golden color,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+98,Besan Ladoo (2 Ladoos/Person),Sweets & Desserts,Festival / Wedding,100,10.0,Coarse Gram Flour (Laddoo Besan),Legume Flour,45.0,4.5,Slow-roasted coarse besan,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+98,Besan Ladoo (2 Ladoos/Person),Sweets & Desserts,Festival / Wedding,100,10.0,Pure Desi Ghee,Fat,25.0,2.5,Cow ghee for roasting,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+98,Besan Ladoo (2 Ladoos/Person),Sweets & Desserts,Festival / Wedding,100,10.0,Powdered Sugar (Bura / Boora),Sweetener,35.0,3.5,Traditional grainy sugar bura,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+98,Besan Ladoo (2 Ladoos/Person),Sweets & Desserts,Festival / Wedding,100,10.0,Cardamom Powder & Nutmeg,Spices,1.0,0.1,Fragrant spices,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+98,Besan Ladoo (2 Ladoos/Person),Sweets & Desserts,Festival / Wedding,100,10.0,Chopped Almonds & Pistachios,Nuts,4.0,0.4,Nut crunch,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+99,Rasmalai (2 Pieces/Person),Sweets & Desserts,Bengali / National,140,14.0,Fresh Chhena Patties (Poached Curd),Dairy,45.0,4.5,Flattened soft chhena discs,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+99,Rasmalai (2 Pieces/Person),Sweets & Desserts,Bengali / National,140,14.0,Full Cream Cow Milk (Ras Rabri),Dairy,120.0,12.0,Thickened saffron milk,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+99,Rasmalai (2 Pieces/Person),Sweets & Desserts,Bengali / National,140,14.0,Refined Sugar,Sweetener,28.0,2.8,Sweetened milk,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+99,Rasmalai (2 Pieces/Person),Sweets & Desserts,Bengali / National,140,14.0,Saffron Threads (Kesar),Spices,0.5,0.05,Vibrant yellow milk tint,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+99,Rasmalai (2 Pieces/Person),Sweets & Desserts,Bengali / National,140,14.0,Pistachio & Almond Slivers,Nuts,5.0,0.5,Fine nut garnish,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+99,Rasmalai (2 Pieces/Person),Sweets & Desserts,Bengali / National,140,14.0,Cardamom Powder,Spices,0.5,0.05,Ground elaichi,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+100,Crispy Jalebi,Sweets & Desserts,Street Sweet / Breakfast,110,11.0,All Purpose Flour (Maida),Flour,35.0,3.5,Fermented batter,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+100,Crispy Jalebi,Sweets & Desserts,Street Sweet / Breakfast,110,11.0,Fine Cornflour / Besan,Starch,5.0,0.5,Crunchy texture,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+100,Crispy Jalebi,Sweets & Desserts,Street Sweet / Breakfast,110,11.0,Refined Sugar (For Syrup),Sweetener,55.0,5.5,Warm saffron cardamom syrup,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+100,Crispy Jalebi,Sweets & Desserts,Street Sweet / Breakfast,110,11.0,Pure Desi Ghee / Oil (Frying),Fat,20.0,2.0,Frying medium,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+100,Crispy Jalebi,Sweets & Desserts,Street Sweet / Breakfast,110,11.0,Saffron & Lemon Juice Drop,Aromatics/Condiment,1.5,0.15,Syrup clarity and color,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards
+100,Crispy Jalebi,Sweets & Desserts,Street Sweet / Breakfast,110,11.0,Water (For Syrup),Liquid,40.0,4.0,Syrup water,Mendeley Data 6000+ Recipes / IIIT-Delhi CulinaryDB / Catering Standards

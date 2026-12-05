@@ -1,0 +1,5744 @@
+[
+  {
+    "id": "chicken-biryani",
+    "name": "Chicken Biryani",
+    "category": "Rice & Biryani",
+    "servingGrams": 220,
+    "cookedYieldPer100Kg": 48,
+    "ingredients": [
+      {
+        "name": "Bone-in Chicken",
+        "category": "Poultry",
+        "gramsPerPerson": 125,
+        "prepNote": "Curry cut medium pieces"
+      },
+      {
+        "name": "Aged Basmati Rice",
+        "category": "Grain",
+        "gramsPerPerson": 110,
+        "prepNote": "Long grain aged raw rice"
+      },
+      {
+        "name": "Sliced Red Onion",
+        "category": "Vegetable",
+        "gramsPerPerson": 40,
+        "prepNote": "For birista golden fried onions"
+      },
+      {
+        "name": "Fresh Tomato",
+        "category": "Vegetable",
+        "gramsPerPerson": 30,
+        "prepNote": "Chopped ripe red tomatoes"
+      },
+      {
+        "name": "Cooking Oil & Ghee",
+        "category": "Fat",
+        "gramsPerPerson": 20,
+        "prepNote": "15g Refined oil + 5g Desi ghee"
+      },
+      {
+        "name": "Fresh Curd / Dahi",
+        "category": "Dairy",
+        "gramsPerPerson": 20,
+        "prepNote": "Plain whisked yogurt marinade"
+      },
+      {
+        "name": "Ginger-Garlic Paste",
+        "category": "Aromatics",
+        "gramsPerPerson": 12,
+        "prepNote": "Fresh 1:1 ground paste"
+      },
+      {
+        "name": "Mint & Coriander Leaves",
+        "category": "Herbs",
+        "gramsPerPerson": 6,
+        "prepNote": "Fresh chopped leaves"
+      },
+      {
+        "name": "Green Chillies",
+        "category": "Aromatics",
+        "gramsPerPerson": 3,
+        "prepNote": "Slit green chillies"
+      },
+      {
+        "name": "Whole & Ground Biryani Spices",
+        "category": "Spices",
+        "gramsPerPerson": 7,
+        "prepNote": "Cardamom, clove, cinnamon, shahi jeera, red chilli"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 4,
+        "prepNote": "Iodized table salt"
+      }
+    ]
+  },
+  {
+    "id": "mutton-biryani",
+    "name": "Mutton Biryani",
+    "category": "Rice & Biryani",
+    "servingGrams": 230,
+    "cookedYieldPer100Kg": 49,
+    "ingredients": [
+      {
+        "name": "Mutton (Bone-in Goat)",
+        "category": "Meat",
+        "gramsPerPerson": 125,
+        "prepNote": "Tender goat meat bone-in pieces"
+      },
+      {
+        "name": "Aged Basmati Rice",
+        "category": "Grain",
+        "gramsPerPerson": 110,
+        "prepNote": "Aged long-grain basmati"
+      },
+      {
+        "name": "Sliced Red Onion",
+        "category": "Vegetable",
+        "gramsPerPerson": 42,
+        "prepNote": "Fried golden onion birista"
+      },
+      {
+        "name": "Fresh Tomato",
+        "category": "Vegetable",
+        "gramsPerPerson": 28,
+        "prepNote": "Country ripe tomatoes"
+      },
+      {
+        "name": "Pure Desi Ghee & Oil",
+        "category": "Fat",
+        "gramsPerPerson": 22,
+        "prepNote": "12g Desi ghee + 10g Cooking oil"
+      },
+      {
+        "name": "Fresh Curd / Dahi",
+        "category": "Dairy",
+        "gramsPerPerson": 22,
+        "prepNote": "Thick plain dahi for tenderizing"
+      },
+      {
+        "name": "Ginger-Garlic Paste",
+        "category": "Aromatics",
+        "gramsPerPerson": 14,
+        "prepNote": "Freshly pounded paste"
+      },
+      {
+        "name": "Fresh Mint & Coriander",
+        "category": "Herbs",
+        "gramsPerPerson": 7,
+        "prepNote": "Aromatic herb garnish"
+      },
+      {
+        "name": "Green Chillies",
+        "category": "Aromatics",
+        "gramsPerPerson": 3.5,
+        "prepNote": "Spicy green chillies"
+      },
+      {
+        "name": "Mughlai Potli Biryani Spices",
+        "category": "Spices",
+        "gramsPerPerson": 8,
+        "prepNote": "Mace, star anise, black cardamom, cinnamon, saffron"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 4.5,
+        "prepNote": "Salt to taste"
+      }
+    ]
+  },
+  {
+    "id": "vegetable-dum-biryani",
+    "name": "Vegetable Dum Biryani",
+    "category": "Rice & Biryani",
+    "servingGrams": 210,
+    "cookedYieldPer100Kg": 45,
+    "ingredients": [
+      {
+        "name": "Aged Basmati Rice",
+        "category": "Grain",
+        "gramsPerPerson": 110,
+        "prepNote": "Long grain aromatic rice"
+      },
+      {
+        "name": "Mixed Vegetables (Carrot/Beans/Potato)",
+        "category": "Vegetable",
+        "gramsPerPerson": 80,
+        "prepNote": "Diced seasonal fresh vegetables"
+      },
+      {
+        "name": "Fresh Green Peas (Matar)",
+        "category": "Vegetable",
+        "gramsPerPerson": 25,
+        "prepNote": "Sweet green peas"
+      },
+      {
+        "name": "Sliced Onion",
+        "category": "Vegetable",
+        "gramsPerPerson": 35,
+        "prepNote": "Golden fried birista"
+      },
+      {
+        "name": "Fresh Tomato",
+        "category": "Vegetable",
+        "gramsPerPerson": 25,
+        "prepNote": "Ripe chopped tomatoes"
+      },
+      {
+        "name": "Desi Ghee & Cooking Oil",
+        "category": "Fat",
+        "gramsPerPerson": 18,
+        "prepNote": "10g Oil + 8g Ghee"
+      },
+      {
+        "name": "Whisked Curd / Dahi",
+        "category": "Dairy",
+        "gramsPerPerson": 18,
+        "prepNote": "Creamy plain curd base"
+      },
+      {
+        "name": "Ginger-Garlic Paste",
+        "category": "Aromatics",
+        "gramsPerPerson": 10,
+        "prepNote": "Fresh ginger garlic paste"
+      },
+      {
+        "name": "Mint & Coriander Leaves",
+        "category": "Herbs",
+        "gramsPerPerson": 6,
+        "prepNote": "Fresh herbal bouquet"
+      },
+      {
+        "name": "Biryani Masala & Spices",
+        "category": "Spices",
+        "gramsPerPerson": 6.5,
+        "prepNote": "Whole and powdered spice blend"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 4,
+        "prepNote": "Standard table salt"
+      }
+    ]
+  },
+  {
+    "id": "egg-biryani",
+    "name": "Egg Biryani",
+    "category": "Rice & Biryani",
+    "servingGrams": 215,
+    "cookedYieldPer100Kg": 46,
+    "ingredients": [
+      {
+        "name": "Farm Fresh Eggs",
+        "category": "Poultry",
+        "gramsPerPerson": 100,
+        "prepNote": "2 boiled eggs per diner (~100g)"
+      },
+      {
+        "name": "Basmati Rice",
+        "category": "Grain",
+        "gramsPerPerson": 105,
+        "prepNote": "Aged basmati rice"
+      },
+      {
+        "name": "Sliced Onion",
+        "category": "Vegetable",
+        "gramsPerPerson": 38,
+        "prepNote": "Finely sliced brown onions"
+      },
+      {
+        "name": "Fresh Tomato",
+        "category": "Vegetable",
+        "gramsPerPerson": 28,
+        "prepNote": "Chopped tomatoes"
+      },
+      {
+        "name": "Cooking Oil",
+        "category": "Fat",
+        "gramsPerPerson": 18,
+        "prepNote": "Refined sunflower oil"
+      },
+      {
+        "name": "Whisked Curd",
+        "category": "Dairy",
+        "gramsPerPerson": 15,
+        "prepNote": "Plain curd"
+      },
+      {
+        "name": "Ginger-Garlic Paste",
+        "category": "Aromatics",
+        "gramsPerPerson": 10,
+        "prepNote": "1:1 aromatic paste"
+      },
+      {
+        "name": "Mint & Coriander",
+        "category": "Herbs",
+        "gramsPerPerson": 5,
+        "prepNote": "Finely chopped"
+      },
+      {
+        "name": "Spices & Biryani Masala",
+        "category": "Spices",
+        "gramsPerPerson": 6,
+        "prepNote": "Turmeric, chilli powder, whole spices"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 4,
+        "prepNote": "Table salt"
+      }
+    ]
+  },
+  {
+    "id": "prawn-biryani",
+    "name": "Prawn Biryani",
+    "category": "Rice & Biryani",
+    "servingGrams": 220,
+    "cookedYieldPer100Kg": 47,
+    "ingredients": [
+      {
+        "name": "Fresh Prawns (Cleaned)",
+        "category": "Seafood",
+        "gramsPerPerson": 115,
+        "prepNote": "Medium shelled deveined prawns"
+      },
+      {
+        "name": "Basmati / Jeerakasala Rice",
+        "category": "Grain",
+        "gramsPerPerson": 105,
+        "prepNote": "Aromatic short or long grain rice"
+      },
+      {
+        "name": "Sliced Onions",
+        "category": "Vegetable",
+        "gramsPerPerson": 40,
+        "prepNote": "Sauteed until golden"
+      },
+      {
+        "name": "Fresh Tomatoes",
+        "category": "Vegetable",
+        "gramsPerPerson": 28,
+        "prepNote": "Chopped tomatoes"
+      },
+      {
+        "name": "Coconut Oil & Ghee",
+        "category": "Fat",
+        "gramsPerPerson": 18,
+        "prepNote": "Coastal cooking medium"
+      },
+      {
+        "name": "Fresh Coconut Milk",
+        "category": "Dairy / Plant",
+        "gramsPerPerson": 20,
+        "prepNote": "Extracted coconut milk"
+      },
+      {
+        "name": "Ginger-Garlic-Chilli Paste",
+        "category": "Aromatics",
+        "gramsPerPerson": 12,
+        "prepNote": "Freshly crushed"
+      },
+      {
+        "name": "Curry Leaves & Coriander",
+        "category": "Herbs",
+        "gramsPerPerson": 5,
+        "prepNote": "Fresh aromatic greens"
+      },
+      {
+        "name": "Malabar Biryani Spices",
+        "category": "Spices",
+        "gramsPerPerson": 7,
+        "prepNote": "Fennel, pepper, cardamom, cinnamon"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 4,
+        "prepNote": "Sea salt"
+      }
+    ]
+  },
+  {
+    "id": "jeera-rice",
+    "name": "Jeera Rice",
+    "category": "Rice & Biryani",
+    "servingGrams": 190,
+    "cookedYieldPer100Kg": 42,
+    "ingredients": [
+      {
+        "name": "Basmati Rice",
+        "category": "Grain",
+        "gramsPerPerson": 100,
+        "prepNote": "Aged long grain rice"
+      },
+      {
+        "name": "Cumin Seeds (Jeera)",
+        "category": "Spices",
+        "gramsPerPerson": 4,
+        "prepNote": "Whole fragrant cumin seeds"
+      },
+      {
+        "name": "Pure Desi Ghee",
+        "category": "Fat",
+        "gramsPerPerson": 12,
+        "prepNote": "For tempering and aroma"
+      },
+      {
+        "name": "Whole Spices (Bay leaf, Clove)",
+        "category": "Spices",
+        "gramsPerPerson": 1.5,
+        "prepNote": "Tej patta, laung, elaichi"
+      },
+      {
+        "name": "Fresh Coriander Leaves",
+        "category": "Herbs",
+        "gramsPerPerson": 3,
+        "prepNote": "For green garnish"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 3,
+        "prepNote": "Iodized salt"
+      }
+    ]
+  },
+  {
+    "id": "peas-pulao-matar-pulao-",
+    "name": "Peas Pulao (Matar Pulao)",
+    "category": "Rice & Biryani",
+    "servingGrams": 200,
+    "cookedYieldPer100Kg": 44,
+    "ingredients": [
+      {
+        "name": "Basmati Rice",
+        "category": "Grain",
+        "gramsPerPerson": 95,
+        "prepNote": "Aged basmati rice"
+      },
+      {
+        "name": "Green Peas (Fresh/Frozen)",
+        "category": "Vegetable",
+        "gramsPerPerson": 35,
+        "prepNote": "Sweet green peas"
+      },
+      {
+        "name": "Sliced Red Onion",
+        "category": "Vegetable",
+        "gramsPerPerson": 18,
+        "prepNote": "Lightly caramelized"
+      },
+      {
+        "name": "Desi Ghee / Refined Oil",
+        "category": "Fat",
+        "gramsPerPerson": 14,
+        "prepNote": "Tempering fat"
+      },
+      {
+        "name": "Ginger-Green Chilli Paste",
+        "category": "Aromatics",
+        "gramsPerPerson": 6,
+        "prepNote": "Mild seasoning"
+      },
+      {
+        "name": "Whole Pulao Spices",
+        "category": "Spices",
+        "gramsPerPerson": 3,
+        "prepNote": "Cumin, bay leaf, cinnamon stick"
+      },
+      {
+        "name": "Fresh Coriander Leaves",
+        "category": "Herbs",
+        "gramsPerPerson": 3,
+        "prepNote": "Fresh garnish"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 3.5,
+        "prepNote": "Salt"
+      }
+    ]
+  },
+  {
+    "id": "ghee-rice-ney-soru-",
+    "name": "Ghee Rice (Ney Soru)",
+    "category": "Rice & Biryani",
+    "servingGrams": 200,
+    "cookedYieldPer100Kg": 44,
+    "ingredients": [
+      {
+        "name": "Kaima / Basmati Rice",
+        "category": "Grain",
+        "gramsPerPerson": 100,
+        "prepNote": "Aromatic rice"
+      },
+      {
+        "name": "Pure Cow Desi Ghee",
+        "category": "Fat",
+        "gramsPerPerson": 18,
+        "prepNote": "Rich cow ghee"
+      },
+      {
+        "name": "Sliced Onions",
+        "category": "Vegetable",
+        "gramsPerPerson": 25,
+        "prepNote": "Golden fried"
+      },
+      {
+        "name": "Cashews & Sultana Raisins",
+        "category": "Dry Fruits",
+        "gramsPerPerson": 8,
+        "prepNote": "Fried in ghee for garnish"
+      },
+      {
+        "name": "Whole Aromatic Spices",
+        "category": "Spices",
+        "gramsPerPerson": 3.5,
+        "prepNote": "Cardamom, cloves, star anise"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 3.5,
+        "prepNote": "Salt"
+      }
+    ]
+  },
+  {
+    "id": "kashmiri-pulao",
+    "name": "Kashmiri Pulao",
+    "category": "Rice & Biryani",
+    "servingGrams": 210,
+    "cookedYieldPer100Kg": 46,
+    "ingredients": [
+      {
+        "name": "Long Grain Basmati Rice",
+        "category": "Grain",
+        "gramsPerPerson": 95,
+        "prepNote": "Premium basmati"
+      },
+      {
+        "name": "Assorted Dry Fruits (Almond, Walnut, Cashew)",
+        "category": "Dry Fruits",
+        "gramsPerPerson": 15,
+        "prepNote": "Silvered and toasted"
+      },
+      {
+        "name": "Fresh Pomegranate & Apple Cubes",
+        "category": "Fruit",
+        "gramsPerPerson": 15,
+        "prepNote": "Fresh diced fruits"
+      },
+      {
+        "name": "Pure Desi Ghee",
+        "category": "Fat",
+        "gramsPerPerson": 15,
+        "prepNote": "Desi ghee"
+      },
+      {
+        "name": "Saffron Milk",
+        "category": "Aromatics",
+        "gramsPerPerson": 5,
+        "prepNote": "Kashmiri kesar infused milk"
+      },
+      {
+        "name": "Fennel & Ginger Powder",
+        "category": "Spices",
+        "gramsPerPerson": 3,
+        "prepNote": "Saunf and sonth powders"
+      },
+      {
+        "name": "Sugar & Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 4,
+        "prepNote": "Subtle sweet savory balance"
+      }
+    ]
+  },
+  {
+    "id": "curd-rice-thayir-sadam-",
+    "name": "Curd Rice (Thayir Sadam)",
+    "category": "Rice & Biryani",
+    "servingGrams": 220,
+    "cookedYieldPer100Kg": 50,
+    "ingredients": [
+      {
+        "name": "Raw Rice (Sona Masoori)",
+        "category": "Grain",
+        "gramsPerPerson": 85,
+        "prepNote": "Soft overcooked white rice"
+      },
+      {
+        "name": "Fresh Cow Milk",
+        "category": "Dairy",
+        "gramsPerPerson": 60,
+        "prepNote": "Warm milk to temper curd"
+      },
+      {
+        "name": "Fresh Plain Curd / Yogurt",
+        "category": "Dairy",
+        "gramsPerPerson": 60,
+        "prepNote": "Whisked fresh curd"
+      },
+      {
+        "name": "Refined Sunflower Oil",
+        "category": "Fat",
+        "gramsPerPerson": 8,
+        "prepNote": "For mustard tempering"
+      },
+      {
+        "name": "Mustard Seeds & Urad Dal",
+        "category": "Tempering",
+        "gramsPerPerson": 3,
+        "prepNote": "Crunchy tempering"
+      },
+      {
+        "name": "Fresh Ginger & Green Chillies",
+        "category": "Aromatics",
+        "gramsPerPerson": 4,
+        "prepNote": "Finely chopped"
+      },
+      {
+        "name": "Fresh Curry Leaves & Coriander",
+        "category": "Herbs",
+        "gramsPerPerson": 3,
+        "prepNote": "Torn fresh leaves"
+      },
+      {
+        "name": "Asafoetida (Hing)",
+        "category": "Spices",
+        "gramsPerPerson": 0.5,
+        "prepNote": "Aromatic pinch"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 3.5,
+        "prepNote": "Salt"
+      }
+    ]
+  },
+  {
+    "id": "sambar-rice-bisibelebath-style-",
+    "name": "Sambar Rice (Bisibelebath Style)",
+    "category": "Rice & Biryani",
+    "servingGrams": 230,
+    "cookedYieldPer100Kg": 52,
+    "ingredients": [
+      {
+        "name": "Raw Rice (Ponni/Sona Masoori)",
+        "category": "Grain",
+        "gramsPerPerson": 75,
+        "prepNote": "Mashed soft rice"
+      },
+      {
+        "name": "Toor Dal (Pigeon Pea)",
+        "category": "Lentils",
+        "gramsPerPerson": 30,
+        "prepNote": "Cooked yellow dal"
+      },
+      {
+        "name": "Diced Vegetables (Drumstick, Carrot, Pumpkin)",
+        "category": "Vegetable",
+        "gramsPerPerson": 50,
+        "prepNote": "Traditional sambar vegetables"
+      },
+      {
+        "name": "Shallots (Small Sambar Onions)",
+        "category": "Vegetable",
+        "gramsPerPerson": 20,
+        "prepNote": "Peeled whole small onions"
+      },
+      {
+        "name": "Tamarind Pulp",
+        "category": "Condiment",
+        "gramsPerPerson": 8,
+        "prepNote": "Tangy tamarind extract"
+      },
+      {
+        "name": "Sesame Oil / Ghee",
+        "category": "Fat",
+        "gramsPerPerson": 12,
+        "prepNote": "Gingelly oil and ghee"
+      },
+      {
+        "name": "Sambar Powder & Roasted Spices",
+        "category": "Spices",
+        "gramsPerPerson": 6,
+        "prepNote": "Coriander, fenugreek, red chilli blend"
+      },
+      {
+        "name": "Mustard Seeds & Curry Leaves",
+        "category": "Tempering",
+        "gramsPerPerson": 2.5,
+        "prepNote": "For tadka"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 4,
+        "prepNote": "Salt"
+      }
+    ]
+  },
+  {
+    "id": "lemon-rice-chitranna-",
+    "name": "Lemon Rice (Chitranna)",
+    "category": "Rice & Biryani",
+    "servingGrams": 195,
+    "cookedYieldPer100Kg": 43,
+    "ingredients": [
+      {
+        "name": "Cooked White Rice",
+        "category": "Grain",
+        "gramsPerPerson": 95,
+        "prepNote": "Steamed fluffy rice"
+      },
+      {
+        "name": "Fresh Lemon Juice",
+        "category": "Condiment",
+        "gramsPerPerson": 10,
+        "prepNote": "Fresh squeezed lemon"
+      },
+      {
+        "name": "Raw Peanuts (Groundnuts)",
+        "category": "Legumes",
+        "gramsPerPerson": 10,
+        "prepNote": "Crunchy roasted peanuts"
+      },
+      {
+        "name": "Cooking Oil",
+        "category": "Fat",
+        "gramsPerPerson": 12,
+        "prepNote": "Groundnut/Sunflower oil"
+      },
+      {
+        "name": "Mustard Seeds & Chana Dal",
+        "category": "Tempering",
+        "gramsPerPerson": 4,
+        "prepNote": "Crunchy dal tadka"
+      },
+      {
+        "name": "Green Chillies & Ginger",
+        "category": "Aromatics",
+        "gramsPerPerson": 5,
+        "prepNote": "Chopped ginger and slit chillies"
+      },
+      {
+        "name": "Turmeric Powder",
+        "category": "Spices",
+        "gramsPerPerson": 1.5,
+        "prepNote": "For golden yellow hue"
+      },
+      {
+        "name": "Curry Leaves",
+        "category": "Herbs",
+        "gramsPerPerson": 2,
+        "prepNote": "Fresh sprigs"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 3.5,
+        "prepNote": "Salt"
+      }
+    ]
+  },
+  {
+    "id": "tomato-rice-thakkali-sadam-",
+    "name": "Tomato Rice (Thakkali Sadam)",
+    "category": "Rice & Biryani",
+    "servingGrams": 205,
+    "cookedYieldPer100Kg": 45,
+    "ingredients": [
+      {
+        "name": "White Rice",
+        "category": "Grain",
+        "gramsPerPerson": 95,
+        "prepNote": "Steamed raw rice"
+      },
+      {
+        "name": "Ripe Country Tomatoes",
+        "category": "Vegetable",
+        "gramsPerPerson": 55,
+        "prepNote": "Finely chopped ripe tomatoes"
+      },
+      {
+        "name": "Sliced Red Onion",
+        "category": "Vegetable",
+        "gramsPerPerson": 25,
+        "prepNote": "Sauteed onion"
+      },
+      {
+        "name": "Cooking Oil",
+        "category": "Fat",
+        "gramsPerPerson": 12,
+        "prepNote": "Refined vegetable oil"
+      },
+      {
+        "name": "Ginger-Garlic Paste",
+        "category": "Aromatics",
+        "gramsPerPerson": 6,
+        "prepNote": "Crushed paste"
+      },
+      {
+        "name": "Mustard Seeds & Fennel Seeds",
+        "category": "Spices",
+        "gramsPerPerson": 2.5,
+        "prepNote": "For tempering"
+      },
+      {
+        "name": "Red Chilli & Coriander Powder",
+        "category": "Spices",
+        "gramsPerPerson": 3.5,
+        "prepNote": "Spicy seasoning"
+      },
+      {
+        "name": "Fresh Coriander Leaves",
+        "category": "Herbs",
+        "gramsPerPerson": 3,
+        "prepNote": "Garnish"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 3.5,
+        "prepNote": "Salt"
+      }
+    ]
+  },
+  {
+    "id": "tamarind-rice-puliyodharai-",
+    "name": "Tamarind Rice (Puliyodharai)",
+    "category": "Rice & Biryani",
+    "servingGrams": 200,
+    "cookedYieldPer100Kg": 44,
+    "ingredients": [
+      {
+        "name": "Cooked Ponni Rice",
+        "category": "Grain",
+        "gramsPerPerson": 95,
+        "prepNote": "Fluffy cooled rice"
+      },
+      {
+        "name": "Tamarind Extract / Paste",
+        "category": "Condiment",
+        "gramsPerPerson": 14,
+        "prepNote": "Thick sour tamarind pulp"
+      },
+      {
+        "name": "Gingelly / Sesame Oil",
+        "category": "Fat",
+        "gramsPerPerson": 15,
+        "prepNote": "Cold pressed sesame oil"
+      },
+      {
+        "name": "Raw Peanuts",
+        "category": "Legumes",
+        "gramsPerPerson": 10,
+        "prepNote": "Roasted crunchy peanuts"
+      },
+      {
+        "name": "Chana Dal & Urad Dal",
+        "category": "Tempering",
+        "gramsPerPerson": 5,
+        "prepNote": "Crispy lentils"
+      },
+      {
+        "name": "Puliyodharai Spice Blend",
+        "category": "Spices",
+        "gramsPerPerson": 5,
+        "prepNote": "Fenugreek, red chilli, sesame, pepper"
+      },
+      {
+        "name": "Mustard Seeds & Curry Leaves",
+        "category": "Herbs/Tempering",
+        "gramsPerPerson": 3,
+        "prepNote": "Fresh tadka"
+      },
+      {
+        "name": "Turmeric & Hing",
+        "category": "Spices",
+        "gramsPerPerson": 1.5,
+        "prepNote": "Golden color and aroma"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 4,
+        "prepNote": "Salt"
+      }
+    ]
+  },
+  {
+    "id": "moong-dal-khichdi",
+    "name": "Moong Dal Khichdi",
+    "category": "Rice & Biryani",
+    "servingGrams": 220,
+    "cookedYieldPer100Kg": 52,
+    "ingredients": [
+      {
+        "name": "Small Grain Rice",
+        "category": "Grain",
+        "gramsPerPerson": 60,
+        "prepNote": "Short grain khichdi rice"
+      },
+      {
+        "name": "Yellow Split Moong Dal",
+        "category": "Lentils",
+        "gramsPerPerson": 40,
+        "prepNote": "Easily digestible yellow lentil"
+      },
+      {
+        "name": "Pure Desi Ghee",
+        "category": "Fat",
+        "gramsPerPerson": 14,
+        "prepNote": "For tadka"
+      },
+      {
+        "name": "Cumin Seeds (Jeera)",
+        "category": "Spices",
+        "gramsPerPerson": 2.5,
+        "prepNote": "Whole jeera"
+      },
+      {
+        "name": "Fresh Ginger & Green Chilli",
+        "category": "Aromatics",
+        "gramsPerPerson": 4,
+        "prepNote": "Finely minced"
+      },
+      {
+        "name": "Turmeric & Hing (Asafoetida)",
+        "category": "Spices",
+        "gramsPerPerson": 1.5,
+        "prepNote": "Digestive spice blend"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 3.5,
+        "prepNote": "Rock salt / Table salt"
+      }
+    ]
+  },
+  {
+    "id": "ven-pongal",
+    "name": "Ven Pongal",
+    "category": "Rice & Biryani",
+    "servingGrams": 220,
+    "cookedYieldPer100Kg": 50,
+    "ingredients": [
+      {
+        "name": "Raw Rice (Raw Ponni)",
+        "category": "Grain",
+        "gramsPerPerson": 65,
+        "prepNote": "Soft-cooked rice"
+      },
+      {
+        "name": "Split Yellow Moong Dal",
+        "category": "Lentils",
+        "gramsPerPerson": 35,
+        "prepNote": "Dry roasted moong dal"
+      },
+      {
+        "name": "Pure Cow Desi Ghee",
+        "category": "Fat",
+        "gramsPerPerson": 16,
+        "prepNote": "Traditional cow ghee"
+      },
+      {
+        "name": "Whole Black Peppercorns",
+        "category": "Spices",
+        "gramsPerPerson": 3,
+        "prepNote": "Crushed black pepper"
+      },
+      {
+        "name": "Cumin Seeds (Jeera)",
+        "category": "Spices",
+        "gramsPerPerson": 2.5,
+        "prepNote": "Whole cumin"
+      },
+      {
+        "name": "Cashew Nuts",
+        "category": "Dry Fruits",
+        "gramsPerPerson": 6,
+        "prepNote": "Whole halved cashews fried in ghee"
+      },
+      {
+        "name": "Fresh Ginger & Curry Leaves",
+        "category": "Aromatics",
+        "gramsPerPerson": 4,
+        "prepNote": "Minced ginger and fresh leaves"
+      },
+      {
+        "name": "Asafoetida (Hing)",
+        "category": "Spices",
+        "gramsPerPerson": 0.5,
+        "prepNote": "Pinch of hing"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 3.5,
+        "prepNote": "Salt"
+      }
+    ]
+  },
+  {
+    "id": "bisi-bele-bath",
+    "name": "Bisi Bele Bath",
+    "category": "Rice & Biryani",
+    "servingGrams": 230,
+    "cookedYieldPer100Kg": 53,
+    "ingredients": [
+      {
+        "name": "Sona Masoori Rice",
+        "category": "Grain",
+        "gramsPerPerson": 65,
+        "prepNote": "Cooked soft rice"
+      },
+      {
+        "name": "Toor Dal",
+        "category": "Lentils",
+        "gramsPerPerson": 30,
+        "prepNote": "Pigeon pea dal"
+      },
+      {
+        "name": "Diced Vegetables (Carrot, Beans, Peas)",
+        "category": "Vegetable",
+        "gramsPerPerson": 45,
+        "prepNote": "Mixed vegetable medley"
+      },
+      {
+        "name": "Shallots (Sambar Onions)",
+        "category": "Vegetable",
+        "gramsPerPerson": 18,
+        "prepNote": "Whole small onions"
+      },
+      {
+        "name": "Tamarind Pulp",
+        "category": "Condiment",
+        "gramsPerPerson": 8,
+        "prepNote": "Tangy tamarind paste"
+      },
+      {
+        "name": "Desi Ghee & Refined Oil",
+        "category": "Fat",
+        "gramsPerPerson": 14,
+        "prepNote": "Ghee and oil blend"
+      },
+      {
+        "name": "Bisi Bele Bath Masala",
+        "category": "Spices",
+        "gramsPerPerson": 6.5,
+        "prepNote": "Roasted cinnamon, poppy, chana, red chilli blend"
+      },
+      {
+        "name": "Cashews & Mustard Tadka",
+        "category": "Tempering",
+        "gramsPerPerson": 4,
+        "prepNote": "Ghee roasted cashews and mustard"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 4,
+        "prepNote": "Salt"
+      }
+    ]
+  },
+  {
+    "id": "mumbai-tawa-pulao",
+    "name": "Mumbai Tawa Pulao",
+    "category": "Rice & Biryani",
+    "servingGrams": 210,
+    "cookedYieldPer100Kg": 46,
+    "ingredients": [
+      {
+        "name": "Boiled Basmati Rice",
+        "category": "Grain",
+        "gramsPerPerson": 95,
+        "prepNote": "Pre-cooked fluffy rice"
+      },
+      {
+        "name": "Mixed Veggies (Capsicum, Peas, Carrot)",
+        "category": "Vegetable",
+        "gramsPerPerson": 50,
+        "prepNote": "Diced crunchy vegetables"
+      },
+      {
+        "name": "Finely Chopped Red Onion",
+        "category": "Vegetable",
+        "gramsPerPerson": 25,
+        "prepNote": "Sauteed onion"
+      },
+      {
+        "name": "Ripe Red Tomatoes",
+        "category": "Vegetable",
+        "gramsPerPerson": 30,
+        "prepNote": "Crushed tomato gravy"
+      },
+      {
+        "name": "Amul Butter & Oil",
+        "category": "Fat",
+        "gramsPerPerson": 16,
+        "prepNote": "10g Butter + 6g Oil"
+      },
+      {
+        "name": "Pav Bhaji Masala",
+        "category": "Spices",
+        "gramsPerPerson": 5,
+        "prepNote": "Spicy street style masala"
+      },
+      {
+        "name": "Ginger-Garlic Paste",
+        "category": "Aromatics",
+        "gramsPerPerson": 6,
+        "prepNote": "Pounded paste"
+      },
+      {
+        "name": "Fresh Coriander & Lemon",
+        "category": "Herbs/Condiment",
+        "gramsPerPerson": 4,
+        "prepNote": "Garnish and acidity"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 3.5,
+        "prepNote": "Salt"
+      }
+    ]
+  },
+  {
+    "id": "mushroom-biryani",
+    "name": "Mushroom Biryani",
+    "category": "Rice & Biryani",
+    "servingGrams": 210,
+    "cookedYieldPer100Kg": 46,
+    "ingredients": [
+      {
+        "name": "Fresh Button Mushrooms",
+        "category": "Vegetable",
+        "gramsPerPerson": 75,
+        "prepNote": "Cleaned quartered button mushrooms"
+      },
+      {
+        "name": "Aged Basmati Rice",
+        "category": "Grain",
+        "gramsPerPerson": 105,
+        "prepNote": "Long grain rice"
+      },
+      {
+        "name": "Sliced Red Onion",
+        "category": "Vegetable",
+        "gramsPerPerson": 35,
+        "prepNote": "Browned birista"
+      },
+      {
+        "name": "Fresh Tomatoes",
+        "category": "Vegetable",
+        "gramsPerPerson": 28,
+        "prepNote": "Chopped tomatoes"
+      },
+      {
+        "name": "Refined Cooking Oil & Ghee",
+        "category": "Fat",
+        "gramsPerPerson": 18,
+        "prepNote": "Oil and ghee blend"
+      },
+      {
+        "name": "Curd / Dahi",
+        "category": "Dairy",
+        "gramsPerPerson": 16,
+        "prepNote": "Whisked plain curd"
+      },
+      {
+        "name": "Ginger-Garlic Paste",
+        "category": "Aromatics",
+        "gramsPerPerson": 10,
+        "prepNote": "Fresh paste"
+      },
+      {
+        "name": "Mint & Coriander Leaves",
+        "category": "Herbs",
+        "gramsPerPerson": 6,
+        "prepNote": "Chopped herbs"
+      },
+      {
+        "name": "Biryani Masala & Whole Spices",
+        "category": "Spices",
+        "gramsPerPerson": 6.5,
+        "prepNote": "Aromatic masala blend"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 4,
+        "prepNote": "Salt"
+      }
+    ]
+  },
+  {
+    "id": "fish-biryani",
+    "name": "Fish Biryani",
+    "category": "Rice & Biryani",
+    "servingGrams": 220,
+    "cookedYieldPer100Kg": 47,
+    "ingredients": [
+      {
+        "name": "Firm Fish Fillets (Seer/Rohu/Surmai)",
+        "category": "Seafood",
+        "gramsPerPerson": 120,
+        "prepNote": "Cleaned thick cut fish steaks"
+      },
+      {
+        "name": "Basmati Rice",
+        "category": "Grain",
+        "gramsPerPerson": 105,
+        "prepNote": "Long grain rice"
+      },
+      {
+        "name": "Sliced Onions",
+        "category": "Vegetable",
+        "gramsPerPerson": 38,
+        "prepNote": "Fried golden"
+      },
+      {
+        "name": "Fresh Tomatoes",
+        "category": "Vegetable",
+        "gramsPerPerson": 28,
+        "prepNote": "Pureed ripe tomatoes"
+      },
+      {
+        "name": "Mustard Oil / Refined Oil",
+        "category": "Fat",
+        "gramsPerPerson": 18,
+        "prepNote": "Cooking medium"
+      },
+      {
+        "name": "Whisked Dahi / Curd",
+        "category": "Dairy",
+        "gramsPerPerson": 18,
+        "prepNote": "Marinade base"
+      },
+      {
+        "name": "Ginger-Garlic Paste",
+        "category": "Aromatics",
+        "gramsPerPerson": 10,
+        "prepNote": "Fresh aromatic paste"
+      },
+      {
+        "name": "Mint & Coriander",
+        "category": "Herbs",
+        "gramsPerPerson": 5,
+        "prepNote": "Fresh leaves"
+      },
+      {
+        "name": "Coastal Biryani Spices",
+        "category": "Spices",
+        "gramsPerPerson": 6.5,
+        "prepNote": "Turmeric, cumin, coriander, garam masala"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 4,
+        "prepNote": "Table salt"
+      }
+    ]
+  },
+  {
+    "id": "dal-tadka",
+    "name": "Dal Tadka",
+    "category": "Dal & Lentils",
+    "servingGrams": 180,
+    "cookedYieldPer100Kg": 22,
+    "ingredients": [
+      {
+        "name": "Yellow Toor Dal (Arhar)",
+        "category": "Lentils",
+        "gramsPerPerson": 45,
+        "prepNote": "Pigeon pea split dal"
+      },
+      {
+        "name": "Yellow Moong Dal",
+        "category": "Lentils",
+        "gramsPerPerson": 10,
+        "prepNote": "Split moong dal for texture"
+      },
+      {
+        "name": "Finely Chopped Red Onion",
+        "category": "Vegetable",
+        "gramsPerPerson": 20,
+        "prepNote": "For masala base"
+      },
+      {
+        "name": "Fresh Red Tomatoes",
+        "category": "Vegetable",
+        "gramsPerPerson": 25,
+        "prepNote": "Ripe diced tomatoes"
+      },
+      {
+        "name": "Pure Desi Ghee",
+        "category": "Fat",
+        "gramsPerPerson": 12,
+        "prepNote": "For double aromatic tadka"
+      },
+      {
+        "name": "Fresh Garlic & Ginger",
+        "category": "Aromatics",
+        "gramsPerPerson": 8,
+        "prepNote": "Finely slivered garlic cloves"
+      },
+      {
+        "name": "Green Chillies & Dry Red Chilli",
+        "category": "Aromatics",
+        "gramsPerPerson": 4,
+        "prepNote": "Whole red chillies for tadka"
+      },
+      {
+        "name": "Cumin Seeds & Mustard",
+        "category": "Spices",
+        "gramsPerPerson": 2.5,
+        "prepNote": "Whole jeera and sarson"
+      },
+      {
+        "name": "Turmeric & Red Chilli Powder",
+        "category": "Spices",
+        "gramsPerPerson": 2.5,
+        "prepNote": "Color and heat"
+      },
+      {
+        "name": "Fresh Coriander Leaves",
+        "category": "Herbs",
+        "gramsPerPerson": 3,
+        "prepNote": "Fresh garnish"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 3.5,
+        "prepNote": "Salt"
+      }
+    ]
+  },
+  {
+    "id": "dal-makhani",
+    "name": "Dal Makhani",
+    "category": "Dal & Lentils",
+    "servingGrams": 200,
+    "cookedYieldPer100Kg": 26,
+    "ingredients": [
+      {
+        "name": "Whole Black Urad Dal (Sabut Urad)",
+        "category": "Lentils",
+        "gramsPerPerson": 48,
+        "prepNote": "Overnight soaked black gram"
+      },
+      {
+        "name": "Red Kidney Beans (Rajma)",
+        "category": "Lentils",
+        "gramsPerPerson": 12,
+        "prepNote": "Soaked red kidney beans"
+      },
+      {
+        "name": "Fresh Tomato Puree",
+        "category": "Vegetable",
+        "gramsPerPerson": 45,
+        "prepNote": "Smooth ripe tomato puree"
+      },
+      {
+        "name": "Salted Butter (Makhan)",
+        "category": "Dairy",
+        "gramsPerPerson": 18,
+        "prepNote": "Fresh white butter / Amul butter"
+      },
+      {
+        "name": "Fresh Heavy Cream",
+        "category": "Dairy",
+        "gramsPerPerson": 15,
+        "prepNote": "Rich dairy cream for silkiness"
+      },
+      {
+        "name": "Ginger-Garlic Paste",
+        "category": "Aromatics",
+        "gramsPerPerson": 10,
+        "prepNote": "Slow-cooked paste"
+      },
+      {
+        "name": "Kashmiri Red Chilli Powder",
+        "category": "Spices",
+        "gramsPerPerson": 3,
+        "prepNote": "Vibrant mild red color"
+      },
+      {
+        "name": "Garam Masala & Kasuri Methi",
+        "category": "Spices",
+        "gramsPerPerson": 2.5,
+        "prepNote": "Roasted dried fenugreek leaves"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 3.5,
+        "prepNote": "Salt"
+      }
+    ]
+  },
+  {
+    "id": "dal-fry",
+    "name": "Dal Fry",
+    "category": "Dal & Lentils",
+    "servingGrams": 180,
+    "cookedYieldPer100Kg": 22,
+    "ingredients": [
+      {
+        "name": "Yellow Toor Dal",
+        "category": "Lentils",
+        "gramsPerPerson": 48,
+        "prepNote": "Split pigeon pea"
+      },
+      {
+        "name": "Finely Chopped Onion",
+        "category": "Vegetable",
+        "gramsPerPerson": 22,
+        "prepNote": "Sauteed brown"
+      },
+      {
+        "name": "Chopped Tomatoes",
+        "category": "Vegetable",
+        "gramsPerPerson": 25,
+        "prepNote": "Cooked into masala"
+      },
+      {
+        "name": "Refined Oil & Ghee",
+        "category": "Fat",
+        "gramsPerPerson": 12,
+        "prepNote": "Cooking fat"
+      },
+      {
+        "name": "Ginger-Garlic Paste",
+        "category": "Aromatics",
+        "gramsPerPerson": 8,
+        "prepNote": "Aromatic paste"
+      },
+      {
+        "name": "Cumin Seeds & Mustard",
+        "category": "Spices",
+        "gramsPerPerson": 2.5,
+        "prepNote": "Whole spices"
+      },
+      {
+        "name": "Spices (Turmeric, Coriander, Chilli)",
+        "category": "Spices",
+        "gramsPerPerson": 3,
+        "prepNote": "Ground masala"
+      },
+      {
+        "name": "Fresh Coriander Leaves",
+        "category": "Herbs",
+        "gramsPerPerson": 3,
+        "prepNote": "Chopped garnish"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 3.5,
+        "prepNote": "Salt"
+      }
+    ]
+  },
+  {
+    "id": "chana-dal-fry",
+    "name": "Chana Dal Fry",
+    "category": "Dal & Lentils",
+    "servingGrams": 190,
+    "cookedYieldPer100Kg": 24,
+    "ingredients": [
+      {
+        "name": "Bengal Gram Dal (Chana Dal)",
+        "category": "Lentils",
+        "gramsPerPerson": 52,
+        "prepNote": "Split chickpea lentils"
+      },
+      {
+        "name": "Chopped Onion",
+        "category": "Vegetable",
+        "gramsPerPerson": 20,
+        "prepNote": "Sauteed onion"
+      },
+      {
+        "name": "Fresh Tomato",
+        "category": "Vegetable",
+        "gramsPerPerson": 25,
+        "prepNote": "Diced tomato"
+      },
+      {
+        "name": "Cooking Oil / Ghee",
+        "category": "Fat",
+        "gramsPerPerson": 12,
+        "prepNote": "Refined oil"
+      },
+      {
+        "name": "Ginger-Garlic-Chilli Paste",
+        "category": "Aromatics",
+        "gramsPerPerson": 8,
+        "prepNote": "Fresh paste"
+      },
+      {
+        "name": "Cumin & Bay Leaf",
+        "category": "Spices",
+        "gramsPerPerson": 2.5,
+        "prepNote": "Tadka spices"
+      },
+      {
+        "name": "Turmeric, Garam Masala",
+        "category": "Spices",
+        "gramsPerPerson": 3,
+        "prepNote": "Spice powders"
+      },
+      {
+        "name": "Fresh Coriander",
+        "category": "Herbs",
+        "gramsPerPerson": 3,
+        "prepNote": "Garnish"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 3.5,
+        "prepNote": "Salt"
+      }
+    ]
+  },
+  {
+    "id": "toor-dal-sambar",
+    "name": "Toor Dal Sambar",
+    "category": "Dal & Lentils",
+    "servingGrams": 190,
+    "cookedYieldPer100Kg": 24,
+    "ingredients": [
+      {
+        "name": "Toor Dal (Arhar Dal)",
+        "category": "Lentils",
+        "gramsPerPerson": 42,
+        "prepNote": "Pressure cooked soft dal"
+      },
+      {
+        "name": "Mixed Sambar Veggies (Drumstick/Pumpkin/Carrot)",
+        "category": "Vegetable",
+        "gramsPerPerson": 45,
+        "prepNote": "Fresh diced vegetables"
+      },
+      {
+        "name": "Shallots (Small Onions)",
+        "category": "Vegetable",
+        "gramsPerPerson": 20,
+        "prepNote": "Peeled sambar onions"
+      },
+      {
+        "name": "Ripe Tomatoes",
+        "category": "Vegetable",
+        "gramsPerPerson": 20,
+        "prepNote": "Chopped tomatoes"
+      },
+      {
+        "name": "Tamarind Paste / Pulp",
+        "category": "Condiment",
+        "gramsPerPerson": 8,
+        "prepNote": "Tangy extract"
+      },
+      {
+        "name": "Sesame Oil / Refined Oil",
+        "category": "Fat",
+        "gramsPerPerson": 10,
+        "prepNote": "For tempering"
+      },
+      {
+        "name": "Sambar Powder",
+        "category": "Spices",
+        "gramsPerPerson": 6,
+        "prepNote": "Fresh roasted sambar podi"
+      },
+      {
+        "name": "Mustard Seeds & Curry Leaves",
+        "category": "Herbs/Tempering",
+        "gramsPerPerson": 2.5,
+        "prepNote": "Tadka essentials"
+      },
+      {
+        "name": "Asafoetida (Hing)",
+        "category": "Spices",
+        "gramsPerPerson": 0.5,
+        "prepNote": "Fragrant hing"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 4,
+        "prepNote": "Salt"
+      }
+    ]
+  },
+  {
+    "id": "mysore-rasam",
+    "name": "Mysore Rasam",
+    "category": "Dal & Lentils",
+    "servingGrams": 160,
+    "cookedYieldPer100Kg": 18,
+    "ingredients": [
+      {
+        "name": "Toor Dal Water (Cooked Dal Stock)",
+        "category": "Lentils",
+        "gramsPerPerson": 18,
+        "prepNote": "Thin cooked toor dal stock"
+      },
+      {
+        "name": "Ripe Tomatoes",
+        "category": "Vegetable",
+        "gramsPerPerson": 45,
+        "prepNote": "Juicy pureed tomatoes"
+      },
+      {
+        "name": "Tamarind Pulp",
+        "category": "Condiment",
+        "gramsPerPerson": 7,
+        "prepNote": "Sour tamarind concentrate"
+      },
+      {
+        "name": "Mysore Rasam Powder (Lentil, Coriander, Pepper, Cumin)",
+        "category": "Spices",
+        "gramsPerPerson": 5,
+        "prepNote": "Freshly roasted spice powder"
+      },
+      {
+        "name": "Pure Desi Ghee",
+        "category": "Fat",
+        "gramsPerPerson": 6,
+        "prepNote": "For tadka"
+      },
+      {
+        "name": "Fresh Garlic & Curry Leaves",
+        "category": "Aromatics",
+        "gramsPerPerson": 4,
+        "prepNote": "Crushed garlic cloves"
+      },
+      {
+        "name": "Mustard Seeds & Dry Red Chilli",
+        "category": "Spices",
+        "gramsPerPerson": 1.5,
+        "prepNote": "Whole tadka"
+      },
+      {
+        "name": "Fresh Coriander Leaves",
+        "category": "Herbs",
+        "gramsPerPerson": 4,
+        "prepNote": "Generous chopped greens"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 3,
+        "prepNote": "Salt"
+      }
+    ]
+  },
+  {
+    "id": "moong-dal-tadka",
+    "name": "Moong Dal Tadka",
+    "category": "Dal & Lentils",
+    "servingGrams": 175,
+    "cookedYieldPer100Kg": 20,
+    "ingredients": [
+      {
+        "name": "Yellow Split Moong Dal",
+        "category": "Lentils",
+        "gramsPerPerson": 48,
+        "prepNote": "Light yellow moong dal"
+      },
+      {
+        "name": "Chopped Tomato",
+        "category": "Vegetable",
+        "gramsPerPerson": 22,
+        "prepNote": "Fresh diced tomatoes"
+      },
+      {
+        "name": "Pure Desi Ghee",
+        "category": "Fat",
+        "gramsPerPerson": 10,
+        "prepNote": "Desi ghee"
+      },
+      {
+        "name": "Cumin Seeds & Green Chillies",
+        "category": "Aromatics",
+        "gramsPerPerson": 4,
+        "prepNote": "Slit chillies and jeera"
+      },
+      {
+        "name": "Turmeric & Hing",
+        "category": "Spices",
+        "gramsPerPerson": 1.5,
+        "prepNote": "Mild seasoning"
+      },
+      {
+        "name": "Fresh Coriander",
+        "category": "Herbs",
+        "gramsPerPerson": 3,
+        "prepNote": "Chopped leaves"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 3.5,
+        "prepNote": "Salt"
+      }
+    ]
+  },
+  {
+    "id": "panchmel-dal-rajasthani-panchratna-",
+    "name": "Panchmel Dal (Rajasthani Panchratna)",
+    "category": "Dal & Lentils",
+    "servingGrams": 190,
+    "cookedYieldPer100Kg": 23,
+    "ingredients": [
+      {
+        "name": "Mixed 5 Dals (Toor, Moong, Chana, Urad, Masoor)",
+        "category": "Lentils",
+        "gramsPerPerson": 50,
+        "prepNote": "Equal blend of five lentils"
+      },
+      {
+        "name": "Chopped Onions & Tomatoes",
+        "category": "Vegetable",
+        "gramsPerPerson": 35,
+        "prepNote": "Masala base"
+      },
+      {
+        "name": "Pure Desi Ghee",
+        "category": "Fat",
+        "gramsPerPerson": 14,
+        "prepNote": "Traditional Rajasthani ghee"
+      },
+      {
+        "name": "Ginger-Garlic-Chilli Paste",
+        "category": "Aromatics",
+        "gramsPerPerson": 8,
+        "prepNote": "Spicy paste"
+      },
+      {
+        "name": "Cumin, Cloves, Cardamom",
+        "category": "Spices",
+        "gramsPerPerson": 3,
+        "prepNote": "Whole spices"
+      },
+      {
+        "name": "Dry Mango Powder (Amchur)",
+        "category": "Spices",
+        "gramsPerPerson": 2,
+        "prepNote": "Tangy flavor"
+      },
+      {
+        "name": "Turmeric & Red Chilli Powder",
+        "category": "Spices",
+        "gramsPerPerson": 3,
+        "prepNote": "Spice powders"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 3.5,
+        "prepNote": "Salt"
+      }
+    ]
+  },
+  {
+    "id": "maa-chole-ki-dal-langarwali-dal-",
+    "name": "Maa Chole ki Dal (Langarwali Dal)",
+    "category": "Dal & Lentils",
+    "servingGrams": 195,
+    "cookedYieldPer100Kg": 24,
+    "ingredients": [
+      {
+        "name": "Split Black Urad (Urad Dal Chilka)",
+        "category": "Lentils",
+        "gramsPerPerson": 35,
+        "prepNote": "Lentils with husk"
+      },
+      {
+        "name": "Bengal Gram Dal (Chana Dal)",
+        "category": "Lentils",
+        "gramsPerPerson": 20,
+        "prepNote": "Chana dal"
+      },
+      {
+        "name": "Finely Chopped Onions",
+        "category": "Vegetable",
+        "gramsPerPerson": 20,
+        "prepNote": "Sauteed onion"
+      },
+      {
+        "name": "Fresh Chopped Tomatoes",
+        "category": "Vegetable",
+        "gramsPerPerson": 25,
+        "prepNote": "Fresh tomatoes"
+      },
+      {
+        "name": "Desi Ghee",
+        "category": "Fat",
+        "gramsPerPerson": 12,
+        "prepNote": "Desi ghee"
+      },
+      {
+        "name": "Fresh Ginger (Thin Juliennes)",
+        "category": "Aromatics",
+        "gramsPerPerson": 6,
+        "prepNote": "Pounded ginger"
+      },
+      {
+        "name": "Garlic & Green Chillies",
+        "category": "Aromatics",
+        "gramsPerPerson": 6,
+        "prepNote": "Crushed garlic"
+      },
+      {
+        "name": "Turmeric, Garam Masala",
+        "category": "Spices",
+        "gramsPerPerson": 3,
+        "prepNote": "Spices"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 3.5,
+        "prepNote": "Salt"
+      }
+    ]
+  },
+  {
+    "id": "gujarati-khatti-meethi-dal",
+    "name": "Gujarati Khatti Meethi Dal",
+    "category": "Dal & Lentils",
+    "servingGrams": 180,
+    "cookedYieldPer100Kg": 22,
+    "ingredients": [
+      {
+        "name": "Toor Dal",
+        "category": "Lentils",
+        "gramsPerPerson": 45,
+        "prepNote": "Cooked smooth toor dal"
+      },
+      {
+        "name": "Fresh Tomato Cubes",
+        "category": "Vegetable",
+        "gramsPerPerson": 20,
+        "prepNote": "Chopped tomato"
+      },
+      {
+        "name": "Jaggery (Gor)",
+        "category": "Sweetener",
+        "gramsPerPerson": 8,
+        "prepNote": "Natural organic jaggery"
+      },
+      {
+        "name": "Kokum / Lemon Juice",
+        "category": "Condiment",
+        "gramsPerPerson": 4,
+        "prepNote": "Sour balance"
+      },
+      {
+        "name": "Raw Peanuts",
+        "category": "Legumes",
+        "gramsPerPerson": 5,
+        "prepNote": "Boiled peanuts"
+      },
+      {
+        "name": "Peanut Oil / Ghee",
+        "category": "Fat",
+        "gramsPerPerson": 10,
+        "prepNote": "Oil for tempering"
+      },
+      {
+        "name": "Mustard, Cumin, Cinnamon, Clove",
+        "category": "Spices",
+        "gramsPerPerson": 2.5,
+        "prepNote": "Sweet aromatic spices"
+      },
+      {
+        "name": "Curry Leaves & Ginger-Chilli Paste",
+        "category": "Aromatics",
+        "gramsPerPerson": 4,
+        "prepNote": "Fresh flavor"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 3.5,
+        "prepNote": "Salt"
+      }
+    ]
+  },
+  {
+    "id": "andhra-pappu-tomato-pappu-",
+    "name": "Andhra Pappu (Tomato Pappu)",
+    "category": "Dal & Lentils",
+    "servingGrams": 185,
+    "cookedYieldPer100Kg": 22,
+    "ingredients": [
+      {
+        "name": "Toor Dal",
+        "category": "Lentils",
+        "gramsPerPerson": 48,
+        "prepNote": "Pigeon pea dal"
+      },
+      {
+        "name": "Country Ripe Tomatoes",
+        "category": "Vegetable",
+        "gramsPerPerson": 40,
+        "prepNote": "Tangy tomatoes"
+      },
+      {
+        "name": "Green Chillies & Garlic",
+        "category": "Aromatics",
+        "gramsPerPerson": 8,
+        "prepNote": "Crushed spicy chillies and garlic"
+      },
+      {
+        "name": "Refined Oil",
+        "category": "Fat",
+        "gramsPerPerson": 10,
+        "prepNote": "Tempering oil"
+      },
+      {
+        "name": "Mustard Seeds & Cumin",
+        "category": "Spices",
+        "gramsPerPerson": 2.5,
+        "prepNote": "Tadka spices"
+      },
+      {
+        "name": "Curry Leaves & Dried Red Chillies",
+        "category": "Herbs/Spices",
+        "gramsPerPerson": 3,
+        "prepNote": "Crispy tadka"
+      },
+      {
+        "name": "Turmeric & Hing",
+        "category": "Spices",
+        "gramsPerPerson": 1.5,
+        "prepNote": "Aromatics"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 3.5,
+        "prepNote": "Salt"
+      }
+    ]
+  },
+  {
+    "id": "urad-dal-tadka-dhuli-urad-",
+    "name": "Urad Dal Tadka (Dhuli Urad)",
+    "category": "Dal & Lentils",
+    "servingGrams": 180,
+    "cookedYieldPer100Kg": 22,
+    "ingredients": [
+      {
+        "name": "White Urad Dal (Split Washed)",
+        "category": "Lentils",
+        "gramsPerPerson": 48,
+        "prepNote": "White skinless urad dal"
+      },
+      {
+        "name": "Pure Desi Ghee",
+        "category": "Fat",
+        "gramsPerPerson": 12,
+        "prepNote": "Desi ghee"
+      },
+      {
+        "name": "Cumin Seeds & Hing",
+        "category": "Spices",
+        "gramsPerPerson": 2.5,
+        "prepNote": "Digestive tadka"
+      },
+      {
+        "name": "Fresh Ginger Juliennes",
+        "category": "Aromatics",
+        "gramsPerPerson": 6,
+        "prepNote": "Crispy ginger matchsticks"
+      },
+      {
+        "name": "Green Chillies",
+        "category": "Aromatics",
+        "gramsPerPerson": 3,
+        "prepNote": "Slit chillies"
+      },
+      {
+        "name": "Red Chilli Powder & Coriander",
+        "category": "Spices",
+        "gramsPerPerson": 3,
+        "prepNote": "Seasoning"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 3.5,
+        "prepNote": "Salt"
+      }
+    ]
+  },
+  {
+    "id": "rajma-masala-punjabi-style-",
+    "name": "Rajma Masala (Punjabi Style)",
+    "category": "Dal & Lentils",
+    "servingGrams": 210,
+    "cookedYieldPer100Kg": 26,
+    "ingredients": [
+      {
+        "name": "Chitra / Kashmiri Red Kidney Beans (Rajma)",
+        "category": "Legumes",
+        "gramsPerPerson": 55,
+        "prepNote": "Soaked overnight raw rajma"
+      },
+      {
+        "name": "Finely Chopped Red Onions",
+        "category": "Vegetable",
+        "gramsPerPerson": 30,
+        "prepNote": "Slow-browned onions"
+      },
+      {
+        "name": "Fresh Tomato Puree",
+        "category": "Vegetable",
+        "gramsPerPerson": 40,
+        "prepNote": "Smooth tomato gravy"
+      },
+      {
+        "name": "Refined Cooking Oil / Ghee",
+        "category": "Fat",
+        "gramsPerPerson": 14,
+        "prepNote": "Cooking medium"
+      },
+      {
+        "name": "Ginger-Garlic Paste",
+        "category": "Aromatics",
+        "gramsPerPerson": 10,
+        "prepNote": "Fresh paste"
+      },
+      {
+        "name": "Rajma Masala & Garam Masala",
+        "category": "Spices",
+        "gramsPerPerson": 5,
+        "prepNote": "Coriander, amchur, cumin, clove"
+      },
+      {
+        "name": "Turmeric & Degi Mirch Powder",
+        "category": "Spices",
+        "gramsPerPerson": 3,
+        "prepNote": "Vibrant red gravy"
+      },
+      {
+        "name": "Fresh Coriander Leaves",
+        "category": "Herbs",
+        "gramsPerPerson": 3,
+        "prepNote": "Chopped garnish"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 4,
+        "prepNote": "Salt"
+      }
+    ]
+  },
+  {
+    "id": "pindi-chole-amritsari-chana-",
+    "name": "Pindi Chole (Amritsari Chana)",
+    "category": "Dal & Lentils",
+    "servingGrams": 210,
+    "cookedYieldPer100Kg": 26,
+    "ingredients": [
+      {
+        "name": "White Kabuli Chickpeas (Chole)",
+        "category": "Legumes",
+        "gramsPerPerson": 55,
+        "prepNote": "Soaked raw chickpeas"
+      },
+      {
+        "name": "Black Tea Bag / Amla Infusion",
+        "category": "Condiment",
+        "gramsPerPerson": 2,
+        "prepNote": "For authentic dark color"
+      },
+      {
+        "name": "Finely Chopped Onion",
+        "category": "Vegetable",
+        "gramsPerPerson": 28,
+        "prepNote": "Caramelized onion"
+      },
+      {
+        "name": "Fresh Tomato Puree",
+        "category": "Vegetable",
+        "gramsPerPerson": 32,
+        "prepNote": "Cooked puree"
+      },
+      {
+        "name": "Refined Cooking Oil & Ghee",
+        "category": "Fat",
+        "gramsPerPerson": 14,
+        "prepNote": "Cooking fat"
+      },
+      {
+        "name": "Ginger-Garlic Paste",
+        "category": "Aromatics",
+        "gramsPerPerson": 10,
+        "prepNote": "Fresh paste"
+      },
+      {
+        "name": "Chole Masala & Anardana (Pomegranate Seed)",
+        "category": "Spices",
+        "gramsPerPerson": 6,
+        "prepNote": "Tangy earthy dark spice mix"
+      },
+      {
+        "name": "Slit Green Chillies & Ginger Juliennes",
+        "category": "Aromatics",
+        "gramsPerPerson": 5,
+        "prepNote": "Garnish"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 4,
+        "prepNote": "Salt"
+      }
+    ]
+  },
+  {
+    "id": "kala-chana-curry-black-chickpea-",
+    "name": "Kala Chana Curry (Black Chickpea)",
+    "category": "Dal & Lentils",
+    "servingGrams": 195,
+    "cookedYieldPer100Kg": 24,
+    "ingredients": [
+      {
+        "name": "Desi Black Chickpeas (Kala Chana)",
+        "category": "Legumes",
+        "gramsPerPerson": 52,
+        "prepNote": "Soaked black chana"
+      },
+      {
+        "name": "Chopped Red Onion",
+        "category": "Vegetable",
+        "gramsPerPerson": 25,
+        "prepNote": "Browned onion"
+      },
+      {
+        "name": "Fresh Tomatoes",
+        "category": "Vegetable",
+        "gramsPerPerson": 30,
+        "prepNote": "Pureed tomatoes"
+      },
+      {
+        "name": "Cooking Oil",
+        "category": "Fat",
+        "gramsPerPerson": 12,
+        "prepNote": "Mustard or refined oil"
+      },
+      {
+        "name": "Ginger-Garlic Paste",
+        "category": "Aromatics",
+        "gramsPerPerson": 8,
+        "prepNote": "Pounded aromatics"
+      },
+      {
+        "name": "Coriander, Cumin, Garam Masala",
+        "category": "Spices",
+        "gramsPerPerson": 5,
+        "prepNote": "Warm spices"
+      },
+      {
+        "name": "Turmeric & Red Chilli Powder",
+        "category": "Spices",
+        "gramsPerPerson": 2.5,
+        "prepNote": "Color and heat"
+      },
+      {
+        "name": "Fresh Coriander Leaves",
+        "category": "Herbs",
+        "gramsPerPerson": 3,
+        "prepNote": "Garnish"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 3.5,
+        "prepNote": "Salt"
+      }
+    ]
+  },
+  {
+    "id": "paneer-butter-masala",
+    "name": "Paneer Butter Masala",
+    "category": "Vegetarian Curry",
+    "servingGrams": 220,
+    "cookedYieldPer100Kg": 28,
+    "ingredients": [
+      {
+        "name": "Fresh Malai Paneer Cubes",
+        "category": "Dairy",
+        "gramsPerPerson": 80,
+        "prepNote": "Soft fresh cottage cheese"
+      },
+      {
+        "name": "Ripe Red Tomato Puree",
+        "category": "Vegetable",
+        "gramsPerPerson": 65,
+        "prepNote": "Smooth strained tomato sauce"
+      },
+      {
+        "name": "Sliced Red Onion (Blanched Paste)",
+        "category": "Vegetable",
+        "gramsPerPerson": 25,
+        "prepNote": "Boiled white onion puree"
+      },
+      {
+        "name": "Salted Dairy Butter",
+        "category": "Dairy",
+        "gramsPerPerson": 16,
+        "prepNote": "Rich table butter"
+      },
+      {
+        "name": "Fresh Dairy Cream",
+        "category": "Dairy",
+        "gramsPerPerson": 12,
+        "prepNote": "Fresh cooking cream"
+      },
+      {
+        "name": "Cashew Nut Paste (Kaju)",
+        "category": "Nuts",
+        "gramsPerPerson": 10,
+        "prepNote": "Soaked ground cashew nut cream"
+      },
+      {
+        "name": "Ginger-Garlic Paste",
+        "category": "Aromatics",
+        "gramsPerPerson": 8,
+        "prepNote": "Cooked aromatic paste"
+      },
+      {
+        "name": "Kashmiri Red Chilli Powder",
+        "category": "Spices",
+        "gramsPerPerson": 3,
+        "prepNote": "Mild red color"
+      },
+      {
+        "name": "Kasuri Methi & Garam Masala",
+        "category": "Spices",
+        "gramsPerPerson": 2.5,
+        "prepNote": "Crushed fragrant fenugreek leaves"
+      },
+      {
+        "name": "Sugar & Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 4,
+        "prepNote": "Subtle sweet balance and salt"
+      }
+    ]
+  },
+  {
+    "id": "palak-paneer",
+    "name": "Palak Paneer",
+    "category": "Vegetarian Curry",
+    "servingGrams": 210,
+    "cookedYieldPer100Kg": 26,
+    "ingredients": [
+      {
+        "name": "Fresh Green Spinach (Palak)",
+        "category": "Vegetable",
+        "gramsPerPerson": 120,
+        "prepNote": "Cleaned blanched spinach leaves"
+      },
+      {
+        "name": "Fresh Paneer Cubes",
+        "category": "Dairy",
+        "gramsPerPerson": 80,
+        "prepNote": "Soft paneer cubes"
+      },
+      {
+        "name": "Finely Chopped Red Onion",
+        "category": "Vegetable",
+        "gramsPerPerson": 22,
+        "prepNote": "Sauteed onion"
+      },
+      {
+        "name": "Fresh Tomatoes",
+        "category": "Vegetable",
+        "gramsPerPerson": 20,
+        "prepNote": "Chopped tomatoes"
+      },
+      {
+        "name": "Pure Desi Ghee & Oil",
+        "category": "Fat",
+        "gramsPerPerson": 12,
+        "prepNote": "Ghee and oil"
+      },
+      {
+        "name": "Fresh Garlic Cloves",
+        "category": "Aromatics",
+        "gramsPerPerson": 8,
+        "prepNote": "Finely minced fresh garlic"
+      },
+      {
+        "name": "Ginger & Green Chillies",
+        "category": "Aromatics",
+        "gramsPerPerson": 6,
+        "prepNote": "Crushed ginger and chillies"
+      },
+      {
+        "name": "Fresh Cream",
+        "category": "Dairy",
+        "gramsPerPerson": 8,
+        "prepNote": "Cream for garnish and softness"
+      },
+      {
+        "name": "Garam Masala & Cumin",
+        "category": "Spices",
+        "gramsPerPerson": 2.5,
+        "prepNote": "Aromatic spices"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 3.5,
+        "prepNote": "Salt"
+      }
+    ]
+  },
+  {
+    "id": "kadai-paneer",
+    "name": "Kadai Paneer",
+    "category": "Vegetarian Curry",
+    "servingGrams": 215,
+    "cookedYieldPer100Kg": 27,
+    "ingredients": [
+      {
+        "name": "Fresh Paneer Cubes",
+        "category": "Dairy",
+        "gramsPerPerson": 80,
+        "prepNote": "Paneer cubes"
+      },
+      {
+        "name": "Green Bell Peppers (Capsicum)",
+        "category": "Vegetable",
+        "gramsPerPerson": 35,
+        "prepNote": "Diced green capsicum"
+      },
+      {
+        "name": "Red Onion Cubes & Chopped",
+        "category": "Vegetable",
+        "gramsPerPerson": 35,
+        "prepNote": "Diced crunchy onions and gravy onion"
+      },
+      {
+        "name": "Fresh Ripe Tomatoes",
+        "category": "Vegetable",
+        "gramsPerPerson": 50,
+        "prepNote": "Pureed ripe tomatoes"
+      },
+      {
+        "name": "Refined Cooking Oil",
+        "category": "Fat",
+        "gramsPerPerson": 14,
+        "prepNote": "Vegetable oil"
+      },
+      {
+        "name": "Kadai Masala (Coriander, Red Chilli, Fennel)",
+        "category": "Spices",
+        "gramsPerPerson": 5,
+        "prepNote": "Freshly roasted crushed spices"
+      },
+      {
+        "name": "Ginger-Garlic Paste",
+        "category": "Aromatics",
+        "gramsPerPerson": 8,
+        "prepNote": "Fresh paste"
+      },
+      {
+        "name": "Kasuri Methi & Garam Masala",
+        "category": "Spices",
+        "gramsPerPerson": 2,
+        "prepNote": "Finishing herbs"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 3.5,
+        "prepNote": "Salt"
+      }
+    ]
+  },
+  {
+    "id": "shahi-paneer",
+    "name": "Shahi Paneer",
+    "category": "Vegetarian Curry",
+    "servingGrams": 220,
+    "cookedYieldPer100Kg": 28,
+    "ingredients": [
+      {
+        "name": "Fresh Paneer Cubes",
+        "category": "Dairy",
+        "gramsPerPerson": 80,
+        "prepNote": "Soft paneer cubes"
+      },
+      {
+        "name": "Boiled White Onion Paste",
+        "category": "Vegetable",
+        "gramsPerPerson": 30,
+        "prepNote": "Sweet onion base"
+      },
+      {
+        "name": "Cashew Nut & Almond Paste",
+        "category": "Nuts",
+        "gramsPerPerson": 15,
+        "prepNote": "Rich nutty gravy base"
+      },
+      {
+        "name": "Fresh Curd / Dahi",
+        "category": "Dairy",
+        "gramsPerPerson": 18,
+        "prepNote": "Whisked yogurt"
+      },
+      {
+        "name": "Fresh Dairy Cream",
+        "category": "Dairy",
+        "gramsPerPerson": 12,
+        "prepNote": "Thick cream"
+      },
+      {
+        "name": "Pure Desi Ghee",
+        "category": "Fat",
+        "gramsPerPerson": 14,
+        "prepNote": "Aromatic cow ghee"
+      },
+      {
+        "name": "Ginger-Garlic Paste",
+        "category": "Aromatics",
+        "gramsPerPerson": 8,
+        "prepNote": "Mild paste"
+      },
+      {
+        "name": "Cardamom & Mace Powder (Elaichi-Javitri)",
+        "category": "Spices",
+        "gramsPerPerson": 2,
+        "prepNote": "Royal Mughlai aroma"
+      },
+      {
+        "name": "Saffron Threads & Sugar",
+        "category": "Seasoning",
+        "gramsPerPerson": 2,
+        "prepNote": "Aroma and sweetness"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 3.5,
+        "prepNote": "Salt"
+      }
+    ]
+  },
+  {
+    "id": "matar-paneer",
+    "name": "Matar Paneer",
+    "category": "Vegetarian Curry",
+    "servingGrams": 210,
+    "cookedYieldPer100Kg": 26,
+    "ingredients": [
+      {
+        "name": "Fresh Paneer Cubes",
+        "category": "Dairy",
+        "gramsPerPerson": 65,
+        "prepNote": "Lightly pan-fried paneer"
+      },
+      {
+        "name": "Green Peas (Fresh/Frozen)",
+        "category": "Vegetable",
+        "gramsPerPerson": 45,
+        "prepNote": "Sweet green peas"
+      },
+      {
+        "name": "Finely Chopped Onions",
+        "category": "Vegetable",
+        "gramsPerPerson": 25,
+        "prepNote": "Sauteed onion"
+      },
+      {
+        "name": "Fresh Tomato Puree",
+        "category": "Vegetable",
+        "gramsPerPerson": 40,
+        "prepNote": "Rich tomato base"
+      },
+      {
+        "name": "Refined Cooking Oil",
+        "category": "Fat",
+        "gramsPerPerson": 12,
+        "prepNote": "Vegetable oil"
+      },
+      {
+        "name": "Ginger-Garlic Paste",
+        "category": "Aromatics",
+        "gramsPerPerson": 8,
+        "prepNote": "Fresh paste"
+      },
+      {
+        "name": "Coriander, Cumin, Turmeric Powder",
+        "category": "Spices",
+        "gramsPerPerson": 4,
+        "prepNote": "Basic ground spices"
+      },
+      {
+        "name": "Garam Masala & Kasuri Methi",
+        "category": "Spices",
+        "gramsPerPerson": 2,
+        "prepNote": "Finishing spices"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 3.5,
+        "prepNote": "Salt"
+      }
+    ]
+  },
+  {
+    "id": "aloo-gobi-masala",
+    "name": "Aloo Gobi Masala",
+    "category": "Vegetarian Curry",
+    "servingGrams": 200,
+    "cookedYieldPer100Kg": 24,
+    "ingredients": [
+      {
+        "name": "Fresh Cauliflower (Gobi Florets)",
+        "category": "Vegetable",
+        "gramsPerPerson": 80,
+        "prepNote": "Cut fresh cauliflower florets"
+      },
+      {
+        "name": "Potatoes (Aloo Cubes)",
+        "category": "Vegetable",
+        "gramsPerPerson": 60,
+        "prepNote": "Peeled diced potatoes"
+      },
+      {
+        "name": "Chopped Red Onion",
+        "category": "Vegetable",
+        "gramsPerPerson": 20,
+        "prepNote": "Sauteed onion"
+      },
+      {
+        "name": "Fresh Diced Tomatoes",
+        "category": "Vegetable",
+        "gramsPerPerson": 25,
+        "prepNote": "Chopped tomatoes"
+      },
+      {
+        "name": "Mustard Oil / Refined Oil",
+        "category": "Fat",
+        "gramsPerPerson": 14,
+        "prepNote": "Pungent or refined oil"
+      },
+      {
+        "name": "Ginger Juliennes & Green Chillies",
+        "category": "Aromatics",
+        "gramsPerPerson": 6,
+        "prepNote": "Fresh ginger matchsticks"
+      },
+      {
+        "name": "Cumin Seeds (Jeera)",
+        "category": "Spices",
+        "gramsPerPerson": 2,
+        "prepNote": "Whole jeera"
+      },
+      {
+        "name": "Turmeric, Coriander, Chilli Powder",
+        "category": "Spices",
+        "gramsPerPerson": 4,
+        "prepNote": "Dry spice powders"
+      },
+      {
+        "name": "Garam Masala & Amchur",
+        "category": "Spices",
+        "gramsPerPerson": 2,
+        "prepNote": "Tangy finishing spice"
+      },
+      {
+        "name": "Fresh Coriander Leaves",
+        "category": "Herbs",
+        "gramsPerPerson": 3,
+        "prepNote": "Garnish"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 3.5,
+        "prepNote": "Salt"
+      }
+    ]
+  },
+  {
+    "id": "aloo-matar-curry",
+    "name": "Aloo Matar Curry",
+    "category": "Vegetarian Curry",
+    "servingGrams": 195,
+    "cookedYieldPer100Kg": 24,
+    "ingredients": [
+      {
+        "name": "Potatoes (Aloo)",
+        "category": "Vegetable",
+        "gramsPerPerson": 70,
+        "prepNote": "Boiled cubed potatoes"
+      },
+      {
+        "name": "Green Peas (Matar)",
+        "category": "Vegetable",
+        "gramsPerPerson": 45,
+        "prepNote": "Tender peas"
+      },
+      {
+        "name": "Chopped Onions",
+        "category": "Vegetable",
+        "gramsPerPerson": 20,
+        "prepNote": "Sauteed onions"
+      },
+      {
+        "name": "Fresh Tomato Puree",
+        "category": "Vegetable",
+        "gramsPerPerson": 30,
+        "prepNote": "Tangy tomato gravy"
+      },
+      {
+        "name": "Cooking Oil",
+        "category": "Fat",
+        "gramsPerPerson": 12,
+        "prepNote": "Refined oil"
+      },
+      {
+        "name": "Ginger-Garlic Paste",
+        "category": "Aromatics",
+        "gramsPerPerson": 6,
+        "prepNote": "Aromatic paste"
+      },
+      {
+        "name": "Turmeric, Cumin, Coriander Powder",
+        "category": "Spices",
+        "gramsPerPerson": 4,
+        "prepNote": "Spices"
+      },
+      {
+        "name": "Fresh Coriander",
+        "category": "Herbs",
+        "gramsPerPerson": 3,
+        "prepNote": "Garnish"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 3.5,
+        "prepNote": "Salt"
+      }
+    ]
+  },
+  {
+    "id": "dum-aloo-kashmiri-style-",
+    "name": "Dum Aloo (Kashmiri Style)",
+    "category": "Vegetarian Curry",
+    "servingGrams": 210,
+    "cookedYieldPer100Kg": 26,
+    "ingredients": [
+      {
+        "name": "Baby Potatoes (Pricked & Fried)",
+        "category": "Vegetable",
+        "gramsPerPerson": 110,
+        "prepNote": "Whole baby potatoes deep fried"
+      },
+      {
+        "name": "Fresh Whisked Curd / Dahi",
+        "category": "Dairy",
+        "gramsPerPerson": 40,
+        "prepNote": "Rich yogurt sauce"
+      },
+      {
+        "name": "Mustard Oil",
+        "category": "Fat",
+        "gramsPerPerson": 16,
+        "prepNote": "Smoking hot mustard oil"
+      },
+      {
+        "name": "Kashmiri Red Chilli Powder (Degi Mirch)",
+        "category": "Spices",
+        "gramsPerPerson": 6,
+        "prepNote": "Vibrant red color without extreme heat"
+      },
+      {
+        "name": "Fennel Seed Powder (Saunf)",
+        "category": "Spices",
+        "gramsPerPerson": 4,
+        "prepNote": "Kashmiri aromatic staple"
+      },
+      {
+        "name": "Dry Ginger Powder (Sonth)",
+        "category": "Spices",
+        "gramsPerPerson": 3,
+        "prepNote": "Warm ginger powder"
+      },
+      {
+        "name": "Whole Spices (Cloves, Cardamom, Hing)",
+        "category": "Spices",
+        "gramsPerPerson": 2.5,
+        "prepNote": "Aromatics"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 3.5,
+        "prepNote": "Salt"
+      }
+    ]
+  },
+  {
+    "id": "baingan-bharta",
+    "name": "Baingan Bharta",
+    "category": "Vegetarian Curry",
+    "servingGrams": 190,
+    "cookedYieldPer100Kg": 22,
+    "ingredients": [
+      {
+        "name": "Large Bharta Eggplants (Brinjal)",
+        "category": "Vegetable",
+        "gramsPerPerson": 140,
+        "prepNote": "Charcoal roasted mashed brinjal"
+      },
+      {
+        "name": "Finely Chopped Red Onion",
+        "category": "Vegetable",
+        "gramsPerPerson": 35,
+        "prepNote": "Sauteed onion"
+      },
+      {
+        "name": "Fresh Ripe Tomatoes",
+        "category": "Vegetable",
+        "gramsPerPerson": 35,
+        "prepNote": "Diced tomatoes"
+      },
+      {
+        "name": "Green Peas (Optional)",
+        "category": "Vegetable",
+        "gramsPerPerson": 15,
+        "prepNote": "Sweet peas"
+      },
+      {
+        "name": "Mustard Oil / Desi Ghee",
+        "category": "Fat",
+        "gramsPerPerson": 14,
+        "prepNote": "For smoky flavor"
+      },
+      {
+        "name": "Fresh Garlic & Green Chillies",
+        "category": "Aromatics",
+        "gramsPerPerson": 8,
+        "prepNote": "Crushed garlic and chillies"
+      },
+      {
+        "name": "Coriander & Red Chilli Powder",
+        "category": "Spices",
+        "gramsPerPerson": 3.5,
+        "prepNote": "Ground spices"
+      },
+      {
+        "name": "Fresh Coriander Leaves",
+        "category": "Herbs",
+        "gramsPerPerson": 4,
+        "prepNote": "Generous garnish"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 3.5,
+        "prepNote": "Salt"
+      }
+    ]
+  },
+  {
+    "id": "bhindi-masala-okra-",
+    "name": "Bhindi Masala (Okra)",
+    "category": "Vegetarian Curry",
+    "servingGrams": 185,
+    "cookedYieldPer100Kg": 21,
+    "ingredients": [
+      {
+        "name": "Fresh Okra / Ladyfinger (Bhindi)",
+        "category": "Vegetable",
+        "gramsPerPerson": 110,
+        "prepNote": "Washed dried cut okra pieces"
+      },
+      {
+        "name": "Sliced Red Onions",
+        "category": "Vegetable",
+        "gramsPerPerson": 35,
+        "prepNote": "Crispy sauteed onions"
+      },
+      {
+        "name": "Chopped Tomatoes",
+        "category": "Vegetable",
+        "gramsPerPerson": 20,
+        "prepNote": "Diced tomatoes"
+      },
+      {
+        "name": "Refined Cooking Oil",
+        "category": "Fat",
+        "gramsPerPerson": 15,
+        "prepNote": "Ample oil to avoid sliminess"
+      },
+      {
+        "name": "Ginger & Green Chillies",
+        "category": "Aromatics",
+        "gramsPerPerson": 5,
+        "prepNote": "Minced aromatics"
+      },
+      {
+        "name": "Amchur (Dry Mango Powder)",
+        "category": "Spices",
+        "gramsPerPerson": 2.5,
+        "prepNote": "Essential sourness for okra"
+      },
+      {
+        "name": "Coriander, Cumin, Turmeric Powder",
+        "category": "Spices",
+        "gramsPerPerson": 4,
+        "prepNote": "Spices"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 3.5,
+        "prepNote": "Salt"
+      }
+    ]
+  },
+  {
+    "id": "mixed-vegetable-korma",
+    "name": "Mixed Vegetable Korma",
+    "category": "Vegetarian Curry",
+    "servingGrams": 210,
+    "cookedYieldPer100Kg": 26,
+    "ingredients": [
+      {
+        "name": "Mixed Veggies (Carrot, Beans, Potato, Cauliflower)",
+        "category": "Vegetable",
+        "gramsPerPerson": 80,
+        "prepNote": "Diced fresh vegetables"
+      },
+      {
+        "name": "Fresh Coconut Paste",
+        "category": "Coconut",
+        "gramsPerPerson": 20,
+        "prepNote": "Fresh grated coconut paste"
+      },
+      {
+        "name": "Poppy Seeds & Cashew Paste",
+        "category": "Nuts/Seeds",
+        "gramsPerPerson": 10,
+        "prepNote": "Creamy korma binder"
+      },
+      {
+        "name": "Chopped Onion",
+        "category": "Vegetable",
+        "gramsPerPerson": 25,
+        "prepNote": "Sauteed onion"
+      },
+      {
+        "name": "Fresh Tomato",
+        "category": "Vegetable",
+        "gramsPerPerson": 20,
+        "prepNote": "Chopped tomato"
+      },
+      {
+        "name": "Refined Oil / Ghee",
+        "category": "Fat",
+        "gramsPerPerson": 12,
+        "prepNote": "Cooking medium"
+      },
+      {
+        "name": "Ginger-Garlic-Fennel Paste",
+        "category": "Aromatics",
+        "gramsPerPerson": 8,
+        "prepNote": "South Indian aromatic paste"
+      },
+      {
+        "name": "Curry Leaves & Whole Spices",
+        "category": "Herbs/Spices",
+        "gramsPerPerson": 3,
+        "prepNote": "Fragrant spices"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 3.5,
+        "prepNote": "Salt"
+      }
+    ]
+  },
+  {
+    "id": "vegetable-jalfrezi",
+    "name": "Vegetable Jalfrezi",
+    "category": "Vegetarian Curry",
+    "servingGrams": 205,
+    "cookedYieldPer100Kg": 25,
+    "ingredients": [
+      {
+        "name": "Mixed Batons (Capsicum, Carrot, Babycorn, Beans)",
+        "category": "Vegetable",
+        "gramsPerPerson": 85,
+        "prepNote": "Stir-fried crisp vegetable batons"
+      },
+      {
+        "name": "Fresh Paneer Strips",
+        "category": "Dairy",
+        "gramsPerPerson": 25,
+        "prepNote": "Paneer fingers"
+      },
+      {
+        "name": "Sliced Red Onions",
+        "category": "Vegetable",
+        "gramsPerPerson": 25,
+        "prepNote": "Sauteed onion petals"
+      },
+      {
+        "name": "Tomato Puree & Vinegar",
+        "category": "Vegetable/Condiment",
+        "gramsPerPerson": 35,
+        "prepNote": "Tangy sweet spicy sauce"
+      },
+      {
+        "name": "Refined Oil",
+        "category": "Fat",
+        "gramsPerPerson": 14,
+        "prepNote": "Stir-fry oil"
+      },
+      {
+        "name": "Ginger Juliennes & Slit Chillies",
+        "category": "Aromatics",
+        "gramsPerPerson": 6,
+        "prepNote": "Crisp aromatics"
+      },
+      {
+        "name": "Cumin, Coriander, Garam Masala",
+        "category": "Spices",
+        "gramsPerPerson": 4,
+        "prepNote": "Dry spices"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 3.5,
+        "prepNote": "Salt"
+      }
+    ]
+  },
+  {
+    "id": "malai-kofta",
+    "name": "Malai Kofta",
+    "category": "Vegetarian Curry",
+    "servingGrams": 230,
+    "cookedYieldPer100Kg": 28,
+    "ingredients": [
+      {
+        "name": "Fresh Paneer (Grated for Kofta)",
+        "category": "Dairy",
+        "gramsPerPerson": 40,
+        "prepNote": "Soft paneer base"
+      },
+      {
+        "name": "Boiled Potatoes (Mashed for Kofta)",
+        "category": "Vegetable",
+        "gramsPerPerson": 35,
+        "prepNote": "Potato binder"
+      },
+      {
+        "name": "Cornflour & Raisins",
+        "category": "Starch/Dry Fruits",
+        "gramsPerPerson": 10,
+        "prepNote": "Binder and sweet center"
+      },
+      {
+        "name": "Cashew Nut Puree",
+        "category": "Nuts",
+        "gramsPerPerson": 18,
+        "prepNote": "Rich velvet gravy base"
+      },
+      {
+        "name": "Fresh Tomato Puree",
+        "category": "Vegetable",
+        "gramsPerPerson": 30,
+        "prepNote": "Mild tomato puree"
+      },
+      {
+        "name": "Fresh Heavy Cream & Butter",
+        "category": "Dairy",
+        "gramsPerPerson": 18,
+        "prepNote": "Butter and cream"
+      },
+      {
+        "name": "Refined Oil (Frying & Cooking)",
+        "category": "Fat",
+        "gramsPerPerson": 20,
+        "prepNote": "For deep frying kofta and gravy"
+      },
+      {
+        "name": "Ginger-Garlic Paste",
+        "category": "Aromatics",
+        "gramsPerPerson": 6,
+        "prepNote": "Mild aromatic paste"
+      },
+      {
+        "name": "Shahi Spices (Cardamom, Mace)",
+        "category": "Spices",
+        "gramsPerPerson": 2.5,
+        "prepNote": "Sweet Mughlai spices"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 3.5,
+        "prepNote": "Salt"
+      }
+    ]
+  },
+  {
+    "id": "navratan-korma",
+    "name": "Navratan Korma",
+    "category": "Vegetarian Curry",
+    "servingGrams": 225,
+    "cookedYieldPer100Kg": 28,
+    "ingredients": [
+      {
+        "name": "Assorted 9 Jewels (Veggies, Paneer, Dry Fruits, Pineapple)",
+        "category": "Mixed",
+        "gramsPerPerson": 95,
+        "prepNote": "9 precious ingredients blend"
+      },
+      {
+        "name": "Cashew-Poppy Seed Paste",
+        "category": "Nuts/Seeds",
+        "gramsPerPerson": 18,
+        "prepNote": "Creamy white gravy"
+      },
+      {
+        "name": "Fresh Cream & Milk",
+        "category": "Dairy",
+        "gramsPerPerson": 20,
+        "prepNote": "Rich dairy base"
+      },
+      {
+        "name": "Desi Ghee & Oil",
+        "category": "Fat",
+        "gramsPerPerson": 14,
+        "prepNote": "Aromatic fat"
+      },
+      {
+        "name": "Boiled Onion Puree",
+        "category": "Vegetable",
+        "gramsPerPerson": 20,
+        "prepNote": "Sweet white gravy base"
+      },
+      {
+        "name": "Ginger-Green Chilli Paste",
+        "category": "Aromatics",
+        "gramsPerPerson": 6,
+        "prepNote": "Mild seasoning"
+      },
+      {
+        "name": "White Pepper & Green Cardamom",
+        "category": "Spices",
+        "gramsPerPerson": 2,
+        "prepNote": "Fragrant spices"
+      },
+      {
+        "name": "Sugar & Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 3,
+        "prepNote": "Subtle sweetness and salt"
+      }
+    ]
+  },
+  {
+    "id": "lauki-chana-dal-bottle-gourd-",
+    "name": "Lauki Chana Dal (Bottle Gourd)",
+    "category": "Vegetarian Curry",
+    "servingGrams": 180,
+    "cookedYieldPer100Kg": 22,
+    "ingredients": [
+      {
+        "name": "Fresh Bottle Gourd (Lauki / Doodhi Cubes)",
+        "category": "Vegetable",
+        "gramsPerPerson": 80,
+        "prepNote": "Tender peeled bottle gourd"
+      },
+      {
+        "name": "Bengal Gram Dal (Chana Dal)",
+        "category": "Lentils",
+        "gramsPerPerson": 35,
+        "prepNote": "Soaked chana dal"
+      },
+      {
+        "name": "Chopped Tomato",
+        "category": "Vegetable",
+        "gramsPerPerson": 25,
+        "prepNote": "Fresh diced tomato"
+      },
+      {
+        "name": "Refined Cooking Oil / Ghee",
+        "category": "Fat",
+        "gramsPerPerson": 10,
+        "prepNote": "Tempering fat"
+      },
+      {
+        "name": "Cumin Seeds & Hing",
+        "category": "Spices",
+        "gramsPerPerson": 2,
+        "prepNote": "Whole jeera and hing"
+      },
+      {
+        "name": "Ginger & Green Chillies",
+        "category": "Aromatics",
+        "gramsPerPerson": 5,
+        "prepNote": "Crushed paste"
+      },
+      {
+        "name": "Turmeric, Coriander, Garam Masala",
+        "category": "Spices",
+        "gramsPerPerson": 3.5,
+        "prepNote": "Home style spices"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 3.5,
+        "prepNote": "Salt"
+      }
+    ]
+  },
+  {
+    "id": "tindora-masala-kundru-",
+    "name": "Tindora Masala (Kundru)",
+    "category": "Vegetarian Curry",
+    "servingGrams": 175,
+    "cookedYieldPer100Kg": 20,
+    "ingredients": [
+      {
+        "name": "Fresh Ivy Gourd (Tindora / Kundru Slit)",
+        "category": "Vegetable",
+        "gramsPerPerson": 110,
+        "prepNote": "Vertically slit ivy gourd"
+      },
+      {
+        "name": "Crushed Roasted Peanuts",
+        "category": "Legumes",
+        "gramsPerPerson": 15,
+        "prepNote": "Coarse peanut powder"
+      },
+      {
+        "name": "Refined Oil",
+        "category": "Fat",
+        "gramsPerPerson": 14,
+        "prepNote": "Stir-fry oil"
+      },
+      {
+        "name": "Mustard Seeds & Cumin",
+        "category": "Spices",
+        "gramsPerPerson": 2,
+        "prepNote": "Tempering seeds"
+      },
+      {
+        "name": "Turmeric, Red Chilli, Coriander Powder",
+        "category": "Spices",
+        "gramsPerPerson": 4,
+        "prepNote": "Dry spice mix"
+      },
+      {
+        "name": "Amchur & Jaggery Pinch",
+        "category": "Seasoning",
+        "gramsPerPerson": 3,
+        "prepNote": "Sweet sour seasoning"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 3.5,
+        "prepNote": "Salt"
+      }
+    ]
+  },
+  {
+    "id": "mushroom-matar-masala",
+    "name": "Mushroom Matar Masala",
+    "category": "Vegetarian Curry",
+    "servingGrams": 205,
+    "cookedYieldPer100Kg": 25,
+    "ingredients": [
+      {
+        "name": "Fresh Button Mushrooms (Quartered)",
+        "category": "Vegetable",
+        "gramsPerPerson": 75,
+        "prepNote": "Cleaned fresh mushrooms"
+      },
+      {
+        "name": "Green Peas (Matar)",
+        "category": "Vegetable",
+        "gramsPerPerson": 40,
+        "prepNote": "Sweet tender peas"
+      },
+      {
+        "name": "Chopped Red Onion",
+        "category": "Vegetable",
+        "gramsPerPerson": 25,
+        "prepNote": "Sauteed onion"
+      },
+      {
+        "name": "Fresh Tomato Puree",
+        "category": "Vegetable",
+        "gramsPerPerson": 35,
+        "prepNote": "Rich tomato sauce"
+      },
+      {
+        "name": "Refined Cooking Oil",
+        "category": "Fat",
+        "gramsPerPerson": 12,
+        "prepNote": "Vegetable oil"
+      },
+      {
+        "name": "Ginger-Garlic Paste",
+        "category": "Aromatics",
+        "gramsPerPerson": 8,
+        "prepNote": "Fresh paste"
+      },
+      {
+        "name": "Coriander, Cumin, Garam Masala",
+        "category": "Spices",
+        "gramsPerPerson": 4.5,
+        "prepNote": "Rich curry spices"
+      },
+      {
+        "name": "Kasuri Methi & Cream",
+        "category": "Dairy/Herbs",
+        "gramsPerPerson": 6,
+        "prepNote": "Finishing richness"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 3.5,
+        "prepNote": "Salt"
+      }
+    ]
+  },
+  {
+    "id": "methi-matar-malai",
+    "name": "Methi Matar Malai",
+    "category": "Vegetarian Curry",
+    "servingGrams": 215,
+    "cookedYieldPer100Kg": 26,
+    "ingredients": [
+      {
+        "name": "Fresh Fenugreek Leaves (Methi)",
+        "category": "Vegetable",
+        "gramsPerPerson": 50,
+        "prepNote": "Chopped fresh methi leaves"
+      },
+      {
+        "name": "Sweet Green Peas (Matar)",
+        "category": "Vegetable",
+        "gramsPerPerson": 50,
+        "prepNote": "Boiled tender green peas"
+      },
+      {
+        "name": "Fresh Heavy Cream (Malai)",
+        "category": "Dairy",
+        "gramsPerPerson": 25,
+        "prepNote": "Rich fresh dairy cream"
+      },
+      {
+        "name": "Cashew Nut Paste",
+        "category": "Nuts",
+        "gramsPerPerson": 15,
+        "prepNote": "Soaked cashew cream"
+      },
+      {
+        "name": "Boiled Onion Puree",
+        "category": "Vegetable",
+        "gramsPerPerson": 20,
+        "prepNote": "White onion base"
+      },
+      {
+        "name": "Pure Desi Ghee",
+        "category": "Fat",
+        "gramsPerPerson": 12,
+        "prepNote": "Cow ghee"
+      },
+      {
+        "name": "Ginger-Green Chilli Paste",
+        "category": "Aromatics",
+        "gramsPerPerson": 6,
+        "prepNote": "Fresh paste"
+      },
+      {
+        "name": "Garam Masala & Cardamom",
+        "category": "Spices",
+        "gramsPerPerson": 2,
+        "prepNote": "Aromatics"
+      },
+      {
+        "name": "Sugar & Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 3.5,
+        "prepNote": "Balance bitterness of methi"
+      }
+    ]
+  },
+  {
+    "id": "gobi-manchurian-gravy",
+    "name": "Gobi Manchurian Gravy",
+    "category": "Vegetarian Curry",
+    "servingGrams": 200,
+    "cookedYieldPer100Kg": 24,
+    "ingredients": [
+      {
+        "name": "Cauliflower Florets (Crispy Coated)",
+        "category": "Vegetable",
+        "gramsPerPerson": 85,
+        "prepNote": "Cornflour-battered fried gobi"
+      },
+      {
+        "name": "Cornflour (Slurry & Batter)",
+        "category": "Starch",
+        "gramsPerPerson": 18,
+        "prepNote": "Gravy thickener and coating"
+      },
+      {
+        "name": "Finely Chopped Garlic & Ginger",
+        "category": "Aromatics",
+        "gramsPerPerson": 10,
+        "prepNote": "Generous Chinese aromatics"
+      },
+      {
+        "name": "Spring Onion Whites & Greens",
+        "category": "Vegetable",
+        "gramsPerPerson": 15,
+        "prepNote": "Scallions"
+      },
+      {
+        "name": "Dark Soy Sauce & Chilli Sauce",
+        "category": "Sauces",
+        "gramsPerPerson": 12,
+        "prepNote": "Indo-Chinese condiment blend"
+      },
+      {
+        "name": "Refined Oil (Frying & Gravy)",
+        "category": "Fat",
+        "gramsPerPerson": 18,
+        "prepNote": "Vegetable oil"
+      },
+      {
+        "name": "Tomato Ketchup & Vinegar",
+        "category": "Sauces",
+        "gramsPerPerson": 8,
+        "prepNote": "Tangy balance"
+      },
+      {
+        "name": "Black Pepper & Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 3,
+        "prepNote": "Crushed black pepper and salt"
+      }
+    ]
+  },
+  {
+    "id": "chana-masala-dhaba-style-",
+    "name": "Chana Masala (Dhaba Style)",
+    "category": "Vegetarian Curry",
+    "servingGrams": 210,
+    "cookedYieldPer100Kg": 25,
+    "ingredients": [
+      {
+        "name": "White Chickpeas (Kabuli Chana)",
+        "category": "Legumes",
+        "gramsPerPerson": 55,
+        "prepNote": "Soaked tender chickpeas"
+      },
+      {
+        "name": "Finely Chopped Red Onion",
+        "category": "Vegetable",
+        "gramsPerPerson": 28,
+        "prepNote": "Sauteed onion"
+      },
+      {
+        "name": "Fresh Chopped Tomatoes",
+        "category": "Vegetable",
+        "gramsPerPerson": 35,
+        "prepNote": "Juicy tomatoes"
+      },
+      {
+        "name": "Refined Oil",
+        "category": "Fat",
+        "gramsPerPerson": 14,
+        "prepNote": "Vegetable oil"
+      },
+      {
+        "name": "Ginger-Garlic Paste",
+        "category": "Aromatics",
+        "gramsPerPerson": 8,
+        "prepNote": "Fresh paste"
+      },
+      {
+        "name": "Chana Masala Spices & Amchur",
+        "category": "Spices",
+        "gramsPerPerson": 5.5,
+        "prepNote": "Pungent tangy spice blend"
+      },
+      {
+        "name": "Coriander, Cumin, Turmeric",
+        "category": "Spices",
+        "gramsPerPerson": 4,
+        "prepNote": "Ground spices"
+      },
+      {
+        "name": "Fresh Coriander Leaves",
+        "category": "Herbs",
+        "gramsPerPerson": 3,
+        "prepNote": "Garnish"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 3.5,
+        "prepNote": "Salt"
+      }
+    ]
+  },
+  {
+    "id": "butter-chicken-murgh-makhani-",
+    "name": "Butter Chicken (Murgh Makhani)",
+    "category": "Non-Veg Curry",
+    "servingGrams": 230,
+    "cookedYieldPer100Kg": 29,
+    "ingredients": [
+      {
+        "name": "Boneless Chicken Thighs (Tandoori Roasted)",
+        "category": "Poultry",
+        "gramsPerPerson": 125,
+        "prepNote": "Marinated roasted chicken pieces"
+      },
+      {
+        "name": "Ripe Tomato Puree",
+        "category": "Vegetable",
+        "gramsPerPerson": 70,
+        "prepNote": "Silky strained tomato reduction"
+      },
+      {
+        "name": "Salted Table Butter (Amul)",
+        "category": "Dairy",
+        "gramsPerPerson": 18,
+        "prepNote": "Wholesome butter"
+      },
+      {
+        "name": "Fresh Heavy Cream",
+        "category": "Dairy",
+        "gramsPerPerson": 15,
+        "prepNote": "Silky cooking cream"
+      },
+      {
+        "name": "Cashew Nut Paste",
+        "category": "Nuts",
+        "gramsPerPerson": 10,
+        "prepNote": "Cashew cream binder"
+      },
+      {
+        "name": "Ginger-Garlic Paste",
+        "category": "Aromatics",
+        "gramsPerPerson": 10,
+        "prepNote": "Cooked aromatic paste"
+      },
+      {
+        "name": "Kashmiri Red Chilli Powder",
+        "category": "Spices",
+        "gramsPerPerson": 3.5,
+        "prepNote": "Vibrant natural red color"
+      },
+      {
+        "name": "Kasuri Methi & Garam Masala",
+        "category": "Spices",
+        "gramsPerPerson": 2.5,
+        "prepNote": "Toasted fenugreek and garam masala"
+      },
+      {
+        "name": "Sugar / Honey & Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 3.5,
+        "prepNote": "Subtle sweet balance and salt"
+      }
+    ]
+  },
+  {
+    "id": "chicken-tikka-masala",
+    "name": "Chicken Tikka Masala",
+    "category": "Non-Veg Curry",
+    "servingGrams": 225,
+    "cookedYieldPer100Kg": 28,
+    "ingredients": [
+      {
+        "name": "Boneless Chicken Breast/Thigh Cubes",
+        "category": "Poultry",
+        "gramsPerPerson": 120,
+        "prepNote": "Yogurt-marinated grilled tikka"
+      },
+      {
+        "name": "Chopped Onions & Bell Peppers",
+        "category": "Vegetable",
+        "gramsPerPerson": 35,
+        "prepNote": "Diced capsicum and sauteed onion"
+      },
+      {
+        "name": "Fresh Tomato Puree",
+        "category": "Vegetable",
+        "gramsPerPerson": 50,
+        "prepNote": "Rich tomato base"
+      },
+      {
+        "name": "Refined Oil & Butter",
+        "category": "Fat",
+        "gramsPerPerson": 15,
+        "prepNote": "Cooking medium"
+      },
+      {
+        "name": "Fresh Curd / Dahi",
+        "category": "Dairy",
+        "gramsPerPerson": 15,
+        "prepNote": "For tikka marinade"
+      },
+      {
+        "name": "Ginger-Garlic Paste",
+        "category": "Aromatics",
+        "gramsPerPerson": 10,
+        "prepNote": "Fresh paste"
+      },
+      {
+        "name": "Tikka Masala Spice Blend",
+        "category": "Spices",
+        "gramsPerPerson": 5,
+        "prepNote": "Warm coriander, cumin, paprika"
+      },
+      {
+        "name": "Fresh Cream",
+        "category": "Dairy",
+        "gramsPerPerson": 10,
+        "prepNote": "Finishing cream"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 4,
+        "prepNote": "Salt"
+      }
+    ]
+  },
+  {
+    "id": "chettinad-chicken-curry",
+    "name": "Chettinad Chicken Curry",
+    "category": "Non-Veg Curry",
+    "servingGrams": 225,
+    "cookedYieldPer100Kg": 28,
+    "ingredients": [
+      {
+        "name": "Bone-in Chicken",
+        "category": "Poultry",
+        "gramsPerPerson": 125,
+        "prepNote": "Curry cut fresh chicken"
+      },
+      {
+        "name": "Shallots (Small Sambar Onions)",
+        "category": "Vegetable",
+        "gramsPerPerson": 35,
+        "prepNote": "Peeled country shallots"
+      },
+      {
+        "name": "Country Ripe Tomatoes",
+        "category": "Vegetable",
+        "gramsPerPerson": 25,
+        "prepNote": "Chopped tomatoes"
+      },
+      {
+        "name": "Fresh Grated Coconut",
+        "category": "Coconut",
+        "gramsPerPerson": 18,
+        "prepNote": "Roasted ground coconut paste"
+      },
+      {
+        "name": "Cold Pressed Gingelly / Sesame Oil",
+        "category": "Fat",
+        "gramsPerPerson": 16,
+        "prepNote": "Traditional sesame oil"
+      },
+      {
+        "name": "Ginger-Garlic Paste",
+        "category": "Aromatics",
+        "gramsPerPerson": 10,
+        "prepNote": "Fresh paste"
+      },
+      {
+        "name": "Roasted Chettinad Spice Blend (Kalpasi, Star Anise, Pepper)",
+        "category": "Spices",
+        "gramsPerPerson": 8,
+        "prepNote": "Stone flower, fennel, black pepper"
+      },
+      {
+        "name": "Curry Leaves",
+        "category": "Herbs",
+        "gramsPerPerson": 4,
+        "prepNote": "Generous fresh curry leaves"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 4,
+        "prepNote": "Sea salt"
+      }
+    ]
+  },
+  {
+    "id": "andhra-chicken-curry-kodi-kura-",
+    "name": "Andhra Chicken Curry (Kodi Kura)",
+    "category": "Non-Veg Curry",
+    "servingGrams": 220,
+    "cookedYieldPer100Kg": 27,
+    "ingredients": [
+      {
+        "name": "Bone-in Chicken",
+        "category": "Poultry",
+        "gramsPerPerson": 125,
+        "prepNote": "Fresh cut chicken pieces"
+      },
+      {
+        "name": "Sliced Red Onions",
+        "category": "Vegetable",
+        "gramsPerPerson": 35,
+        "prepNote": "Browned onions"
+      },
+      {
+        "name": "Fresh Ripe Tomatoes",
+        "category": "Vegetable",
+        "gramsPerPerson": 25,
+        "prepNote": "Chopped tomatoes"
+      },
+      {
+        "name": "Refined Cooking Oil",
+        "category": "Fat",
+        "gramsPerPerson": 16,
+        "prepNote": "Sunflower or groundnut oil"
+      },
+      {
+        "name": "Fresh Ginger-Garlic Paste",
+        "category": "Aromatics",
+        "gramsPerPerson": 12,
+        "prepNote": "Aromatic paste"
+      },
+      {
+        "name": "Poppy Seeds & Cashew Paste",
+        "category": "Nuts/Seeds",
+        "gramsPerPerson": 8,
+        "prepNote": "Thickening paste"
+      },
+      {
+        "name": "Guntur Spicy Red Chilli Powder",
+        "category": "Spices",
+        "gramsPerPerson": 6,
+        "prepNote": "Authentic Andhra red chilli"
+      },
+      {
+        "name": "Coriander, Cumin, Garam Masala",
+        "category": "Spices",
+        "gramsPerPerson": 5,
+        "prepNote": "Pounded spices"
+      },
+      {
+        "name": "Curry Leaves & Green Chillies",
+        "category": "Aromatics",
+        "gramsPerPerson": 5,
+        "prepNote": "Fresh slit chillies and leaves"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 4,
+        "prepNote": "Salt"
+      }
+    ]
+  },
+  {
+    "id": "chicken-korma-shahi-murgh-",
+    "name": "Chicken Korma (Shahi Murgh)",
+    "category": "Non-Veg Curry",
+    "servingGrams": 230,
+    "cookedYieldPer100Kg": 29,
+    "ingredients": [
+      {
+        "name": "Bone-in Chicken",
+        "category": "Poultry",
+        "gramsPerPerson": 125,
+        "prepNote": "Tender chicken pieces"
+      },
+      {
+        "name": "Caramelized Onion Paste (Birista)",
+        "category": "Vegetable",
+        "gramsPerPerson": 35,
+        "prepNote": "Fried golden onion paste"
+      },
+      {
+        "name": "Fresh Whisked Curd / Dahi",
+        "category": "Dairy",
+        "gramsPerPerson": 25,
+        "prepNote": "Thick dahi base"
+      },
+      {
+        "name": "Cashew-Almond Paste",
+        "category": "Nuts",
+        "gramsPerPerson": 12,
+        "prepNote": "Nutty korma paste"
+      },
+      {
+        "name": "Pure Desi Ghee & Oil",
+        "category": "Fat",
+        "gramsPerPerson": 16,
+        "prepNote": "Ghee and oil"
+      },
+      {
+        "name": "Ginger-Garlic Paste",
+        "category": "Aromatics",
+        "gramsPerPerson": 10,
+        "prepNote": "Pounded paste"
+      },
+      {
+        "name": "Korma Spices (Nutmeg, Mace, Cardamom)",
+        "category": "Spices",
+        "gramsPerPerson": 3,
+        "prepNote": "Aromatic sweet Mughlai spices"
+      },
+      {
+        "name": "Kewra / Rose Water Drop",
+        "category": "Aromatics",
+        "gramsPerPerson": 1,
+        "prepNote": "Floral essence"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 4,
+        "prepNote": "Salt"
+      }
+    ]
+  },
+  {
+    "id": "kadai-chicken",
+    "name": "Kadai Chicken",
+    "category": "Non-Veg Curry",
+    "servingGrams": 220,
+    "cookedYieldPer100Kg": 27,
+    "ingredients": [
+      {
+        "name": "Bone-in Chicken",
+        "category": "Poultry",
+        "gramsPerPerson": 125,
+        "prepNote": "Chicken curry cut"
+      },
+      {
+        "name": "Green Capsicum & Onion Chunks",
+        "category": "Vegetable",
+        "gramsPerPerson": 35,
+        "prepNote": "Diced crunchy peppers and onions"
+      },
+      {
+        "name": "Fresh Ripe Tomatoes",
+        "category": "Vegetable",
+        "gramsPerPerson": 45,
+        "prepNote": "Chopped juicy tomatoes"
+      },
+      {
+        "name": "Refined Oil",
+        "category": "Fat",
+        "gramsPerPerson": 15,
+        "prepNote": "Cooking medium"
+      },
+      {
+        "name": "Fresh Kadai Masala (Coriander & Chilli)",
+        "category": "Spices",
+        "gramsPerPerson": 5.5,
+        "prepNote": "Coarsely crushed roasted spices"
+      },
+      {
+        "name": "Ginger-Garlic Paste",
+        "category": "Aromatics",
+        "gramsPerPerson": 10,
+        "prepNote": "Fresh paste"
+      },
+      {
+        "name": "Kasuri Methi",
+        "category": "Herbs",
+        "gramsPerPerson": 2,
+        "prepNote": "Crushed leaves"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 4,
+        "prepNote": "Salt"
+      }
+    ]
+  },
+  {
+    "id": "mangalorean-chicken-sukka-kori-sukka-",
+    "name": "Mangalorean Chicken Sukka (Kori Sukka)",
+    "category": "Non-Veg Curry",
+    "servingGrams": 215,
+    "cookedYieldPer100Kg": 26,
+    "ingredients": [
+      {
+        "name": "Bone-in Chicken",
+        "category": "Poultry",
+        "gramsPerPerson": 125,
+        "prepNote": "Chicken pieces"
+      },
+      {
+        "name": "Fresh Grated Coconut (Roasted)",
+        "category": "Coconut",
+        "gramsPerPerson": 30,
+        "prepNote": "Dry roasted golden coconut flakes"
+      },
+      {
+        "name": "Sliced Red Onions",
+        "category": "Vegetable",
+        "gramsPerPerson": 35,
+        "prepNote": "Sauteed onion"
+      },
+      {
+        "name": "Coconut Oil / Ghee",
+        "category": "Fat",
+        "gramsPerPerson": 15,
+        "prepNote": "Pure coconut oil"
+      },
+      {
+        "name": "Tamarind Paste",
+        "category": "Condiment",
+        "gramsPerPerson": 5,
+        "prepNote": "Tangy balance"
+      },
+      {
+        "name": "Ginger-Garlic Paste",
+        "category": "Aromatics",
+        "gramsPerPerson": 10,
+        "prepNote": "Pounded paste"
+      },
+      {
+        "name": "Kundapur Sukka Masala (Byadagi Chilli, Coriander, Cumin)",
+        "category": "Spices",
+        "gramsPerPerson": 7,
+        "prepNote": "Dry roasted aromatic blend"
+      },
+      {
+        "name": "Curry Leaves",
+        "category": "Herbs",
+        "gramsPerPerson": 4,
+        "prepNote": "Fresh curry leaves"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 4,
+        "prepNote": "Salt"
+      }
+    ]
+  },
+  {
+    "id": "mutton-rogan-josh",
+    "name": "Mutton Rogan Josh",
+    "category": "Non-Veg Curry",
+    "servingGrams": 230,
+    "cookedYieldPer100Kg": 28,
+    "ingredients": [
+      {
+        "name": "Bone-in Tender Goat Mutton",
+        "category": "Meat",
+        "gramsPerPerson": 125,
+        "prepNote": "Goat meat pieces with marrow bones"
+      },
+      {
+        "name": "Fresh Whisked Curd / Dahi",
+        "category": "Dairy",
+        "gramsPerPerson": 35,
+        "prepNote": "Yogurt gravy base"
+      },
+      {
+        "name": "Pure Mustard Oil",
+        "category": "Fat",
+        "gramsPerPerson": 18,
+        "prepNote": "Smoked mustard oil"
+      },
+      {
+        "name": "Ratan Jot / Kashmiri Degi Mirch",
+        "category": "Spices",
+        "gramsPerPerson": 6,
+        "prepNote": "Authentic red bark or chilli extract"
+      },
+      {
+        "name": "Fennel Seed Powder (Saunf)",
+        "category": "Spices",
+        "gramsPerPerson": 4.5,
+        "prepNote": "Kashmiri ground fennel"
+      },
+      {
+        "name": "Dry Ginger Powder (Sonth)",
+        "category": "Spices",
+        "gramsPerPerson": 3.5,
+        "prepNote": "Warm dry ginger"
+      },
+      {
+        "name": "Whole Spices (Black Cardamom, Cinnamon, Cloves, Hing)",
+        "category": "Spices",
+        "gramsPerPerson": 3,
+        "prepNote": "Whole aromatics"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 4.5,
+        "prepNote": "Salt"
+      }
+    ]
+  },
+  {
+    "id": "homestyle-mutton-curry",
+    "name": "Homestyle Mutton Curry",
+    "category": "Non-Veg Curry",
+    "servingGrams": 225,
+    "cookedYieldPer100Kg": 27,
+    "ingredients": [
+      {
+        "name": "Bone-in Goat Mutton",
+        "category": "Meat",
+        "gramsPerPerson": 125,
+        "prepNote": "Curry cut mutton"
+      },
+      {
+        "name": "Finely Sliced Red Onions",
+        "category": "Vegetable",
+        "gramsPerPerson": 45,
+        "prepNote": "Browned onions"
+      },
+      {
+        "name": "Fresh Ripe Tomatoes",
+        "category": "Vegetable",
+        "gramsPerPerson": 35,
+        "prepNote": "Chopped tomatoes"
+      },
+      {
+        "name": "Mustard Oil / Refined Oil",
+        "category": "Fat",
+        "gramsPerPerson": 18,
+        "prepNote": "Pungent or refined oil"
+      },
+      {
+        "name": "Ginger-Garlic Paste",
+        "category": "Aromatics",
+        "gramsPerPerson": 12,
+        "prepNote": "Coarsely ground paste"
+      },
+      {
+        "name": "Garam Masala, Meat Masala",
+        "category": "Spices",
+        "gramsPerPerson": 6,
+        "prepNote": "Robust spice powders"
+      },
+      {
+        "name": "Turmeric & Red Chilli Powder",
+        "category": "Spices",
+        "gramsPerPerson": 4,
+        "prepNote": "Color and heat"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 4.5,
+        "prepNote": "Salt"
+      }
+    ]
+  },
+  {
+    "id": "kosha-mangsho-bengali-mutton-",
+    "name": "Kosha Mangsho (Bengali Mutton)",
+    "category": "Non-Veg Curry",
+    "servingGrams": 230,
+    "cookedYieldPer100Kg": 28,
+    "ingredients": [
+      {
+        "name": "Bone-in Goat Mutton",
+        "category": "Meat",
+        "gramsPerPerson": 125,
+        "prepNote": "Slow-cooked mutton pieces"
+      },
+      {
+        "name": "Thick Onion Paste & Sliced",
+        "category": "Vegetable",
+        "gramsPerPerson": 50,
+        "prepNote": "Dark caramelized onions"
+      },
+      {
+        "name": "Whisked Dahi / Curd",
+        "category": "Dairy",
+        "gramsPerPerson": 20,
+        "prepNote": "Yogurt marinade"
+      },
+      {
+        "name": "Pure Mustard Oil",
+        "category": "Fat",
+        "gramsPerPerson": 20,
+        "prepNote": "Kachi ghani mustard oil"
+      },
+      {
+        "name": "Ginger-Garlic Paste",
+        "category": "Aromatics",
+        "gramsPerPerson": 14,
+        "prepNote": "Freshly ground paste"
+      },
+      {
+        "name": "Bengali Garam Masala (Elach, Darchini, Lavang)",
+        "category": "Spices",
+        "gramsPerPerson": 4,
+        "prepNote": "Fresh fragrant spices"
+      },
+      {
+        "name": "Sugar (Caramelized for Color)",
+        "category": "Seasoning",
+        "gramsPerPerson": 3,
+        "prepNote": "Traditional dark brown caramelization"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 4.5,
+        "prepNote": "Salt"
+      }
+    ]
+  },
+  {
+    "id": "meen-kuzhambu-tamil-fish-curry-",
+    "name": "Meen Kuzhambu (Tamil Fish Curry)",
+    "category": "Non-Veg Curry",
+    "servingGrams": 210,
+    "cookedYieldPer100Kg": 25,
+    "ingredients": [
+      {
+        "name": "Fresh Seer Fish / Rohu Steaks",
+        "category": "Seafood",
+        "gramsPerPerson": 120,
+        "prepNote": "Cleaned fish steaks"
+      },
+      {
+        "name": "Shallots (Small Sambar Onions)",
+        "category": "Vegetable",
+        "gramsPerPerson": 30,
+        "prepNote": "Peeled country shallots"
+      },
+      {
+        "name": "Ripe Country Tomatoes",
+        "category": "Vegetable",
+        "gramsPerPerson": 30,
+        "prepNote": "Chopped tomatoes"
+      },
+      {
+        "name": "Tamarind Pulp (Concentrated)",
+        "category": "Condiment",
+        "gramsPerPerson": 15,
+        "prepNote": "Piquant tamarind extract"
+      },
+      {
+        "name": "Cold Pressed Sesame Oil",
+        "category": "Fat",
+        "gramsPerPerson": 16,
+        "prepNote": "Gingelly oil"
+      },
+      {
+        "name": "Garlic Cloves (Whole)",
+        "category": "Aromatics",
+        "gramsPerPerson": 10,
+        "prepNote": "Generous peeled garlic cloves"
+      },
+      {
+        "name": "Fenugreek Seeds (Methi)",
+        "category": "Spices",
+        "gramsPerPerson": 2,
+        "prepNote": "Essential bitter tempering"
+      },
+      {
+        "name": "Fish Curry Masala & Chilli Powder",
+        "category": "Spices",
+        "gramsPerPerson": 6,
+        "prepNote": "Red chilli, coriander, turmeric"
+      },
+      {
+        "name": "Curry Leaves",
+        "category": "Herbs",
+        "gramsPerPerson": 4,
+        "prepNote": "Fresh sprigs"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 4,
+        "prepNote": "Sea salt"
+      }
+    ]
+  },
+  {
+    "id": "goan-fish-curry",
+    "name": "Goan Fish Curry",
+    "category": "Non-Veg Curry",
+    "servingGrams": 215,
+    "cookedYieldPer100Kg": 26,
+    "ingredients": [
+      {
+        "name": "Kingfish / Pomfret Steaks",
+        "category": "Seafood",
+        "gramsPerPerson": 120,
+        "prepNote": "Fresh cleaned fish"
+      },
+      {
+        "name": "Fresh Grated Coconut",
+        "category": "Coconut",
+        "gramsPerPerson": 35,
+        "prepNote": "Fresh grated coconut milk paste"
+      },
+      {
+        "name": "Kashmiri Dried Red Chillies",
+        "category": "Spices",
+        "gramsPerPerson": 5,
+        "prepNote": "Vibrant red whole chillies"
+      },
+      {
+        "name": "Tamarind / Kokum Petals",
+        "category": "Condiment",
+        "gramsPerPerson": 6,
+        "prepNote": "Sour Goan kokum/tamarind"
+      },
+      {
+        "name": "Coconut Oil",
+        "category": "Fat",
+        "gramsPerPerson": 14,
+        "prepNote": "Pure coconut oil"
+      },
+      {
+        "name": "Garlic & Ginger",
+        "category": "Aromatics",
+        "gramsPerPerson": 8,
+        "prepNote": "Ground into coconut paste"
+      },
+      {
+        "name": "Coriander Seeds & Cumin",
+        "category": "Spices",
+        "gramsPerPerson": 3.5,
+        "prepNote": "Roasted spices"
+      },
+      {
+        "name": "Green Chillies (Slit)",
+        "category": "Aromatics",
+        "gramsPerPerson": 3,
+        "prepNote": "Fresh slit chillies"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 4,
+        "prepNote": "Salt"
+      }
+    ]
+  },
+  {
+    "id": "prawn-masala-south-indian-style-",
+    "name": "Prawn Masala (South Indian Style)",
+    "category": "Non-Veg Curry",
+    "servingGrams": 210,
+    "cookedYieldPer100Kg": 25,
+    "ingredients": [
+      {
+        "name": "Cleaned Deveined Prawns",
+        "category": "Seafood",
+        "gramsPerPerson": 115,
+        "prepNote": "Tender fresh prawns"
+      },
+      {
+        "name": "Finely Chopped Red Onions",
+        "category": "Vegetable",
+        "gramsPerPerson": 40,
+        "prepNote": "Sauteed onion"
+      },
+      {
+        "name": "Ripe Tomatoes",
+        "category": "Vegetable",
+        "gramsPerPerson": 30,
+        "prepNote": "Chopped tomatoes"
+      },
+      {
+        "name": "Cooking Oil",
+        "category": "Fat",
+        "gramsPerPerson": 15,
+        "prepNote": "Refined sunflower oil"
+      },
+      {
+        "name": "Ginger-Garlic Paste",
+        "category": "Aromatics",
+        "gramsPerPerson": 10,
+        "prepNote": "Fresh paste"
+      },
+      {
+        "name": "Fennel, Pepper, Cumin, Coriander Powder",
+        "category": "Spices",
+        "gramsPerPerson": 6,
+        "prepNote": "Prawn masala blend"
+      },
+      {
+        "name": "Curry Leaves & Green Chillies",
+        "category": "Aromatics",
+        "gramsPerPerson": 4,
+        "prepNote": "Tadka greens"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 4,
+        "prepNote": "Salt"
+      }
+    ]
+  },
+  {
+    "id": "egg-curry-dhaba-style-tariwali-",
+    "name": "Egg Curry (Dhaba Style Tariwali)",
+    "category": "Non-Veg Curry",
+    "servingGrams": 200,
+    "cookedYieldPer100Kg": 24,
+    "ingredients": [
+      {
+        "name": "Boiled Farm Eggs",
+        "category": "Poultry",
+        "gramsPerPerson": 100,
+        "prepNote": "2 boiled eggs per person (~100g)"
+      },
+      {
+        "name": "Finely Chopped Red Onions",
+        "category": "Vegetable",
+        "gramsPerPerson": 30,
+        "prepNote": "Browned onion"
+      },
+      {
+        "name": "Fresh Tomato Puree",
+        "category": "Vegetable",
+        "gramsPerPerson": 35,
+        "prepNote": "Juicy tomato gravy"
+      },
+      {
+        "name": "Refined Oil",
+        "category": "Fat",
+        "gramsPerPerson": 14,
+        "prepNote": "For shallow frying eggs and gravy"
+      },
+      {
+        "name": "Ginger-Garlic Paste",
+        "category": "Aromatics",
+        "gramsPerPerson": 8,
+        "prepNote": "Fresh paste"
+      },
+      {
+        "name": "Turmeric, Chilli, Coriander, Garam Masala",
+        "category": "Spices",
+        "gramsPerPerson": 5,
+        "prepNote": "Spices"
+      },
+      {
+        "name": "Fresh Coriander Leaves",
+        "category": "Herbs",
+        "gramsPerPerson": 3,
+        "prepNote": "Garnish"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 4,
+        "prepNote": "Salt"
+      }
+    ]
+  },
+  {
+    "id": "keema-matar-minced-goat-mutton-",
+    "name": "Keema Matar (Minced Goat Mutton)",
+    "category": "Non-Veg Curry",
+    "servingGrams": 220,
+    "cookedYieldPer100Kg": 26,
+    "ingredients": [
+      {
+        "name": "Minced Goat Meat (Mutton Keema)",
+        "category": "Meat",
+        "gramsPerPerson": 115,
+        "prepNote": "Fresh washed minced meat"
+      },
+      {
+        "name": "Green Peas (Matar)",
+        "category": "Vegetable",
+        "gramsPerPerson": 35,
+        "prepNote": "Tender green peas"
+      },
+      {
+        "name": "Finely Sliced Red Onions",
+        "category": "Vegetable",
+        "gramsPerPerson": 40,
+        "prepNote": "Browned onions"
+      },
+      {
+        "name": "Chopped Ripe Tomatoes",
+        "category": "Vegetable",
+        "gramsPerPerson": 30,
+        "prepNote": "Diced tomatoes"
+      },
+      {
+        "name": "Pure Desi Ghee & Oil",
+        "category": "Fat",
+        "gramsPerPerson": 16,
+        "prepNote": "Ghee and oil"
+      },
+      {
+        "name": "Ginger-Garlic Paste",
+        "category": "Aromatics",
+        "gramsPerPerson": 12,
+        "prepNote": "Fresh paste"
+      },
+      {
+        "name": "Whole Spices (Bay leaf, Clove, Cinnamon)",
+        "category": "Spices",
+        "gramsPerPerson": 3,
+        "prepNote": "Whole aromatics"
+      },
+      {
+        "name": "Meat Masala & Garam Masala",
+        "category": "Spices",
+        "gramsPerPerson": 6,
+        "prepNote": "Robust ground spices"
+      },
+      {
+        "name": "Fresh Mint & Coriander",
+        "category": "Herbs",
+        "gramsPerPerson": 4,
+        "prepNote": "Chopped fresh herbs"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 4,
+        "prepNote": "Salt"
+      }
+    ]
+  },
+  {
+    "id": "tandoori-roti",
+    "name": "Tandoori Roti",
+    "category": "Breads & Staples",
+    "servingGrams": 110,
+    "cookedYieldPer100Kg": 11,
+    "ingredients": [
+      {
+        "name": "Whole Wheat Flour (Atta)",
+        "category": "Flour",
+        "gramsPerPerson": 85,
+        "prepNote": "Coarse stone-ground wheat flour"
+      },
+      {
+        "name": "Water (For Dough)",
+        "category": "Liquid",
+        "gramsPerPerson": 45,
+        "prepNote": "Clean water for kneading"
+      },
+      {
+        "name": "Pure Desi Ghee / Butter (Topping)",
+        "category": "Fat",
+        "gramsPerPerson": 6,
+        "prepNote": "Optional brush of ghee"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 1.5,
+        "prepNote": "Salt"
+      }
+    ]
+  },
+  {
+    "id": "chapati-phulka",
+    "name": "Chapati / Phulka",
+    "category": "Breads & Staples",
+    "servingGrams": 100,
+    "cookedYieldPer100Kg": 10,
+    "ingredients": [
+      {
+        "name": "Whole Wheat Flour (Atta)",
+        "category": "Flour",
+        "gramsPerPerson": 80,
+        "prepNote": "Yields 3 soft phulkas per diner"
+      },
+      {
+        "name": "Water (For Dough)",
+        "category": "Liquid",
+        "gramsPerPerson": 45,
+        "prepNote": "Warm water for kneading"
+      },
+      {
+        "name": "Refined Oil / Ghee",
+        "category": "Fat",
+        "gramsPerPerson": 5,
+        "prepNote": "For dough softness and brushing"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 1,
+        "prepNote": "Pinch of salt"
+      }
+    ]
+  },
+  {
+    "id": "butter-naan",
+    "name": "Butter Naan",
+    "category": "Breads & Staples",
+    "servingGrams": 120,
+    "cookedYieldPer100Kg": 12,
+    "ingredients": [
+      {
+        "name": "All Purpose Flour (Maida)",
+        "category": "Flour",
+        "gramsPerPerson": 85,
+        "prepNote": "Refined wheat flour"
+      },
+      {
+        "name": "Fresh Curd / Dahi",
+        "category": "Dairy",
+        "gramsPerPerson": 15,
+        "prepNote": "For fermentation and softness"
+      },
+      {
+        "name": "Baking Powder & Soda",
+        "category": "Leavening",
+        "gramsPerPerson": 1.5,
+        "prepNote": "Leavening agents"
+      },
+      {
+        "name": "Salted Table Butter",
+        "category": "Dairy",
+        "gramsPerPerson": 12,
+        "prepNote": "Generous melted butter brushing"
+      },
+      {
+        "name": "Milk & Warm Water",
+        "category": "Liquid",
+        "gramsPerPerson": 40,
+        "prepNote": "For kneading soft dough"
+      },
+      {
+        "name": "Sugar & Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 2,
+        "prepNote": "Dough seasoning"
+      }
+    ]
+  },
+  {
+    "id": "garlic-naan",
+    "name": "Garlic Naan",
+    "category": "Breads & Staples",
+    "servingGrams": 125,
+    "cookedYieldPer100Kg": 12.5,
+    "ingredients": [
+      {
+        "name": "All Purpose Flour (Maida)",
+        "category": "Flour",
+        "gramsPerPerson": 85,
+        "prepNote": "Refined flour"
+      },
+      {
+        "name": "Finely Minced Garlic",
+        "category": "Aromatics",
+        "gramsPerPerson": 8,
+        "prepNote": "Fresh chopped garlic topping"
+      },
+      {
+        "name": "Fresh Coriander Leaves",
+        "category": "Herbs",
+        "gramsPerPerson": 3,
+        "prepNote": "Minced green topping"
+      },
+      {
+        "name": "Table Butter",
+        "category": "Dairy",
+        "gramsPerPerson": 12,
+        "prepNote": "Melted garlic butter"
+      },
+      {
+        "name": "Curd & Milk",
+        "category": "Dairy",
+        "gramsPerPerson": 25,
+        "prepNote": "Dough liquid"
+      },
+      {
+        "name": "Baking Soda & Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 2,
+        "prepNote": "Leavening and salt"
+      }
+    ]
+  },
+  {
+    "id": "laccha-paratha",
+    "name": "Laccha Paratha",
+    "category": "Breads & Staples",
+    "servingGrams": 130,
+    "cookedYieldPer100Kg": 13,
+    "ingredients": [
+      {
+        "name": "Whole Wheat Flour (Atta)",
+        "category": "Flour",
+        "gramsPerPerson": 85,
+        "prepNote": "Stone ground wheat flour"
+      },
+      {
+        "name": "Pure Desi Ghee",
+        "category": "Fat",
+        "gramsPerPerson": 18,
+        "prepNote": "Laminated between flaky dough layers"
+      },
+      {
+        "name": "Ajwain (Carom Seeds)",
+        "category": "Spices",
+        "gramsPerPerson": 1,
+        "prepNote": "Crushed fragrant seeds"
+      },
+      {
+        "name": "Water & Salt",
+        "category": "Seasoning/Liquid",
+        "gramsPerPerson": 45,
+        "prepNote": "Kneading water and salt"
+      }
+    ]
+  },
+  {
+    "id": "aloo-paratha",
+    "name": "Aloo Paratha",
+    "category": "Breads & Staples",
+    "servingGrams": 170,
+    "cookedYieldPer100Kg": 17,
+    "ingredients": [
+      {
+        "name": "Whole Wheat Flour (Atta)",
+        "category": "Flour",
+        "gramsPerPerson": 75,
+        "prepNote": "Dough for 2 stuffed parathas"
+      },
+      {
+        "name": "Boiled Mashed Potatoes (Aloo)",
+        "category": "Vegetable",
+        "gramsPerPerson": 70,
+        "prepNote": "Spiced potato stuffing"
+      },
+      {
+        "name": "Finely Chopped Onion & Green Chillies",
+        "category": "Vegetable/Aromatics",
+        "gramsPerPerson": 15,
+        "prepNote": "Stuffing crunch"
+      },
+      {
+        "name": "Amchur & Ajwain Powder",
+        "category": "Spices",
+        "gramsPerPerson": 2.5,
+        "prepNote": "Tangy spices"
+      },
+      {
+        "name": "Pure Desi Ghee / Butter",
+        "category": "Fat",
+        "gramsPerPerson": 16,
+        "prepNote": "For shallow frying parathas"
+      },
+      {
+        "name": "Fresh Coriander",
+        "category": "Herbs",
+        "gramsPerPerson": 3,
+        "prepNote": "Chopped herbs"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 2.5,
+        "prepNote": "Salt"
+      }
+    ]
+  },
+  {
+    "id": "paneer-paratha",
+    "name": "Paneer Paratha",
+    "category": "Breads & Staples",
+    "servingGrams": 175,
+    "cookedYieldPer100Kg": 17.5,
+    "ingredients": [
+      {
+        "name": "Whole Wheat Flour (Atta)",
+        "category": "Flour",
+        "gramsPerPerson": 70,
+        "prepNote": "Dough flour"
+      },
+      {
+        "name": "Grated Fresh Paneer",
+        "category": "Dairy",
+        "gramsPerPerson": 65,
+        "prepNote": "Spiced cottage cheese filling"
+      },
+      {
+        "name": "Green Chillies & Ginger",
+        "category": "Aromatics",
+        "gramsPerPerson": 5,
+        "prepNote": "Minced aromatics"
+      },
+      {
+        "name": "Garam Masala & Kasuri Methi",
+        "category": "Spices",
+        "gramsPerPerson": 2,
+        "prepNote": "Aromatic seasoning"
+      },
+      {
+        "name": "Pure Desi Ghee",
+        "category": "Fat",
+        "gramsPerPerson": 16,
+        "prepNote": "Tawa shallow frying"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 2.5,
+        "prepNote": "Salt"
+      }
+    ]
+  },
+  {
+    "id": "poori-puri",
+    "name": "Poori / Puri",
+    "category": "Breads & Staples",
+    "servingGrams": 120,
+    "cookedYieldPer100Kg": 12,
+    "ingredients": [
+      {
+        "name": "Whole Wheat Flour (Atta)",
+        "category": "Flour",
+        "gramsPerPerson": 75,
+        "prepNote": "Yields 4 puffed puris"
+      },
+      {
+        "name": "Sooji / Rava (Semolina)",
+        "category": "Grain",
+        "gramsPerPerson": 8,
+        "prepNote": "For crispness"
+      },
+      {
+        "name": "Refined Oil (Deep Frying)",
+        "category": "Fat",
+        "gramsPerPerson": 22,
+        "prepNote": "Oil absorption during frying"
+      },
+      {
+        "name": "Ajwain & Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 1.5,
+        "prepNote": "Carom seeds and salt"
+      },
+      {
+        "name": "Water",
+        "category": "Liquid",
+        "gramsPerPerson": 40,
+        "prepNote": "Tight dough water"
+      }
+    ]
+  },
+  {
+    "id": "bhature",
+    "name": "Bhature",
+    "category": "Breads & Staples",
+    "servingGrams": 140,
+    "cookedYieldPer100Kg": 14,
+    "ingredients": [
+      {
+        "name": "All Purpose Flour (Maida)",
+        "category": "Flour",
+        "gramsPerPerson": 80,
+        "prepNote": "Yields 2 large fluffy bhaturas"
+      },
+      {
+        "name": "Fine Semolina (Sooji)",
+        "category": "Grain",
+        "gramsPerPerson": 12,
+        "prepNote": "Crunchy texture"
+      },
+      {
+        "name": "Fresh Curd / Dahi",
+        "category": "Dairy",
+        "gramsPerPerson": 20,
+        "prepNote": "Natural sour leavening"
+      },
+      {
+        "name": "Baking Powder & Soda",
+        "category": "Leavening",
+        "gramsPerPerson": 1.5,
+        "prepNote": "Leavening blend"
+      },
+      {
+        "name": "Refined Oil (Deep Frying)",
+        "category": "Fat",
+        "gramsPerPerson": 25,
+        "prepNote": "High heat frying oil"
+      },
+      {
+        "name": "Sugar & Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 2,
+        "prepNote": "Browning sugar and salt"
+      }
+    ]
+  },
+  {
+    "id": "plain-naan",
+    "name": "Plain Naan",
+    "category": "Breads & Staples",
+    "servingGrams": 115,
+    "cookedYieldPer100Kg": 11.5,
+    "ingredients": [
+      {
+        "name": "All Purpose Flour (Maida)",
+        "category": "Flour",
+        "gramsPerPerson": 85,
+        "prepNote": "Refined wheat flour"
+      },
+      {
+        "name": "Fresh Curd / Yogurt",
+        "category": "Dairy",
+        "gramsPerPerson": 15,
+        "prepNote": "Soft dough binder"
+      },
+      {
+        "name": "Milk & Warm Water",
+        "category": "Liquid",
+        "gramsPerPerson": 40,
+        "prepNote": "Dough liquid"
+      },
+      {
+        "name": "Baking Soda & Powder",
+        "category": "Leavening",
+        "gramsPerPerson": 1.5,
+        "prepNote": "Leavening agents"
+      },
+      {
+        "name": "Desi Ghee / Butter",
+        "category": "Fat",
+        "gramsPerPerson": 6,
+        "prepNote": "Light brushing"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 1.5,
+        "prepNote": "Salt"
+      }
+    ]
+  },
+  {
+    "id": "punjabi-samosa",
+    "name": "Punjabi Samosa",
+    "category": "Snacks & Breakfast",
+    "servingGrams": 140,
+    "cookedYieldPer100Kg": 14,
+    "ingredients": [
+      {
+        "name": "Boiled Potatoes (Aloo Cubes)",
+        "category": "Vegetable",
+        "gramsPerPerson": 70,
+        "prepNote": "Spiced potato filling (2 samosas)"
+      },
+      {
+        "name": "All Purpose Flour (Maida)",
+        "category": "Flour",
+        "gramsPerPerson": 45,
+        "prepNote": "Crisp pastry crust"
+      },
+      {
+        "name": "Green Peas (Matar)",
+        "category": "Vegetable",
+        "gramsPerPerson": 15,
+        "prepNote": "Sweet peas"
+      },
+      {
+        "name": "Refined Oil (Dough Moin & Deep Frying)",
+        "category": "Fat",
+        "gramsPerPerson": 20,
+        "prepNote": "Crispy flaky crust fat"
+      },
+      {
+        "name": "Whole Spices (Coriander, Cumin, Anardana)",
+        "category": "Spices",
+        "gramsPerPerson": 3,
+        "prepNote": "Coarsely crushed masala"
+      },
+      {
+        "name": "Ginger & Green Chillies",
+        "category": "Aromatics",
+        "gramsPerPerson": 4,
+        "prepNote": "Minced aromatics"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 2.5,
+        "prepNote": "Salt"
+      }
+    ]
+  },
+  {
+    "id": "vegetable-cutlet",
+    "name": "Vegetable Cutlet",
+    "category": "Snacks & Breakfast",
+    "servingGrams": 130,
+    "cookedYieldPer100Kg": 13,
+    "ingredients": [
+      {
+        "name": "Boiled Potatoes (Mashed)",
+        "category": "Vegetable",
+        "gramsPerPerson": 50,
+        "prepNote": "Main binder"
+      },
+      {
+        "name": "Finely Diced Veggies (Carrot, Beetroot, Beans)",
+        "category": "Vegetable",
+        "gramsPerPerson": 40,
+        "prepNote": "Vibrant colorful filling"
+      },
+      {
+        "name": "Breadcrumbs (Coating)",
+        "category": "Bakery",
+        "gramsPerPerson": 15,
+        "prepNote": "Crispy outer crumb"
+      },
+      {
+        "name": "Refined Oil (Shallow Frying)",
+        "category": "Fat",
+        "gramsPerPerson": 15,
+        "prepNote": "Cooking medium"
+      },
+      {
+        "name": "Cornflour Slurry",
+        "category": "Starch",
+        "gramsPerPerson": 8,
+        "prepNote": "Adhesion slurry"
+      },
+      {
+        "name": "Garam Masala & Chaat Masala",
+        "category": "Spices",
+        "gramsPerPerson": 2.5,
+        "prepNote": "Spices"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 2.5,
+        "prepNote": "Salt"
+      }
+    ]
+  },
+  {
+    "id": "onion-pakora-kanda-bhaji-",
+    "name": "Onion Pakora (Kanda Bhaji)",
+    "category": "Snacks & Breakfast",
+    "servingGrams": 120,
+    "cookedYieldPer100Kg": 12,
+    "ingredients": [
+      {
+        "name": "Thinly Sliced Red Onions",
+        "category": "Vegetable",
+        "gramsPerPerson": 80,
+        "prepNote": "Moisture-extracted onions"
+      },
+      {
+        "name": "Gram Flour (Besan)",
+        "category": "Legume Flour",
+        "gramsPerPerson": 35,
+        "prepNote": "Chickpea flour coating"
+      },
+      {
+        "name": "Rice Flour",
+        "category": "Grain Flour",
+        "gramsPerPerson": 8,
+        "prepNote": "For extra crunchiness"
+      },
+      {
+        "name": "Refined Oil (Deep Frying)",
+        "category": "Fat",
+        "gramsPerPerson": 22,
+        "prepNote": "Deep frying oil"
+      },
+      {
+        "name": "Green Chillies & Curry Leaves",
+        "category": "Aromatics",
+        "gramsPerPerson": 4,
+        "prepNote": "Minced chillies"
+      },
+      {
+        "name": "Ajwain & Turmeric",
+        "category": "Spices",
+        "gramsPerPerson": 1.5,
+        "prepNote": "Carom seeds and turmeric"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 2.5,
+        "prepNote": "Salt"
+      }
+    ]
+  },
+  {
+    "id": "pav-bhaji-bhaji-portion-",
+    "name": "Pav Bhaji (Bhaji Portion)",
+    "category": "Snacks & Breakfast",
+    "servingGrams": 220,
+    "cookedYieldPer100Kg": 26,
+    "ingredients": [
+      {
+        "name": "Potatoes (Boiled & Mashed)",
+        "category": "Vegetable",
+        "gramsPerPerson": 65,
+        "prepNote": "Potato body of bhaji"
+      },
+      {
+        "name": "Fresh Cauliflower & Green Peas",
+        "category": "Vegetable",
+        "gramsPerPerson": 45,
+        "prepNote": "Mashed vegetables"
+      },
+      {
+        "name": "Finely Chopped Red Onion",
+        "category": "Vegetable",
+        "gramsPerPerson": 30,
+        "prepNote": "Sauteed onion"
+      },
+      {
+        "name": "Fresh Ripe Tomatoes",
+        "category": "Vegetable",
+        "gramsPerPerson": 45,
+        "prepNote": "Juicy tomato gravy"
+      },
+      {
+        "name": "Capsicum (Green Bell Pepper)",
+        "category": "Vegetable",
+        "gramsPerPerson": 20,
+        "prepNote": "Distinct crunchy bell pepper"
+      },
+      {
+        "name": "Amul Salted Butter",
+        "category": "Dairy",
+        "gramsPerPerson": 22,
+        "prepNote": "Generous Amul butter"
+      },
+      {
+        "name": "Pav Bhaji Masala",
+        "category": "Spices",
+        "gramsPerPerson": 6,
+        "prepNote": "Authentic street style masala"
+      },
+      {
+        "name": "Ginger-Garlic Paste",
+        "category": "Aromatics",
+        "gramsPerPerson": 8,
+        "prepNote": "Fresh paste"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 3.5,
+        "prepNote": "Salt"
+      }
+    ]
+  },
+  {
+    "id": "steamed-idli-3-idlis-person-",
+    "name": "Steamed Idli (3 Idlis/Person)",
+    "category": "Snacks & Breakfast",
+    "servingGrams": 150,
+    "cookedYieldPer100Kg": 15,
+    "ingredients": [
+      {
+        "name": "Idli Rice / Parboiled Rice",
+        "category": "Grain",
+        "gramsPerPerson": 55,
+        "prepNote": "Fermented rice batter component"
+      },
+      {
+        "name": "Whole White Urad Dal (Gota)",
+        "category": "Lentils",
+        "gramsPerPerson": 20,
+        "prepNote": "Fluffy whipped urad dal batter"
+      },
+      {
+        "name": "Fenugreek Seeds (Methi)",
+        "category": "Spices",
+        "gramsPerPerson": 0.5,
+        "prepNote": "For fermentation aroma"
+      },
+      {
+        "name": "Water (Soaking & Grinding)",
+        "category": "Liquid",
+        "gramsPerPerson": 50,
+        "prepNote": "Clean water"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 2,
+        "prepNote": "Rock salt / Table salt"
+      }
+    ]
+  },
+  {
+    "id": "medu-vada-2-vadas-person-",
+    "name": "Medu Vada (2 Vadas/Person)",
+    "category": "Snacks & Breakfast",
+    "servingGrams": 130,
+    "cookedYieldPer100Kg": 13,
+    "ingredients": [
+      {
+        "name": "Whole White Urad Dal",
+        "category": "Lentils",
+        "gramsPerPerson": 55,
+        "prepNote": "Fluffy ground urad dal batter"
+      },
+      {
+        "name": "Refined Oil (Deep Frying)",
+        "category": "Fat",
+        "gramsPerPerson": 22,
+        "prepNote": "High-heat frying absorption"
+      },
+      {
+        "name": "Finely Chopped Green Chillies & Ginger",
+        "category": "Aromatics",
+        "gramsPerPerson": 4,
+        "prepNote": "Fresh aromatics in batter"
+      },
+      {
+        "name": "Black Peppercorns & Cumin Seeds",
+        "category": "Spices",
+        "gramsPerPerson": 2,
+        "prepNote": "Whole peppercorns"
+      },
+      {
+        "name": "Fresh Curry Leaves & Coconut Bits",
+        "category": "Herbs/Coconut",
+        "gramsPerPerson": 4,
+        "prepNote": "Crunchy coconut pieces"
+      },
+      {
+        "name": "Asafoetida (Hing)",
+        "category": "Spices",
+        "gramsPerPerson": 0.5,
+        "prepNote": "Pinch of hing"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 2.5,
+        "prepNote": "Salt"
+      }
+    ]
+  },
+  {
+    "id": "masala-dosa-potato-masala-portion-",
+    "name": "Masala Dosa (Potato Masala Portion)",
+    "category": "Snacks & Breakfast",
+    "servingGrams": 140,
+    "cookedYieldPer100Kg": 14,
+    "ingredients": [
+      {
+        "name": "Boiled Potatoes (Roughly Mashed)",
+        "category": "Vegetable",
+        "gramsPerPerson": 85,
+        "prepNote": "Soft potato filling"
+      },
+      {
+        "name": "Sliced Red Onions",
+        "category": "Vegetable",
+        "gramsPerPerson": 25,
+        "prepNote": "Sauteed onions"
+      },
+      {
+        "name": "Refined Oil",
+        "category": "Fat",
+        "gramsPerPerson": 10,
+        "prepNote": "Tempering fat"
+      },
+      {
+        "name": "Mustard Seeds, Chana Dal, Urad Dal",
+        "category": "Tempering",
+        "gramsPerPerson": 3,
+        "prepNote": "Crunchy dal tadka"
+      },
+      {
+        "name": "Green Chillies & Ginger",
+        "category": "Aromatics",
+        "gramsPerPerson": 4,
+        "prepNote": "Chopped aromatics"
+      },
+      {
+        "name": "Turmeric Powder",
+        "category": "Spices",
+        "gramsPerPerson": 1,
+        "prepNote": "Bright yellow color"
+      },
+      {
+        "name": "Curry Leaves & Coriander",
+        "category": "Herbs",
+        "gramsPerPerson": 3,
+        "prepNote": "Fresh greens"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 2.5,
+        "prepNote": "Salt"
+      }
+    ]
+  },
+  {
+    "id": "kanda-poha",
+    "name": "Kanda Poha",
+    "category": "Snacks & Breakfast",
+    "servingGrams": 160,
+    "cookedYieldPer100Kg": 16,
+    "ingredients": [
+      {
+        "name": "Thick Flattened Rice (Poha)",
+        "category": "Grain",
+        "gramsPerPerson": 65,
+        "prepNote": "Washed rinsed flattened rice"
+      },
+      {
+        "name": "Sliced Red Onions (Kanda)",
+        "category": "Vegetable",
+        "gramsPerPerson": 30,
+        "prepNote": "Soft sauteed onions"
+      },
+      {
+        "name": "Raw Peanuts",
+        "category": "Legumes",
+        "gramsPerPerson": 10,
+        "prepNote": "Crispy fried peanuts"
+      },
+      {
+        "name": "Refined Oil",
+        "category": "Fat",
+        "gramsPerPerson": 12,
+        "prepNote": "Groundnut or sunflower oil"
+      },
+      {
+        "name": "Mustard Seeds & Cumin",
+        "category": "Spices",
+        "gramsPerPerson": 2,
+        "prepNote": "Tadka seeds"
+      },
+      {
+        "name": "Green Chillies & Curry Leaves",
+        "category": "Aromatics",
+        "gramsPerPerson": 4,
+        "prepNote": "Slit chillies and fresh leaves"
+      },
+      {
+        "name": "Turmeric Powder",
+        "category": "Spices",
+        "gramsPerPerson": 1,
+        "prepNote": "Bright yellow color"
+      },
+      {
+        "name": "Fresh Lemon Juice & Sugar",
+        "category": "Condiment",
+        "gramsPerPerson": 3,
+        "prepNote": "Sweet sour seasoning"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 2.5,
+        "prepNote": "Salt"
+      }
+    ]
+  },
+  {
+    "id": "rava-upma",
+    "name": "Rava Upma",
+    "category": "Snacks & Breakfast",
+    "servingGrams": 165,
+    "cookedYieldPer100Kg": 17,
+    "ingredients": [
+      {
+        "name": "Roasted Semolina (Rava / Sooji)",
+        "category": "Grain",
+        "gramsPerPerson": 55,
+        "prepNote": "Golden roasted semolina"
+      },
+      {
+        "name": "Diced Veggies (Carrot, Beans, Peas)",
+        "category": "Vegetable",
+        "gramsPerPerson": 25,
+        "prepNote": "Tender boiled veggies"
+      },
+      {
+        "name": "Sliced Onions",
+        "category": "Vegetable",
+        "gramsPerPerson": 18,
+        "prepNote": "Sauteed onions"
+      },
+      {
+        "name": "Pure Desi Ghee / Refined Oil",
+        "category": "Fat",
+        "gramsPerPerson": 12,
+        "prepNote": "Cooking medium"
+      },
+      {
+        "name": "Cashews & Peanuts",
+        "category": "Nuts",
+        "gramsPerPerson": 5,
+        "prepNote": "Fried nuts for crunch"
+      },
+      {
+        "name": "Mustard, Chana Dal, Urad Dal",
+        "category": "Tempering",
+        "gramsPerPerson": 3,
+        "prepNote": "Crunchy tadka"
+      },
+      {
+        "name": "Ginger & Green Chillies",
+        "category": "Aromatics",
+        "gramsPerPerson": 4,
+        "prepNote": "Minced aromatics"
+      },
+      {
+        "name": "Water (For Cooking Rava)",
+        "category": "Liquid",
+        "gramsPerPerson": 140,
+        "prepNote": "Boiling water ratio"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 2.5,
+        "prepNote": "Salt"
+      }
+    ]
+  },
+  {
+    "id": "chole-bhature-snack-chole-portion-",
+    "name": "Chole Bhature (Snack Chole Portion)",
+    "category": "Snacks & Breakfast",
+    "servingGrams": 180,
+    "cookedYieldPer100Kg": 20,
+    "ingredients": [
+      {
+        "name": "White Chickpeas (Kabuli Chana)",
+        "category": "Legumes",
+        "gramsPerPerson": 50,
+        "prepNote": "Soaked tender chickpeas"
+      },
+      {
+        "name": "Chopped Onion & Tomato",
+        "category": "Vegetable",
+        "gramsPerPerson": 40,
+        "prepNote": "Masala base"
+      },
+      {
+        "name": "Refined Oil & Ghee",
+        "category": "Fat",
+        "gramsPerPerson": 12,
+        "prepNote": "Cooking fat"
+      },
+      {
+        "name": "Chole Masala & Tea Extract",
+        "category": "Spices/Color",
+        "gramsPerPerson": 5,
+        "prepNote": "Spices and dark color"
+      },
+      {
+        "name": "Ginger-Garlic Paste",
+        "category": "Aromatics",
+        "gramsPerPerson": 6,
+        "prepNote": "Fresh paste"
+      },
+      {
+        "name": "Cooking Salt",
+        "category": "Seasoning",
+        "gramsPerPerson": 3,
+        "prepNote": "Salt"
+      }
+    ]
+  },
+  {
+    "id": "gulab-jamun-2-pieces-person-",
+    "name": "Gulab Jamun (2 Pieces/Person)",
+    "category": "Sweets & Desserts",
+    "servingGrams": 120,
+    "cookedYieldPer100Kg": 12,
+    "ingredients": [
+      {
+        "name": "Fresh Khoya / Mawa (Dried Whole Milk)",
+        "category": "Dairy",
+        "gramsPerPerson": 40,
+        "prepNote": "Soft unsweetened khoya"
+      },
+      {
+        "name": "All Purpose Flour (Maida)",
+        "category": "Flour",
+        "gramsPerPerson": 10,
+        "prepNote": "Binder for jamun balls"
+      },
+      {
+        "name": "Refined Sugar (For Chasni Syrup)",
+        "category": "Sweetener",
+        "gramsPerPerson": 65,
+        "prepNote": "Clear one-string sugar syrup"
+      },
+      {
+        "name": "Desi Ghee / Refined Oil (Frying)",
+        "category": "Fat",
+        "gramsPerPerson": 18,
+        "prepNote": "Slow deep frying medium"
+      },
+      {
+        "name": "Green Cardamom & Rose Water",
+        "category": "Aromatics",
+        "gramsPerPerson": 1.5,
+        "prepNote": "Syrup flavoring"
+      },
+      {
+        "name": "Water (For Syrup)",
+        "category": "Liquid",
+        "gramsPerPerson": 50,
+        "prepNote": "Syrup water"
+      }
+    ]
+  },
+  {
+    "id": "rasgulla-2-pieces-person-",
+    "name": "Rasgulla (2 Pieces/Person)",
+    "category": "Sweets & Desserts",
+    "servingGrams": 120,
+    "cookedYieldPer100Kg": 12,
+    "ingredients": [
+      {
+        "name": "Fresh Cow Milk Chhena (Cottage Cheese Curds)",
+        "category": "Dairy",
+        "gramsPerPerson": 45,
+        "prepNote": "Fresh kneaded smooth chhena"
+      },
+      {
+        "name": "Refined White Sugar",
+        "category": "Sweetener",
+        "gramsPerPerson": 60,
+        "prepNote": "Light watery boiling sugar syrup"
+      },
+      {
+        "name": "Green Cardamom Powder",
+        "category": "Spices",
+        "gramsPerPerson": 0.5,
+        "prepNote": "Subtle aroma"
+      },
+      {
+        "name": "Clean Water (For Boiling Syrup)",
+        "category": "Liquid",
+        "gramsPerPerson": 120,
+        "prepNote": "Light syrup medium"
+      }
+    ]
+  },
+  {
+    "id": "gajar-ka-halwa-carrot-halwa-",
+    "name": "Gajar ka Halwa (Carrot Halwa)",
+    "category": "Sweets & Desserts",
+    "servingGrams": 130,
+    "cookedYieldPer100Kg": 13,
+    "ingredients": [
+      {
+        "name": "Fresh Red Winter Carrots (Grated)",
+        "category": "Vegetable",
+        "gramsPerPerson": 140,
+        "prepNote": "Juicy grated red carrots"
+      },
+      {
+        "name": "Full Cream Buffalo/Cow Milk",
+        "category": "Dairy",
+        "gramsPerPerson": 80,
+        "prepNote": "Reduced milk"
+      },
+      {
+        "name": "Pure Desi Ghee",
+        "category": "Fat",
+        "gramsPerPerson": 16,
+        "prepNote": "Rich cow ghee for bhunai"
+      },
+      {
+        "name": "Refined Sugar",
+        "category": "Sweetener",
+        "gramsPerPerson": 28,
+        "prepNote": "Granulated sugar"
+      },
+      {
+        "name": "Fresh Khoya / Mawa",
+        "category": "Dairy",
+        "gramsPerPerson": 15,
+        "prepNote": "Crumbled khoya richness"
+      },
+      {
+        "name": "Cashew Nuts & Almond Slivers",
+        "category": "Nuts",
+        "gramsPerPerson": 6,
+        "prepNote": "Fried nut garnish"
+      },
+      {
+        "name": "Green Cardamom Powder",
+        "category": "Spices",
+        "gramsPerPerson": 1,
+        "prepNote": "Fragrant elaichi powder"
+      }
+    ]
+  },
+  {
+    "id": "rice-kheer-payasam",
+    "name": "Rice Kheer / Payasam",
+    "category": "Sweets & Desserts",
+    "servingGrams": 150,
+    "cookedYieldPer100Kg": 15,
+    "ingredients": [
+      {
+        "name": "Full Cream Milk",
+        "category": "Dairy",
+        "gramsPerPerson": 160,
+        "prepNote": "Rich boiled reduced milk"
+      },
+      {
+        "name": "Small Grain Fragrant Basmati Rice (Broken)",
+        "category": "Grain",
+        "gramsPerPerson": 15,
+        "prepNote": "Slow-cooked soft rice"
+      },
+      {
+        "name": "Refined White Sugar",
+        "category": "Sweetener",
+        "gramsPerPerson": 25,
+        "prepNote": "Granulated sugar"
+      },
+      {
+        "name": "Pure Desi Ghee",
+        "category": "Fat",
+        "gramsPerPerson": 4,
+        "prepNote": "Nut roasting fat"
+      },
+      {
+        "name": "Cashews, Almonds & Raisins",
+        "category": "Dry Fruits",
+        "gramsPerPerson": 6,
+        "prepNote": "Fried dry fruits"
+      },
+      {
+        "name": "Green Cardamom Powder & Saffron",
+        "category": "Spices/Aromatics",
+        "gramsPerPerson": 1,
+        "prepNote": "Fragrant spices"
+      }
+    ]
+  },
+  {
+    "id": "moong-dal-halwa",
+    "name": "Moong Dal Halwa",
+    "category": "Sweets & Desserts",
+    "servingGrams": 130,
+    "cookedYieldPer100Kg": 13,
+    "ingredients": [
+      {
+        "name": "Yellow Split Moong Dal (Ground Paste)",
+        "category": "Lentils",
+        "gramsPerPerson": 40,
+        "prepNote": "Soaked coarsely ground paste"
+      },
+      {
+        "name": "Pure Desi Ghee",
+        "category": "Fat",
+        "gramsPerPerson": 35,
+        "prepNote": "Equal ratio traditional ghee bhunai"
+      },
+      {
+        "name": "Refined Sugar",
+        "category": "Sweetener",
+        "gramsPerPerson": 35,
+        "prepNote": "Granulated sugar syrup"
+      },
+      {
+        "name": "Full Cream Milk & Khoya",
+        "category": "Dairy",
+        "gramsPerPerson": 30,
+        "prepNote": "Rich dairy binder"
+      },
+      {
+        "name": "Slivered Almonds & Pistachios",
+        "category": "Nuts",
+        "gramsPerPerson": 6,
+        "prepNote": "Toasted nuts"
+      },
+      {
+        "name": "Cardamom & Saffron",
+        "category": "Spices",
+        "gramsPerPerson": 1,
+        "prepNote": "Royal saffron aroma"
+      }
+    ]
+  },
+  {
+    "id": "shahi-tukda",
+    "name": "Shahi Tukda",
+    "category": "Sweets & Desserts",
+    "servingGrams": 140,
+    "cookedYieldPer100Kg": 14,
+    "ingredients": [
+      {
+        "name": "White Bread Slices (Ghee Fried)",
+        "category": "Bakery",
+        "gramsPerPerson": 40,
+        "prepNote": "Crispy triangular bread slices"
+      },
+      {
+        "name": "Full Cream Milk (Rabri Reduction)",
+        "category": "Dairy",
+        "gramsPerPerson": 100,
+        "prepNote": "Thick condensed rabri"
+      },
+      {
+        "name": "Refined Sugar",
+        "category": "Sweetener",
+        "gramsPerPerson": 35,
+        "prepNote": "Sugar syrup soaking"
+      },
+      {
+        "name": "Pure Desi Ghee (Deep Frying)",
+        "category": "Fat",
+        "gramsPerPerson": 22,
+        "prepNote": "Golden ghee frying"
+      },
+      {
+        "name": "Cardamom, Saffron & Rose Water",
+        "category": "Aromatics",
+        "gramsPerPerson": 1.5,
+        "prepNote": "Syrup essence"
+      },
+      {
+        "name": "Silvered Pistachios & Almonds",
+        "category": "Nuts",
+        "gramsPerPerson": 6,
+        "prepNote": "Nut garnish"
+      }
+    ]
+  },
+  {
+    "id": "sooji-halwa-kesari-bath",
+    "name": "Sooji Halwa / Kesari Bath",
+    "category": "Sweets & Desserts",
+    "servingGrams": 130,
+    "cookedYieldPer100Kg": 13,
+    "ingredients": [
+      {
+        "name": "Fine Semolina (Sooji / Rava)",
+        "category": "Grain",
+        "gramsPerPerson": 40,
+        "prepNote": "Ghee roasted semolina"
+      },
+      {
+        "name": "Pure Desi Ghee",
+        "category": "Fat",
+        "gramsPerPerson": 25,
+        "prepNote": "Cow ghee"
+      },
+      {
+        "name": "Refined White Sugar",
+        "category": "Sweetener",
+        "gramsPerPerson": 40,
+        "prepNote": "Granulated sugar"
+      },
+      {
+        "name": "Boiling Water / Milk",
+        "category": "Liquid",
+        "gramsPerPerson": 100,
+        "prepNote": "Liquid cooking medium"
+      },
+      {
+        "name": "Cashews & Golden Raisins",
+        "category": "Dry Fruits",
+        "gramsPerPerson": 6,
+        "prepNote": "Ghee roasted nuts"
+      },
+      {
+        "name": "Cardamom Powder & Saffron Pinch",
+        "category": "Spices",
+        "gramsPerPerson": 1,
+        "prepNote": "Fragrance and golden color"
+      }
+    ]
+  },
+  {
+    "id": "besan-ladoo-2-ladoos-person-",
+    "name": "Besan Ladoo (2 Ladoos/Person)",
+    "category": "Sweets & Desserts",
+    "servingGrams": 100,
+    "cookedYieldPer100Kg": 10,
+    "ingredients": [
+      {
+        "name": "Coarse Gram Flour (Laddoo Besan)",
+        "category": "Legume Flour",
+        "gramsPerPerson": 45,
+        "prepNote": "Slow-roasted coarse besan"
+      },
+      {
+        "name": "Pure Desi Ghee",
+        "category": "Fat",
+        "gramsPerPerson": 25,
+        "prepNote": "Cow ghee for roasting"
+      },
+      {
+        "name": "Powdered Sugar (Bura / Boora)",
+        "category": "Sweetener",
+        "gramsPerPerson": 35,
+        "prepNote": "Traditional grainy sugar bura"
+      },
+      {
+        "name": "Cardamom Powder & Nutmeg",
+        "category": "Spices",
+        "gramsPerPerson": 1,
+        "prepNote": "Fragrant spices"
+      },
+      {
+        "name": "Chopped Almonds & Pistachios",
+        "category": "Nuts",
+        "gramsPerPerson": 4,
+        "prepNote": "Nut crunch"
+      }
+    ]
+  },
+  {
+    "id": "rasmalai-2-pieces-person-",
+    "name": "Rasmalai (2 Pieces/Person)",
+    "category": "Sweets & Desserts",
+    "servingGrams": 140,
+    "cookedYieldPer100Kg": 14,
+    "ingredients": [
+      {
+        "name": "Fresh Chhena Patties (Poached Curd)",
+        "category": "Dairy",
+        "gramsPerPerson": 45,
+        "prepNote": "Flattened soft chhena discs"
+      },
+      {
+        "name": "Full Cream Cow Milk (Ras Rabri)",
+        "category": "Dairy",
+        "gramsPerPerson": 120,
+        "prepNote": "Thickened saffron milk"
+      },
+      {
+        "name": "Refined Sugar",
+        "category": "Sweetener",
+        "gramsPerPerson": 28,
+        "prepNote": "Sweetened milk"
+      },
+      {
+        "name": "Saffron Threads (Kesar)",
+        "category": "Spices",
+        "gramsPerPerson": 0.5,
+        "prepNote": "Vibrant yellow milk tint"
+      },
+      {
+        "name": "Pistachio & Almond Slivers",
+        "category": "Nuts",
+        "gramsPerPerson": 5,
+        "prepNote": "Fine nut garnish"
+      },
+      {
+        "name": "Cardamom Powder",
+        "category": "Spices",
+        "gramsPerPerson": 0.5,
+        "prepNote": "Ground elaichi"
+      }
+    ]
+  },
+  {
+    "id": "crispy-jalebi",
+    "name": "Crispy Jalebi",
+    "category": "Sweets & Desserts",
+    "servingGrams": 110,
+    "cookedYieldPer100Kg": 11,
+    "ingredients": [
+      {
+        "name": "All Purpose Flour (Maida)",
+        "category": "Flour",
+        "gramsPerPerson": 35,
+        "prepNote": "Fermented batter"
+      },
+      {
+        "name": "Fine Cornflour / Besan",
+        "category": "Starch",
+        "gramsPerPerson": 5,
+        "prepNote": "Crunchy texture"
+      },
+      {
+        "name": "Refined Sugar (For Syrup)",
+        "category": "Sweetener",
+        "gramsPerPerson": 55,
+        "prepNote": "Warm saffron cardamom syrup"
+      },
+      {
+        "name": "Pure Desi Ghee / Oil (Frying)",
+        "category": "Fat",
+        "gramsPerPerson": 20,
+        "prepNote": "Frying medium"
+      },
+      {
+        "name": "Saffron & Lemon Juice Drop",
+        "category": "Aromatics/Condiment",
+        "gramsPerPerson": 1.5,
+        "prepNote": "Syrup clarity and color"
+      },
+      {
+        "name": "Water (For Syrup)",
+        "category": "Liquid",
+        "gramsPerPerson": 40,
+        "prepNote": "Syrup water"
+      }
+    ]
+  }
+]
